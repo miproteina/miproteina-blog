@@ -8,7 +8,7 @@ tags:
   - "desayuno fitness"
   - "proteina"
   - "habitos saludables"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "desayuno-alto-en-proteina-en-10-minutos"
 ---
 
@@ -73,7 +73,7 @@ Todo desayuno que te sostenga hasta el almuerzo necesita tres componentes:
 - 250 ml de leche descremada o agua (8g proteína si es leche)
 - **Total aproximado**: ~38g proteína, 35g carbohidratos, 12g grasa | ~400 kcal
 
-Este batido tiene más proteína que 4 huevos, más fibra que un bowl de cereal, y toma 3 minutos. Si tu excusa es "no tengo tiempo", esta opción la haces mientras te cepillas los dientes. Puedes [encontrar whey protein en MiProteina](https://miproteina.com.co/proteina-concentrada/) para tu batido express.
+Este batido tiene más proteína que 4 huevos, más fibra que un bowl de cereal, y toma 3 minutos. Si tu excusa es "no tengo tiempo", esta opción la haces mientras te cepillas los dientes. Puedes [encontrar whey protein en Miproteina](https://miproteina.com.co/proteina-concentrada/) para tu batido express.
 
 Si todavia no sabes que tipo de suplemento te conviene, revisa [como elegir proteina segun tu objetivo](/como-elegir-proteina-segun-tu-objetivo/).
 

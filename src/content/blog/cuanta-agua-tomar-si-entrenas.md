@@ -8,7 +8,7 @@ tags:
   - "hidratacion"
   - "rendimiento"
   - "recuperacion"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "cuanta-agua-tomar-si-entrenas"
 ---
 

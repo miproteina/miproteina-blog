@@ -8,7 +8,7 @@ tags:
   - "creatina"
   - "rendimiento"
   - "ganar masa muscular"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "creatina-en-ayunas-mitos-realidad"
 ---
 
@@ -64,7 +64,7 @@ Al final de la cuarta semana, ambos métodos llegan al mismo nivel. El "cuando" 
 
 ## Dosis práctica para la mayoría
 
-- **3 a 5 g al día** de creatina monohidratada — la forma más estudiada y económica. [Ver creatinas en MiProteina](https://miproteina.com.co/creatina-monohidrata/) para opciones con envío a toda Colombia.
+- **3 a 5 g al día** de creatina monohidratada — la forma más estudiada y económica. [Ver creatinas en Miproteina](https://miproteina.com.co/creatina-monohidrata/) para opciones con envío a toda Colombia.
 - También en días de descanso — la creatina no es solo para días de entreno
 - Acompáñala con hidratación adecuada (agua y electrolitos si sudas mucho). Revisa [cuánta agua tomar si entrenas](/cuanta-agua-tomar-si-entrenas/) para más detalles.
 

@@ -8,7 +8,7 @@ tags:
   - "principiantes"
   - "entrenamiento"
   - "motivacion"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "errores-comunes-al-empezar-gimnasio"
 ---
 

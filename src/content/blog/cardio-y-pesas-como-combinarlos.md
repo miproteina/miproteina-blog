@@ -8,7 +8,7 @@ tags:
   - "cardio"
   - "fuerza"
   - "rutina"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "cardio-y-pesas-como-combinarlos"
 ---
 

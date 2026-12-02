@@ -1,5 +1,5 @@
 ---
-title: "Iso pro: Proteina aislada europea en MiProteina"
+title: "Iso pro: Proteina aislada europea en Miproteina"
 description: "Iso pro es un alimento aislado de proteína de suero de leche de primera calidad complementado con enzimas digestivas"
 pubDate: 2024-11-29
 updatedDate: 2024-11-29

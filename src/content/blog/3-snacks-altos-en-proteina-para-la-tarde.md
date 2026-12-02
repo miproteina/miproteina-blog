@@ -8,7 +8,7 @@ tags:
   - "snacks saludables"
   - "proteina"
   - "perdida de grasa"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "3-snacks-altos-en-proteina-para-la-tarde"
 ---
 
@@ -77,7 +77,7 @@ No vas a cocinar pechuga todos los días. Haz esto:
 
 ## Snack 3: Batido rápido de whey
 
-El más práctico de los tres. No requiere preparación previa, se hace en 30 segundos y puedes llevarlo a cualquier parte. Pero hay un error muy común: tomar el batido solo con agua y sentir hambre 45 minutos después. La whey se digiere rápido, especialmente la concentrada. Si quieres que te dure más, combínala con algo de grasa o fibra. Puedes [encontrar whey para tu batido en MiProteina](https://miproteina.com.co/proteina-concentrada/) — tienen opciones desde $280.000 con envío gratis.
+El más práctico de los tres. No requiere preparación previa, se hace en 30 segundos y puedes llevarlo a cualquier parte. Pero hay un error muy común: tomar el batido solo con agua y sentir hambre 45 minutos después. La whey se digiere rápido, especialmente la concentrada. Si quieres que te dure más, combínala con algo de grasa o fibra. Puedes [encontrar whey para tu batido en Miproteina](https://miproteina.com.co/proteina-concentrada/) — tienen opciones desde $280.000 con envío gratis.
 
 **Ingredientes**
 
@@ -112,7 +112,7 @@ Esto significa que tu snack de la tarde no es solo para "no tener hambre" — es
 ## Errores comunes al elegir snacks "fit"
 
 - **Elegir solo por calorías y olvidar proteína.** Un snack de 150 kcal con 3 g de proteína y 20 g de carbohidratos te va a dar hambre en 45 minutos. Un snack de 200 kcal con 25 g de proteína te mantiene satisfecho por 2-3 horas.
-- **Confiar en barras con mucho azúcar y poca proteína.** Lee la etiqueta: si tiene más de 10 g de azúcar añadido y menos de 15 g de proteína, no es un snack proteico — es un dulce con publicidad deportiva. Si prefieres la comodidad de una barra, revisa las barras de proteína en MiProteina para opciones con buen perfil nutricional.
+- **Confiar en barras con mucho azúcar y poca proteína.** Lee la etiqueta: si tiene más de 10 g de azúcar añadido y menos de 15 g de proteína, no es un snack proteico — es un dulce con publicidad deportiva. Si prefieres la comodidad de una barra, revisa las barras de proteína en Miproteina para opciones con buen perfil nutricional.
 - **No planificar y terminar comprando lo primero que encuentras.** El 80% de las decisiones alimentarias malas se toman por falta de preparación, no por falta de conocimiento.
 - **Comer fruta sola como snack.** Una manzana tiene ~0.5 g de proteína. Es saludable, pero no es un snack que te mantenga satisfecho. Combínala con una fuente de proteína.
 

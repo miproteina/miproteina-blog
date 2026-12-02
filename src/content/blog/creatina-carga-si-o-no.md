@@ -8,7 +8,7 @@ tags:
   - "creatina"
   - "suplementacion"
   - "rendimiento"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "creatina-carga-si-o-no"
 ---
 
@@ -77,7 +77,7 @@ Otros hallazgos relevantes del *Journal of the International Society of Sports N
 
 Aquí viene el segundo engaño. Te venden "creatina micronizada", "creatina con transporte", "creatina HCL", "creatina缓冲izada" — todas con un precio 2-3 veces superior a la monohidratada básica. Un estudio de 2017 en el *Journal of Dietary Supplements* concluyó que **la creatina monohidratada es la forma más estudiada, más segura y más efectiva** disponible. Las otras formas tienen menos evidencia, no más.
 
-La creatina monohidratada barata funciona igual que las versiones "premium" que cuestan el triple. Si el pote dice "Creatine Monohydrate" y tiene certificación de terceros (Creapure, NSF, Informed Sport), estás listo. Lo demás es empaque y marketing. Puedes [ver creatinas monohidratadas en MiProteina](https://miproteina.com.co/creatina-monohidrata/) para comparar opciones certificadas.
+La creatina monohidratada barata funciona igual que las versiones "premium" que cuestan el triple. Si el pote dice "Creatine Monohydrate" y tiene certificación de terceros (Creapure, NSF, Informed Sport), estás listo. Lo demás es empaque y marketing. Puedes [ver creatinas monohidratadas en Miproteina](https://miproteina.com.co/creatina-monohidrata/) para comparar opciones certificadas.
 
 ![Suplemento de creatina monohidratada con cucharada medidora sobre mesa](https://images.pexels.com/photos/15120889/pexels-photo-15120889.jpeg?auto=compress&cs=tinysrgb&w=800)
 

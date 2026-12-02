@@ -8,7 +8,7 @@ tags:
   - "rutina"
   - "principiantes"
   - "entrenamiento"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "plan-basico-4-dias-para-principiantes"
 ---
 

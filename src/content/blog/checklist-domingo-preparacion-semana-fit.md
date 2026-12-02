@@ -8,7 +8,7 @@ tags:
   - "organizacion"
   - "habitos"
   - "vida fitness"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "checklist-domingo-preparacion-semana-fit"
 ---
 

@@ -8,13 +8,13 @@ tags:
   - "whey protein"
   - "recuperacion muscular"
   - "nutricion deportiva"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "proteina-whey-cuando-tomarla"
 ---
 
 La "ventana anabólica" de 30 minutos es un mito que viene de los años 90. La ciencia moderna dice que tienes una ventana de 4-6 horas para consumir proteína después de entrenar, no 30 minutos. Si te estás apurando para batir tu scoop en el vestuario del gym como si tu músculo fuera a desaparecer en media hora, puedes relajarte. Tu cuerpo no funciona así.
 
-La proteína whey es una de las formas más prácticas de llegar a tu meta diaria de proteína, especialmente cuando tienes poco tiempo para cocinar. Puedes [encontrar tu whey en MiProteina](https://miproteina.com.co/proteina-concentrada/) para comparar marcas y precios. Pero el cuándo tomarla importa mucho menos que el cuánta tomas en total. Vamos a desmontar los mitos y darte un protocolo real.
+La proteína whey es una de las formas más prácticas de llegar a tu meta diaria de proteína, especialmente cuando tienes poco tiempo para cocinar. Puedes [encontrar tu whey en Miproteina](https://miproteina.com.co/proteina-concentrada/) para comparar marcas y precios. Pero el cuándo tomarla importa mucho menos que el cuánta tomas en total. Vamos a desmontar los mitos y darte un protocolo real.
 
 ![Infografia whey protein: mejores momentos del dia para tomarla segun objetivo de ganancia muscular o perdida de grasa](/blog/infographics/whey-cuando-tomarla-guia.svg)
 

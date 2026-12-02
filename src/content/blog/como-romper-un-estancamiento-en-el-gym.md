@@ -8,7 +8,7 @@ tags:
   - "progreso"
   - "motivacion"
   - "entrenamiento"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "como-romper-un-estancamiento-en-el-gym"
 ---
 
