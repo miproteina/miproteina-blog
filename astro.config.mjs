@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 import tailwindcss from '@tailwindcss/vite';
 import { datosSitemap } from './src/lib/contenido.mjs';
+import rehypeEncabezados from './src/lib/rehype-encabezados.mjs';
 
 const { lastmod, etiquetasNoIndexables, ultimaModificacion } = datosSitemap(fileURLToPath(new URL('.', import.meta.url)));
 const ruta = (/** @type {string} */ url) => new URL(url).pathname;
@@ -28,6 +29,10 @@ export default defineConfig({
       },
     }),
   ],
+  markdown: {
+    // El cuerpo de cada artículo empieza en h2 bajo el H1 del título (ver el plugin).
+    rehypePlugins: [rehypeEncabezados],
+  },
   i18n: {
     defaultLocale: 'es',
     locales: ['es'],
