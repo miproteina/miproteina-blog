@@ -1,0 +1,5 @@
+# Redirecciones 301 de Cloudflare Pages.
+# El índice de sitemaps lo genera @astrojs/sitemap en /sitemap-index.xml.
+# /sitemap_index.xml es el que Search Console tiene enviado desde WordPress (hoy 404).
+/sitemap.xml /sitemap-index.xml 301
+/sitemap_index.xml /sitemap-index.xml 301
