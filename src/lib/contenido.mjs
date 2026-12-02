@@ -34,7 +34,8 @@ export function leerArticulos(root) {
       return {
         slug: campo(fm, 'wpSlug'),
         pubDate,
-        modificado: updated ? new Date(updated) : pubDate,
+        // Algunas fechas de WordPress tienen updatedDate anterior a pubDate: se usa la mayor.
+        modificado: updated && new Date(updated) > pubDate ? new Date(updated) : pubDate,
         categoriaSlug: categorias.find((c) => c.name === categoria)?.slug || slugify(categoria),
         etiquetaSlugs: tags.map((t) => etiquetas.find((e) => e.name === t)?.slug || slugify(t)),
       };

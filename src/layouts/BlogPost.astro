@@ -3,39 +3,62 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
-import { CDN_URL } from '../consts';
+import PostCard from '../components/PostCard.astro';
+import { SITE_URL, STORE_URL } from '../consts';
+import enlacesTienda from '../data/enlaces-tienda.json';
+import { blogPosting, breadcrumbList, grafo } from '../lib/schema';
+import { descripcionArticulo, slugCategoria, urlImagen, type Post } from '../lib/taxonomia';
+import { tituloPagina } from '../lib/titulos';
 
-type Props = {
-  title: string;
-  description: string;
-  pubDate: Date;
-  updatedDate?: Date;
-  heroImage?: any;
-  category?: string;
-  tags?: string[];
-  author?: string;
-  wpSlug?: string;
-};
-
-const { title, description, pubDate, updatedDate, heroImage, category, tags, author } = Astro.props;
-
-function resolveHeroImage(image: string): string {
-  if (image.startsWith('http')) return image;
-  if (image.startsWith('/blog/infographics/')) return image;
-  return `${CDN_URL}${image}`;
+interface Props {
+  post: Post;
+  relacionados: Post[];
 }
 
-const ogImage = heroImage
-  ? (typeof heroImage === 'string'
-    ? resolveHeroImage(heroImage)
-    : undefined)
-  : undefined;
+const { post, relacionados } = Astro.props;
+const { title, pubDate, updatedDate, heroImage, category, tags, author, wpSlug } = post.data;
+
+const url = `${SITE_URL}/${wpSlug}/`;
+const categoriaUrl = `/category/${slugCategoria(category)}/`;
+const imagen = heroImage ? urlImagen(heroImage) : undefined;
+const descripcion = descripcionArticulo(post);
+// updatedDate de WordPress a veces es anterior a pubDate: solo cuenta si es posterior.
+const modificado = updatedDate && updatedDate > pubDate ? updatedDate : undefined;
+const tienda = (enlacesTienda as Record<string, { ruta: string; nombre: string } | string>)[wpSlug];
+const enlaceTienda = typeof tienda === 'object' ? tienda : undefined;
+
+const jsonLd = grafo([
+  blogPosting({
+    url,
+    titulo: title,
+    descripcion,
+    imagen,
+    publicado: pubDate,
+    modificado,
+    autor: author,
+    seccion: category,
+    etiquetas: tags,
+  }),
+  breadcrumbList([
+    { nombre: 'Inicio', url: `${SITE_URL}/` },
+    { nombre: category, url: `${SITE_URL}${categoriaUrl}` },
+    { nombre: title, url },
+  ]),
+]);
 ---
 
 <!doctype html>
-<html lang="es">
+<html lang="es-CO">
   <head>
-    <BaseHead title={title} description={description} ogImage={ogImage} type="article" />
+    <BaseHead
+      title={tituloPagina(title)}
+      description={descripcion}
+      ogImage={imagen}
+      ogImageAlt={title}
+      type="article"
+      jsonLd={jsonLd}
+      article={{ publishedTime: pubDate, modifiedTime: modificado, section: category, tags }}
+    />
     <style>
       main {
         width: 100%;
@@ -109,6 +132,41 @@ const ogImage = heroImage
         text-transform: uppercase;
         letter-spacing: 0.05em;
       }
+      .breadcrumbs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4em;
+        font-size: 0.85rem;
+        color: var(--color-brand-gray-500);
+      }
+      .breadcrumbs a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .breadcrumbs a:hover {
+        color: var(--color-primary);
+      }
+      a.category-badge {
+        text-decoration: none;
+      }
+      .store-link {
+        margin-top: 2.5em;
+        padding: 1em 1.25em;
+        border: 1px solid var(--color-brand-gray-200);
+        border-radius: 12px;
+        font-weight: 600;
+      }
+      .related {
+        width: 1020px;
+        max-width: calc(100% - 2em);
+        margin: 0 auto 3em;
+      }
+      .related h2 {
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-bottom: 1em;
+        color: var(--color-brand-black);
+      }
       .last-updated-on {
         font-style: italic;
       }
@@ -120,9 +178,9 @@ const ogImage = heroImage
     <main>
       <article>
         <div class="hero-image">
-          {heroImage && (
+          {imagen && (
             <img
-              src={typeof heroImage === 'string' ? resolveHeroImage(heroImage) : heroImage.src}
+              src={imagen}
               alt={title}
               width="1020"
               height="510"
@@ -130,16 +188,21 @@ const ogImage = heroImage
           )}
         </div>
         <div class="prose">
+          <nav class="breadcrumbs" aria-label="Ruta de navegación">
+            <a href="/">Inicio</a>
+            <span aria-hidden="true">/</span>
+            <a href={categoriaUrl}>{category}</a>
+          </nav>
           <div class="title-section">
             <div class="meta">
-              {category && <span class="category-badge">{category}</span>}
+              <a class="category-badge" href={categoriaUrl}>{category}</a>
               <FormattedDate date={pubDate} />
               {author && <span>Por {author}</span>}
             </div>
-            {updatedDate && (
+            {modificado && (
               <div class="meta">
                 <span class="last-updated-on">
-                  Actualizado el <FormattedDate date={updatedDate} />
+                  Actualizado el <FormattedDate date={modificado} />
                 </span>
               </div>
             )}
@@ -147,8 +210,21 @@ const ogImage = heroImage
             <hr />
           </div>
           <slot />
+          {enlaceTienda && (
+            <aside class="store-link" aria-label="En la tienda">
+              <a href={`${STORE_URL}${enlaceTienda.ruta}`}>Ver la categoría {enlaceTienda.nombre} en la tienda Miproteina</a>
+            </aside>
+          )}
         </div>
       </article>
+      {relacionados.length > 0 && (
+        <section class="related" aria-labelledby="relacionados">
+          <h2 id="relacionados">Artículos relacionados</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {relacionados.map((p) => <PostCard post={p} />)}
+          </div>
+        </section>
+      )}
     </main>
     <Footer />
   </body>
