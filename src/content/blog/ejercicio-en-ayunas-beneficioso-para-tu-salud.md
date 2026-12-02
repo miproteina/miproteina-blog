@@ -29,4 +29,4 @@ wpId: 12
 <p>Tu cuerpo expresa como se siente, y los retos extremos no son el camino. Entrenar en ayunas sin una previa preparación  física y mental puede perjudicar tu salud enormemente.</p>
 <p>Si el vomito, dolor de cabeza, malestar estomacal y debilidad son los síntomas que estas presentando detente; debes permitirte desarrollar condiciones físicas aptas.</p>
 <p>Ya cuando el cuerpo se acostumbre a tu nueva rutina física podrás asumir nuevos retos.</p>
-<p>Para que sea mas optima tu experiencia puedes consumir <strong><a href="https://miproteina.com.co/bsn/amino-x/?id=165">aminoácidos esenciales</a> </strong>que te ayudaran a la recuperación del cuerpo, mejoraran la síntesis de proteína en el cuerpo y evitaran el catabolismo muscular.</p>
+<p>Para que sea mas optima tu experiencia puedes consumir <strong><a href="https://miproteina.com.co/bsn/amino-x/">aminoácidos esenciales</a> </strong>que te ayudaran a la recuperación del cuerpo, mejoraran la síntesis de proteína en el cuerpo y evitaran el catabolismo muscular.</p>

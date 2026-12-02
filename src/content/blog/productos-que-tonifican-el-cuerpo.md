@@ -40,7 +40,7 @@ wpId: 204
 <ul>
 <li><span style="font-weight: 400;"> Al finalizar tus entrenamientos concluye con cardio por 20/30 minutos </span></li>
 <li>Rutinas donde trabajes tu cuerpo de forma funcional, acompañada de ejercicios aeróbicos y anaeróbicos.</li>
-<li>Hidrátate constantemente y <strong>consume <a href="https://miproteina.com.co/bpi-sport/best-bcaa/?id=413">Aminoácidos</a> para mayor resistencia</strong></li>
+<li>Hidrátate constantemente y <strong>consume <a href="https://miproteina.com.co/bcaas/">Aminoácidos</a> para mayor resistencia</strong></li>
 <li>Evita utilizar fajas o cinturillas cuando hagas ejercicios de core, para que tu musculo se estire de forma correcta</li>
 <li>Inicia con 15 minutos de cardio, para que tu cuerpo se prepare.</li>
 <li>Consume proteínas limpias (protein whey) para una mayor perdida de grasa y tonificación</li>
@@ -59,6 +59,6 @@ wpId: 204
 <li><span style="font-weight: 400;">Algas (espirulina por ejemplo)</span></li>
 </ul>
 <h2>Producto clave para tonificar el cuerpo y bajar grasa</h2>
-<p><span style="font-weight: 400;">Los </span><a href="https://miproteina.com.co/muscletech/hydroxycut-hardcore-next-gen/?id=339"><b>quemadores de grasa</b></a><span style="font-weight: 400;"> afirman que ayudan a perder peso rápidamente, aumentan el metabolismo de las grasas o el gasto energético rápidamente, también pueden alteran la absorción de grasas o desencadenan cambios a largo plazo para promover el metabolismo de las grasas. </span></p>
+<p><span style="font-weight: 400;">Los </span><a href="https://miproteina.com.co/termogenicos/"><b>quemadores de grasa</b></a><span style="font-weight: 400;"> afirman que ayudan a perder peso rápidamente, aumentan el metabolismo de las grasas o el gasto energético rápidamente, también pueden alteran la absorción de grasas o desencadenan cambios a largo plazo para promover el metabolismo de las grasas. </span></p>
 <p><span style="font-weight: 400;">Cuando se usan durante las sesiones de entrenamiento, se supone que los </span><b>quemadores de grasa</b><span style="font-weight: 400;"> aumentan la oxidación de la grasa.</span></p>
 <p><span style="font-weight: 400;">Si quieres acompañar tu dieta de quemadores de grasa existen varios de estos, unos con varios estimulantes que pueden funcionar rápidamente, otros quemadores de grasa sin efectos secundarios, por lo tanto debes estar consciente de que quemadores de grasa utilizar, y si no sabes, pide la asesoría de un experto. No lo tomes a la ligera, no solo son los suplementos, es también la dieta y el ejercicio. ¡Así que adelante sin desfallecer!</span></p>

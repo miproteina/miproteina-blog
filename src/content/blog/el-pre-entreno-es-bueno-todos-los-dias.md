@@ -31,7 +31,7 @@ wpId: 347
 <p>Después de este efecto el cuerpo tiende a generar una descompensación porque acaba de exigirle a nuestro metabolismo un poco más de lo que habitualmente puede hacer.</p>
 <p>Además el cuerpo maneja  receptores susceptibles a los estimulantes de cada pre entreno cuando estos, asi que cuando se saturan no vamos a tener el mismo efecto.</p>
 <p>Por eso la recomendación es tomarlo cuando realmente sea necesario ejemplo un día de pierna, el día con menos ánimos, la idea es que nos e vuelva continuo.</p>
-<h2>¿Quiénes NO deberían consumir <a href="https://miproteina.com.co/cellucor/c4-original/">pre entreno</a>?</h2>
+<h2>¿Quiénes NO deberían consumir <a href="https://miproteina.com.co/pre-entrenos/">pre entreno</a>?</h2>
 <p>No se recomienda  consumir a aquellas personas que sufren del corazón o del sistema nervioso, como bien se ha explicado, los estimulantes harán que el bombeo de sangre sea mayor y genere una posible arritmia o taquicardia,  en el peor de los casos un paro cardiaco.</p>
 <p>La cafeína interfiere con el sueño , no se puede interrumpir nuestro reloj biológico este es indispensable para todo, por esto se recomienda tomar los pre entrenos en entrenamientos matutinos.</p>
 <p>Algunos de los efectos secundarios más frecuentes que pueden sufrir las personas que toman estos suplementos son sensación de nerviosismo, temblores, alteraciones de la presión arterial o el ritmo cardíaco, exceso de energía, dolor de cabeza y náuseas.</p>

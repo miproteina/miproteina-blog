@@ -76,7 +76,7 @@ wpId: 812
 <ol>
 <li><a href="https://miproteina.com.co/proteina-aislada-isolate/">Proteínas Limpias </a></li>
 <li><a href="https://miproteina.com.co/pre-entrenos/">Pre-entrenos</a></li>
-<li><a href="https://miproteina.com.co/l-carnitina/">Movilizador de ácidos grasos</a></li>
+<li><a href="https://miproteina.com.co/oxidacion-de-grasa/">Movilizador de ácidos grasos</a></li>
 <li><a href="https://miproteina.com.co/aminoacidos/">Aminoácidos</a></li>
 <li><a href="https://pure-bulk.com/creatina/">Creatina Monohidratada</a></li>
 <li><a href="https://miproteina.com.co/multivitaminicos/">Multivitamínicos</a></li>

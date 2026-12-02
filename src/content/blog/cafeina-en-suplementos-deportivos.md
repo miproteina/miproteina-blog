@@ -22,9 +22,9 @@ wpId: 531
 <p>Normalmente por sus efectos se encuentra presente en suplementos orientados a un  mayor rendimiento físico y una explosión de energía para llevar tus entrenamientos al siguiente nivel. Los mas comunes son:</p>
 <ul>
 <li><a href="https://miproteina.com.co/pre-entrenos/"><strong>Pre-Entrenos</strong></a></li>
-<li><strong><a href="https://miproteina.com.co/quemadores/">Quemadores de grasa</a></strong></li>
-<li><a href="https://miproteina.com.co/prosupps/l-carnitine-ignite/"><strong>Termogénicos</strong></a></li>
-<li><a href="https://miproteina.com.co/hi-tech/caffeine-power/?id=581"><strong>Capsulas</strong></a></li>
+<li><strong><a href="https://miproteina.com.co/termogenicos/">Quemadores de grasa</a></strong></li>
+<li><a href="https://miproteina.com.co/oxidacion-de-grasa/"><strong>Termogénicos</strong></a></li>
+<li><strong>Capsulas</strong></li>
 </ul>
 <p>Dentro de la comunidad deportiva es vital durante los entrenamientos de alto rendimiento, por esta razón los entrenadores de coachs, se encargan de recomendar marcas certificadas, que cumplan específicamente con el objetivo deseado.</p>
 <h2>Aprende a identificar la cafeína en suplementación</h2>

@@ -8,7 +8,7 @@ tags:
   - "progreso"
   - "motivacion"
   - "entrenamiento"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "como-romper-un-estancamiento-en-el-gym"
 ---
 
@@ -47,7 +47,7 @@ La mayoría de personas confunde "estancamiento" con "no estar comiendo suficien
 Antes de tocar un solo ejercicio, revisa estas variables en orden:
 
 1. **Progresión de cargas** — ¿Estás registrando cuánto levantas? Si no tienes números, no sabes si progresas o no. Registra pesos y repeticiones en cada sesión.
-2. **Proteína diaria** — ¿Estás consumiendo 1.6-2.2 g/kg? Si pesas 75 kg y comes 80 g de proteína al día, ahí está tu problema. Revisa [qué función cumplen los macronutrientes](/blog/que-funcion-cumplen-los-macronutrientes/) para entender las bases.
+2. **Proteína diaria** — ¿Estás consumiendo 1.6-2.2 g/kg? Si pesas 75 kg y comes 80 g de proteína al día, ahí está tu problema. Revisa [qué función cumplen los macronutrientes](/que-funcion-cumplen-los-macronutrientes/) para entender las bases.
 3. **Volumen semanal** — ¿Cuántas series por grupo muscular haces? El rango efectivo es 10-20 series por grupo por semana. Menos de eso puede ser insuficiente; más puede ser excesivo si no te recuperas.
 4. **Sueño** — ¿Duermes 7+ horas? La hormona del crecimiento se libera en las fases profundas del sueño. Sin sueño, no hay recuperación.
 5. **Hidratación y estrés** — El estrés crónico eleva el cortisol, que interfiere directamente con la síntesis proteica y la recuperación.
@@ -74,7 +74,7 @@ Haz un único cambio cada semana para identificar qué funcionó:
 
 - **Semana 1:** ajusta volumen (+/- 10-20%). Si haces 16 series de pecho por semana, prueba con 12 o con 18. Observa cómo responde tu cuerpo.
 - **Semana 2:** revisa descanso y horas de sueño. Apunta a 7.5-8 horas reales (no 8 horas en cama mirando el celular).
-- **Semana 3:** asegura proteína objetivo. Si tu meta es 140 g/día y estás comiendo 100 g, ese es tu problema. Usa [proteína whey](/blog/proteina-whey-cuando-tomarla/) para completar el faltante si necesitas ayuda práctica.
+- **Semana 3:** asegura proteína objetivo. Si tu meta es 140 g/día y estás comiendo 100 g, ese es tu problema. Usa [proteína whey](/proteina-whey-cuando-tomarla/) para completar el faltante si necesitas ayuda práctica.
 - **Semana 4:** deload ligero si hay fatiga acumulada. Reduce volumen y intensidad un 40-50% durante 5-7 días. No es perder tiempo — es preparar el cuerpo para el siguiente ciclo de progreso.
 
 ## Ejemplos prácticos de desbloqueo con números
@@ -94,7 +94,7 @@ Haz un único cambio cada semana para identificar qué funcionó:
 - Solución: semana de descarga (50% del volumen normal, sin llegar al fallo) y luego retoma.
 - Resultado esperado: la semana posterior al deload deberías sentirte más fresco y fuerte.
 
-Puedes reforzar tu base con [errores comunes al empezar en el gimnasio](/blog/errores-comunes-al-empezar-gimnasio/).
+Puedes reforzar tu base con [errores comunes al empezar en el gimnasio](/errores-comunes-al-empezar-gimnasio/).
 
 ## Checklist rápido anti-estancamiento
 
@@ -103,7 +103,7 @@ Puedes reforzar tu base con [errores comunes al empezar en el gimnasio](/blog/er
 - [ ] Duermo 7+ horas la mayoría de noches.
 - [ ] No cambio todo al mismo tiempo — ajusto una variable por semana.
 - [ ] Llevo al menos 3-4 semanas con el mismo programa antes de juzgar.
-- [ ] Bebo suficiente agua — revisa [cuánta agua tomar si entrenas](/blog/cuanta-agua-tomar-si-entrenas/).
+- [ ] Bebo suficiente agua — revisa [cuánta agua tomar si entrenas](/cuanta-agua-tomar-si-entrenas/).
 
 ## Conclusión
 
@@ -111,4 +111,4 @@ Romper un estancamiento no depende de una rutina "secreta" ni de un suplemento m
 
 ### CTA
 
-Para evitar volver a estancarte, planifica tu semana con este sistema: [checklist de domingo para una semana fit](/blog/checklist-domingo-preparacion-semana-fit/). Y si necesitas una base de entrenamiento sólida, arranca con este [plan básico de 4 días para principiantes](/blog/plan-basico-4-dias-para-principiantes/).
+Para evitar volver a estancarte, planifica tu semana con este sistema: [checklist de domingo para una semana fit](/checklist-domingo-preparacion-semana-fit/). Y si necesitas una base de entrenamiento sólida, arranca con este [plan básico de 4 días para principiantes](/plan-basico-4-dias-para-principiantes/).

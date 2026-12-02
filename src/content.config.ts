@@ -11,7 +11,7 @@ const blog = defineCollection({
     heroImage: z.string().optional(),
     category: z.string(),
     tags: z.array(z.string()).default([]),
-    author: z.string().default('Mi Proteína'),
+    author: z.string().default('Miproteina'),
     wpSlug: z.string(),
     wpId: z.number().optional(),
   }),

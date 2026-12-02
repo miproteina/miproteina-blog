@@ -19,7 +19,7 @@ wpId: 1049
 <h2>Comprender los riesgos asociados con el consumo de tabaco son vital para evitarlos:</h2>
 <ol>
 <li><em>Disminución de la capacidad pulmonar:</em> El tabaco afecta los pulmones y disminuye la capacidad de transporte de oxígeno, lo que reduce la resistencia y el rendimiento aeróbico.</li>
-<li><em>Menor rendimiento cardiovascular:</em> El consumo de tabaco puede dañar las arterias y afectar la <a href="https://miproteina.com.co/nutrex/l-arginine-1000/?id=731"><strong>función cardiovascular</strong></a>, lo que limita la capacidad del cuerpo para suministrar oxígeno y <a href="https://miproteina.com.co/proteinas/"><strong>nutrientes a los músculos</strong></a> durante el ejercicio.</li>
+<li><em>Menor rendimiento cardiovascular:</em> El consumo de tabaco puede dañar las arterias y afectar la <a href="https://miproteina.com.co/aminoacidos/"><strong>función cardiovascular</strong></a>, lo que limita la capacidad del cuerpo para suministrar oxígeno y <a href="https://miproteina.com.co/proteinas/"><strong>nutrientes a los músculos</strong></a> durante el ejercicio.</li>
 <li><em>Mayor fatiga y recuperación más lenta:</em> Fumar puede provocar fatiga muscular prematura y retrasar la recuperación después del ejercicio, lo que dificulta el entrenamiento y el progreso deportivo.</li>
 </ol>
 <h4>Si a pesar de estas consecuencias sigues dudando, un estudio en atletas muestra los efectos negativos durante la actividad física:</h4>

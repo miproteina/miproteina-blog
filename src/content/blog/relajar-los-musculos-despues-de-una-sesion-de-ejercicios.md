@@ -47,4 +47,4 @@ El calor ayuda a aliviar el dolor muscular llevando más sangre hacia el área d
 <li>Jengibre</li>
 </ul>
 <p>Los 4 antes mencionados deben ser ingeridos en forma de te frio o caliente mínimo 200mlts, con endulzante natural o azúcar al gusto, donde no se exceda los 60grs de cada una de estas.</p>
-<p>Además, también el uso de productos como el <a href="https://miproteina.com.co/OA-Labs/aceite-de-cannabis-premium/?id=575">CBD</a> a base de cannabis permite que te apliques en el área deseada 5 gotas para sentir que el musculo se relaja.</p>
+<p>Además, también el uso de productos como el CBD a base de cannabis permite que te apliques en el área deseada 5 gotas para sentir que el musculo se relaja.</p>

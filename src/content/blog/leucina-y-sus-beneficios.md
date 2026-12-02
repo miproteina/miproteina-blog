@@ -36,10 +36,10 @@ wpId: 540
 </ul>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-730" src="https://cdn.miproteina.com.co/blog/2021/09/bottle-of-black-and-yellow-p15.jpg" alt="" width="1500" height="1000" /></p>
 <h2>¿Qué previene el consumo leucina?</h2>
-<p>La <a href="https://miproteina.com.co/leucine/"><strong>leucina</strong></a> previene la destrucción de las proteínas y además, es capaz de estimular la síntesis proteica. Parte de la actividad atribuida a la leucina se debe a la acción de un metabolito derivado, el HMB. Aproximadamente el 5% de la leucina se convierte en HMB.</p>
+<p>La <a href="https://miproteina.com.co/aminoacidos/"><strong>leucina</strong></a> previene la destrucción de las proteínas y además, es capaz de estimular la síntesis proteica. Parte de la actividad atribuida a la leucina se debe a la acción de un metabolito derivado, el HMB. Aproximadamente el 5% de la leucina se convierte en HMB.</p>
 <p>Durante la actividad física se incrementa el consumo de los aminoácidos ramificados (oxidación) y se destruyen estructuras proteicas. Para conseguir estimular la síntesis proteica y la recuperación muscular es necesario incrementar los niveles de este aminoácido.</p>
 <h2>Lleva tu rendimiento a otro nivel</h2>
 <p>Cuando se busca lograr el máximo rendimiento atlético, un verdadero impulso de energía hace toda la diferencia.</p>
 <p>El papel de este aminoácido en la producción de insulina significa el impulso de energía que necesita para elevar su entrenamiento.</p>
 <p>Después de todo, si su cuerpo es más capaz de controlar sus niveles de insulina, entonces usted también es más capaz de controlar la producción de energía para sus músculos.</p>
-<p><strong><a href="https://miproteina.com.co/ultimate/leucine/?id=286">Leucina</a></strong> tiene más potencial para mejorar los resultados de entrenamiento, luchar contra el catabolismo y el mantenimiento energético a nivel muscular.</p>
+<p><strong><a href="https://miproteina.com.co/aminoacidos/">Leucina</a></strong> tiene más potencial para mejorar los resultados de entrenamiento, luchar contra el catabolismo y el mantenimiento energético a nivel muscular.</p>

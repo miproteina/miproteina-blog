@@ -52,4 +52,4 @@ wpId: 655
 <li>Al realizar el ejercicio hipopresivo, el efecto de succión lleva hacia arriba los órganos y el diafragma, con lo que se consigue disminuir la presión sobre el suelo pélvico.</li>
 </ul>
 <p>Cuando se trata de ejercicios que involucran la tonificación abdominal los <strong><a href="https://blog.miproteina.com.co/que-alimentos-comer-en-fase-de-definicion/">alimentos que ayudan a tonificar</a> </strong>juegan un papel fundamental, cuando te alimentas correctamente según tu objetivo, los resultados se ven mucho más rápido.</p>
-<p>También se puede acelerar el proceso con el uso de <strong><a href="https://miproteina.com.co/quemadores/">quemadores</a></strong> que permitirán una mayor movilidad, rendimiento continuo y bajar porcentaje de grasa localizada.</p>
+<p>También se puede acelerar el proceso con el uso de <strong><a href="https://miproteina.com.co/termogenicos/">quemadores</a></strong> que permitirán una mayor movilidad, rendimiento continuo y bajar porcentaje de grasa localizada.</p>

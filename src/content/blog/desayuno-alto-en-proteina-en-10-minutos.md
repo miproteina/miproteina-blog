@@ -8,7 +8,7 @@ tags:
   - "desayuno fitness"
   - "proteina"
   - "habitos saludables"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "desayuno-alto-en-proteina-en-10-minutos"
 ---
 
@@ -38,7 +38,7 @@ Todo desayuno que te sostenga hasta el almuerzo necesita tres componentes:
 - **1 carbohidrato inteligente** (20-40 g): avena, arepa delgada, plátano, fruta
 - **1 grasa saludable** (10-15 g): maní, almendras, aguacate, mantequilla de maní
 
-¿Por qué esta estructura funciona? Porque la proteína da saciedad, los carbohidratos dan energía inmediata y las grasas regulan la absorción de todo para que no tengas un pico de azúcar a las 9am y un bajón a las 10am. Para entender mejor cómo interactúan, lee [qué función cumplen los macronutrientes](/blog/que-funcion-cumplen-los-macronutrientes/).
+¿Por qué esta estructura funciona? Porque la proteína da saciedad, los carbohidratos dan energía inmediata y las grasas regulan la absorción de todo para que no tengas un pico de azúcar a las 9am y un bajón a las 10am. Para entender mejor cómo interactúan, lee [qué función cumplen los macronutrientes](/que-funcion-cumplen-los-macronutrientes/).
 
 ## 3 desayunos listos en menos de 10 minutos (con macros reales)
 
@@ -73,9 +73,9 @@ Todo desayuno que te sostenga hasta el almuerzo necesita tres componentes:
 - 250 ml de leche descremada o agua (8g proteína si es leche)
 - **Total aproximado**: ~38g proteína, 35g carbohidratos, 12g grasa | ~400 kcal
 
-Este batido tiene más proteína que 4 huevos, más fibra que un bowl de cereal, y toma 3 minutos. Si tu excusa es "no tengo tiempo", esta opción la haces mientras te cepillas los dientes. Puedes [encontrar whey protein en MiProteina](https://miproteina.com.co/categorias/proteinas/proteina-concentrada){rel="noopener"} para tu batido express.
+Este batido tiene más proteína que 4 huevos, más fibra que un bowl de cereal, y toma 3 minutos. Si tu excusa es "no tengo tiempo", esta opción la haces mientras te cepillas los dientes. Puedes [encontrar whey protein en Miproteina](https://miproteina.com.co/proteina-concentrada/) para tu batido express.
 
-Si todavia no sabes que tipo de suplemento te conviene, revisa [como elegir proteina segun tu objetivo](/blog/como-elegir-proteina-segun-tu-objetivo/).
+Si todavia no sabes que tipo de suplemento te conviene, revisa [como elegir proteina segun tu objetivo](/como-elegir-proteina-segun-tu-objetivo/).
 
 ![Batido de proteina express con banano y mantequilla de mani listo en minutos](https://images.pexels.com/photos/11135665/pexels-photo-11135665.jpeg?auto=compress&cs=tinysrgb&w=800)
 
@@ -110,7 +110,7 @@ Tu desayuno no es opcional cuando se trata de alcanzar tus gramos diarios.
 - Apunta a 40-50g de proteína en el desayuno (agrega whey o un huevo extra)
 - Ejemplo: batido con whey + avena + mantequilla de maní + leche + banano = ~45g proteína, 550 kcal
 
-Para más ideas de snacks proteicos durante el día, revisa [3 snacks altos en proteina para la tarde](/blog/3-snacks-altos-en-proteina-para-la-tarde/).
+Para más ideas de snacks proteicos durante el día, revisa [3 snacks altos en proteina para la tarde](/3-snacks-altos-en-proteina-para-la-tarde/).
 
 ## Errores que están arruinando tu desayuno
 
@@ -118,7 +118,7 @@ Para más ideas de snacks proteicos durante el día, revisa [3 snacks altos en p
 
 **Exceso de azúcares de panadería** — Un pan dulce tiene ~15g de azúcar y 2g de proteína. Es literalmente lo contrario de lo que necesitas. Si vas a comer pan, que sea integral y con un acompañamiento proteico.
 
-**Improvisar cada mañana** — La gente que "no tiene tiempo" para planificar es la que más tiempo pierde durante la semana tomando decisiones cada mañana. Dedica 10 minutos del domingo a dejar listos los ingredientes. Revisa [la checklist de domingo para una semana fit](/blog/checklist-domingo-preparacion-semana-fit/).
+**Improvisar cada mañana** — La gente que "no tiene tiempo" para planificar es la que más tiempo pierde durante la semana tomando decisiones cada mañana. Dedica 10 minutos del domingo a dejar listos los ingredientes. Revisa [la checklist de domingo para una semana fit](/checklist-domingo-preparacion-semana-fit/).
 
 **Saltarse el desayuno y no comer proteína hasta el almuerzo** — Si haces ayuno intermitente, asegúrate de que tu primera comida tenga al menos 40g de proteína. Si no, estás desperdiciando horas de síntesis muscular potencial.
 
@@ -128,7 +128,7 @@ No necesitas meal prep elaborado. Necesitas esto:
 
 1. **Domingo en la noche**: deja en la alacena los ingredientes secos de tu batido ya medidos (avena + mantequilla de maní en un recipiente pequeño)
 2. **Lunes a viernes**:唯一的 decisión es "hoy huevos o batido". No hay más opciones.
-3. **Fruta**: siempre ten banano o fruta picada lista en la nevera. Para las mañanas con menos tiempo, las [barras de proteína](https://miproteina.com.co/categorias/proteinas/barras-de-proteina){rel="noopener"} son una alternativa rápida como acompañamiento.
+3. **Fruta**: siempre ten banano o fruta picada lista en la nevera. Para las mañanas con menos tiempo, las barras de proteína son una alternativa rápida como acompañamiento.
 4. **Proteína**: tu tarro de whey siempre en el mismo lugar, shaker limpio
 
 Este sistema elimina la decisión y la improvisación. Y la disciplina, al final, no es motivación — es tener un sistema que no requiere decisión.
@@ -137,8 +137,8 @@ Este sistema elimina la decisión y la improvisación. Y la disciplina, al final
 
 Para armar tus desayunos proteicos sin complicarte, estas opciones son prácticas y con buen precio:
 
-- [**Whey Pro** (4.4 lb, $280.000)](https://miproteina.com.co/categorias/proteinas/proteina-concentrada){rel="noopener"} — ideal para tus batidos express de la mañana
-- [**Vegan Proteína** (Caja x 12, $94.000)](https://miproteina.com.co/categorias/proteinas/proteina-vegetal){rel="noopener"} — alternativa vegana lista para mezclar con avena o yogur
+- [**Whey Pro** (4.4 lb, $280.000)](https://miproteina.com.co/proteina-concentrada/) — ideal para tus batidos express de la mañana
+- [**Vegan Proteína** (Caja x 12, $94.000)](https://miproteina.com.co/proteina-vegetal/) — alternativa vegana lista para mezclar con avena o yogur
 
 ## Conclusión
 
@@ -146,4 +146,4 @@ No necesitas recetas de chef ni 45 minutos cada mañana. Con una plantilla clara
 
 ### CTA
 
-¿Quieres completar tu dia con una merienda igual de facil? Lee [3 snacks altos en proteina para la tarde](/blog/3-snacks-altos-en-proteina-para-la-tarde/). Y si quieres entender mejor cuánta proteína necesitas en total, revisa [cómo elegir proteína según tu objetivo](/blog/como-elegir-proteina-segun-tu-objetivo/).
+¿Quieres completar tu dia con una merienda igual de facil? Lee [3 snacks altos en proteina para la tarde](/3-snacks-altos-en-proteina-para-la-tarde/). Y si quieres entender mejor cuánta proteína necesitas en total, revisa [cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/).

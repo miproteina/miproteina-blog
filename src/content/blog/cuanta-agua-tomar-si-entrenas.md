@@ -8,7 +8,7 @@ tags:
   - "hidratacion"
   - "rendimiento"
   - "recuperacion"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "cuanta-agua-tomar-si-entrenas"
 ---
 
@@ -26,7 +26,7 @@ Si entrenas con pesas, haces cardio o cualquier actividad física intensa, la f�
 - **+ 500 a 1000 ml extra** por cada hora de ejercicio intenso
 - **+ 500 ml adicionales** si entrenas en clima cálido o húmedo (Bogotá no cuenta, pero Cali, Barranquilla o Cartagena sí)
 
-Hagamos cuentas reales: una persona de 70 kg que entrena 1 hora en un gimnasio sin aire acondicionado en Medellín necesita entre **2.8 y 3.8 litros diarios**, no los 2 litros genéricos que te dice cualquier app de salud. Si pesas 85 kg y haces [cardio y pesas el mismo día](/blog/cardio-y-pesas-como-combinarlos/), fácilmente necesitas más de 4 litros.
+Hagamos cuentas reales: una persona de 70 kg que entrena 1 hora en un gimnasio sin aire acondicionado en Medellín necesita entre **2.8 y 3.8 litros diarios**, no los 2 litros genéricos que te dice cualquier app de salud. Si pesas 85 kg y haces [cardio y pesas el mismo día](/cardio-y-pesas-como-combinarlos/), fácilmente necesitas más de 4 litros.
 
 ![Botella de agua en gimnasio durante sesion de entrenamiento](https://images.pexels.com/photos/6283499/pexels-photo-6283499.jpeg?auto=compress&cs=tinysrgb&w=800)
 
@@ -69,7 +69,7 @@ Necesitas considerar electrolitos cuando:
 
 Un protocolo práctico: agrega **500 mg de sodio** (aproximadamente un cuarto de cucharadita de sal) a tu botella de 750 ml durante entrenamientos largos. No necesitas una bebida deportiva de $8.000 para esto.
 
-Tambien puedes complementar esta estrategia con [cardio y pesas: como combinarlos](/blog/cardio-y-pesas-como-combinarlos/) para evitar sobrecarga.
+Tambien puedes complementar esta estrategia con [cardio y pesas: como combinarlos](/cardio-y-pesas-como-combinarlos/) para evitar sobrecarga.
 
 ![Deportista bebiendo agua durante entrenamiento intenso en gimnasio](https://images.pexels.com/photos/8611246/pexels-photo-8611246.jpeg?auto=compress&cs=tinysrgb&w=800)
 
@@ -106,7 +106,7 @@ No necesitas una app sofisticada. Necesita un sistema tonto que funcione:
 - **Día 5-6**: Agrega el protocolo pre/durante/post entrenamiento.
 - **Día 7**: Evalúa tu energía, rendimiento y color de orina. Ajusta.
 
-Si quieres ir más profundo en cómo los hábitos pequeños generan resultados grandes, revisa nuestra [checklist de domingo para una semana fit](/blog/checklist-domingo-preparacion-semana-fit/).
+Si quieres ir más profundo en cómo los hábitos pequeños generan resultados grandes, revisa nuestra [checklist de domingo para una semana fit](/checklist-domingo-preparacion-semana-fit/).
 
 ## Conclusión
 
@@ -114,4 +114,4 @@ Una hidratación inteligente no es beber 2 litros porque sí. Es calcular lo que
 
 ### CTA
 
-Si quieres una rutina semanal completa que se beneficie de este protocolo, revisa [plan basico de 4 dias para principiantes](/blog/plan-basico-4-dias-para-principiantes/). Y si ya llevas tiempo entrenando y te sientes estancado, quizás no sea tu rutina — revisa [como romper un estancamiento en el gym](/blog/como-romper-un-estancamiento-en-el-gym/) y empieza por verificar si estás hidratado.
+Si quieres una rutina semanal completa que se beneficie de este protocolo, revisa [plan basico de 4 dias para principiantes](/plan-basico-4-dias-para-principiantes/). Y si ya llevas tiempo entrenando y te sientes estancado, quizás no sea tu rutina — revisa [como romper un estancamiento en el gym](/como-romper-un-estancamiento-en-el-gym/) y empieza por verificar si estás hidratado.

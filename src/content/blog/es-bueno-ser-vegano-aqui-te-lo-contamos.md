@@ -35,5 +35,5 @@ wpId: 502
 <li>Mejora el sistema inmunológico y digestivo.</li>
 </ul>
 <h2>Proteínas veganas</h2>
-<p>Una muy buena opción de complementar este tipo de vida alimenticia es el uso de <strong><a href="https://miproteina.com.co/allen-nutrition/vegann-pro/?id=591">suplementos a base de frijoles y cereales</a> </strong>que puedes encontrar en Miproteina.</p>
+<p>Una muy buena opción de complementar este tipo de vida alimenticia es el uso de <strong><a href="https://miproteina.com.co/proteina-vegetal/">suplementos a base de frijoles y cereales</a> </strong>que puedes encontrar en Miproteina.</p>
 <p>Consumir este tipo de suplementos beneficiaria y nutrirá aun mas tu alimentación</p>

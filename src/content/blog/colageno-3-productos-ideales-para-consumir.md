@@ -50,9 +50,9 @@ wpId: 651
 </ol>
 <p>Por tanto, al conocer los diferentes colágenos que existen, la compra de suplementos para mejorar su producción se vuelve mas sencilla, ofreciéndote calidad y variedad en un solo lugar.</p>
 <ol>
-<li><a href="https://miproteina.com.co/pure-bulk/colgen/?id=707"><strong>Colgen marca PureBulk</strong></a> : Tipo I y III ideal para cuidado de la piel, elasticidad y aspecto de los músculos. Solo disponible en versión liquida.</li>
+<li><strong>Colgen marca PureBulk</strong> : Tipo I y III ideal para cuidado de la piel, elasticidad y aspecto de los músculos. Solo disponible en versión liquida.</li>
 <li>
-<p class="text-uppercase py-3"><a href="https://miproteina.com.co/regenecare/colageno-hidrolizado-sport/?id=609"><strong>Colageno Hidrolizado marca Regenecare</strong></a>: Presentación liquida, especializado para deportistas por contener un aminograma ideal para la recuperación muscular en actividades de alto rendimiento.</p>
+<p class="text-uppercase py-3"><strong>Colageno Hidrolizado marca Regenecare</strong>: Presentación liquida, especializado para deportistas por contener un aminograma ideal para la recuperación muscular en actividades de alto rendimiento.</p>
 </li>
-<li><a href="https://miproteina.com.co/allen-nutrition/peptageen/?id=664"><strong>Peptan</strong></a>: Indicado para atender los signos de envejecimiento relacionados con estructura ósea,  patologías de osteoporosis y  complemento oportuno para personas adultas. Disponible en Pastas.</li>
+<li><strong>Peptan</strong>: Indicado para atender los signos de envejecimiento relacionados con estructura ósea,  patologías de osteoporosis y  complemento oportuno para personas adultas. Disponible en Pastas.</li>
 </ol>

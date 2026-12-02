@@ -42,5 +42,5 @@ wpId: 452
 <p>Tomar agua, es bueno para el organismo lo mantiene trabajando. Es decir, que comer  desproporcionadamente va a contribuir a retrasar el metabolismo.</p>
 <h2>¿Hay algún suplemento que nos ayude a acelerar el metabolismo?</h2>
 <p>Los suplementos deportivos colaboran, estimulando el cuerpo para que trabaje  y así acelere el metabolismo, estos no actúan directamente, tienen que ir acompañados de una buena dieta y buen ejercicio.</p>
-<p>Suplementos como los <strong><a href="https://miproteina.com.co/nutrex/lipo-6-hardcore/?id=365">quemadores de grasa</a></strong> se pierden cuando no controlamos nuestra dieta, son inútiles  cuando no hacemos ejercicio.</p>
+<p>Suplementos como los <strong><a href="https://miproteina.com.co/termogenicos/">quemadores de grasa</a></strong> se pierden cuando no controlamos nuestra dieta, son inútiles  cuando no hacemos ejercicio.</p>
 <p>Es recomendable si, usar estos suplementos que nos ayudan a acelerar el metabolismo, siempre y cuando un médico, especialista o asesor nutricional guie.</p>

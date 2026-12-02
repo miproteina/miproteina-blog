@@ -34,7 +34,7 @@ wpId: 659
 <li>Aumento del indice de grasa corporal</li>
 <li>Picos de colesterol y triglicéridos</li>
 </ul>
-<p>Y es perfectamente entendible, sin embargo <strong><a href="https://miproteina.com.co/pure-bulk/pure-gainer/?id=704">Pure Gainer</a></strong> se presenta como una proteina ganadora sin azúcar ni endulzantes artificiales.</p>
+<p>Y es perfectamente entendible, sin embargo <strong><a href="https://miproteina.com.co/ganadores-de-masa-gainers/">Pure Gainer</a></strong> se presenta como una proteina ganadora sin azúcar ni endulzantes artificiales.</p>
 <p>Cuenta con la cantidad indicada de calorías para iniciar una etapa de superávit calórico sin arriesgar tu peso de forma exagerada.</p>
 <p>Ademas la presentación en bolsa por 3 libras es perfecta para llevar a cualquier lugar, con un suave sabor a vainilla lo que la vuelve perfecta para combinar con frutas, avena o frutos secos ( aumentas la ingesta calórica).</p>
 <p><img loading="lazy" decoding="async" class="aligncenter wp-image-1022 size-full" title="pure-gainer-miproteina" src="https://cdn.miproteina.com.co/blog/2023/03/Proyecto-nuevo-5.jpg" alt="" width="1422" height="800" /></p>

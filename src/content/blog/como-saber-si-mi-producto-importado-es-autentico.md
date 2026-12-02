@@ -27,7 +27,7 @@ wpId: 404
 <li><strong><a href="https://play.google.com/store/apps/developer?id=MuscleTech&amp;hl=es&amp;gl=US">App para verificar autenticidad</a></strong> para descargar en cualquier Play store de Google, con ella podrás certificar la autenticidad  productos que tengan la etiqueta en la tapa.</li>
 </ol>
 <p>El proceso es sumamente fácil, podrás escanearlo o escribir el código y obtendrás la información suficiente.</p>
-<p>Recuerda MiProteina solo comercializa productos auténticos de cada marca importada y nacional .</p>
+<p>Recuerda Miproteina solo comercializa productos auténticos de cada marca importada y nacional .</p>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1191" src="https://cdn.miproteina.com.co/blog/2021/06/IMG_2011-scaled-1.jpg" alt="" width="1000" height="667" /></p>
 <h2>¿Qué papel juega la  <a href="https://www.fda.gov">FDA </a> en los productos?</h2>
 <p>Es importante destacar que los productos importados poseen la aprobación de FDA (Food and Drug Administration) encargada de regularizar y administrar los medicamentos y alimentos en los Estados Unidos.</p>

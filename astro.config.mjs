@@ -2,14 +2,37 @@
 
 import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
+import { fileURLToPath } from 'node:url';
 
 import tailwindcss from '@tailwindcss/vite';
+import { datosSitemap } from './src/lib/contenido.mjs';
+import rehypeEncabezados from './src/lib/rehype-encabezados.mjs';
+
+const { lastmod, etiquetasNoIndexables, ultimaModificacion } = datosSitemap(fileURLToPath(new URL('.', import.meta.url)));
+const ruta = (/** @type {string} */ url) => new URL(url).pathname;
 
 // https://astro.build/config
 export default defineConfig({
   site: 'https://blog.miproteina.com.co',
   output: 'static',
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      // lastmod de cada sitemap en sitemap-index.xml: el último cambio de contenido.
+      lastmod: ultimaModificacion,
+      // Etiquetas con pocos artículos: noindex,follow en la página y fuera del sitemap (SEO-BLOG-06).
+      filter: (url) => !etiquetasNoIndexables.has(ruta(url)),
+      // lastmod desde updatedDate o pubDate (SEO-BLOG-09).
+      serialize(item) {
+        const fecha = lastmod.get(ruta(item.url));
+        if (fecha) item.lastmod = fecha.toISOString();
+        return item;
+      },
+    }),
+  ],
+  markdown: {
+    // El cuerpo de cada artículo empieza en h2 bajo el H1 del título (ver el plugin).
+    rehypePlugins: [rehypeEncabezados],
+  },
   i18n: {
     defaultLocale: 'es',
     locales: ['es'],

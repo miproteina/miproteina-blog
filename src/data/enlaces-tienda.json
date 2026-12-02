@@ -1,0 +1,12 @@
+{
+  "_nota": "Artículo (wpSlug) -> categoría de la tienda del mismo tipo de producto. Solo artículos cuyo tema principal es esa categoría y sin afirmaciones de salud pendientes de revisión (informe F2-04). Ruta verificada en la tienda.",
+  "creatina-en-ayunas-mitos-realidad": { "ruta": "/creatina-monohidrata/", "nombre": "Creatina monohidratada" },
+  "creatina-carga-si-o-no": { "ruta": "/creatina-monohidrata/", "nombre": "Creatina monohidratada" },
+  "creatina-monohidratada-y-micronizada-diferencias": { "ruta": "/creatina-monohidrata/", "nombre": "Creatina monohidratada" },
+  "creatina-monohidrato-pureza": { "ruta": "/creatina-monohidrata/", "nombre": "Creatina monohidratada" },
+  "proteina-whey-cuando-tomarla": { "ruta": "/proteinas/", "nombre": "Proteínas" },
+  "como-elegir-proteina-segun-tu-objetivo": { "ruta": "/proteinas/", "nombre": "Proteínas" },
+  "aislada-o-concentrada-elige-tu-proteina": { "ruta": "/proteinas/", "nombre": "Proteínas" },
+  "proteina-de-soya-vs-proteina-de-suero": { "ruta": "/proteinas/", "nombre": "Proteínas" },
+  "proteina-vegana-todo-lo-que-no-sabias": { "ruta": "/proteina-vegetal/", "nombre": "Proteína vegetal" }
+}

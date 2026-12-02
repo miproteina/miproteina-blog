@@ -8,7 +8,7 @@ tags:
   - "rutina"
   - "principiantes"
   - "entrenamiento"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "plan-basico-4-dias-para-principiantes"
 ---
 
@@ -43,7 +43,7 @@ Esta es la distribución que la evidencia respalda para principiantes:
 
 ¿Por qué funciona? Porque cada grupo muscular se entrena **2 veces por semana** (la frecuencia óptima según la ciencia), tienes suficiente descanso entre sesiones, y los días de descanso no son "días perdidos" — son cuando tus músculos realmente crecen.
 
-Si necesitas combinar cardio con este plan, revisa [cardio y pesas: cómo combinarlos](/blog/cardio-y-pesas-como-combinarlos/).
+Si necesitas combinar cardio con este plan, revisa [cardio y pesas: cómo combinarlos](/cardio-y-pesas-como-combinarlos/).
 
 ## Ejercicios base por día (con protocolo detallado)
 
@@ -132,9 +132,9 @@ La mayoría de principiantes quieren subir peso desde la primera semana. Error. 
 
 Un principiante puede ganar entre **1-1.5 kg de músculo magro en los primeros 3 meses** de entrenamiento consistente, según un estudio de la Universidad de Oklahoma. Pero ese potencial se desperdicia si no se cumplen tres condiciones:
 
-1. **Proteína adecuada**: 1.6-2.2 g/kg/día. Si pesas 70 kg, necesitas 112-154 g diarios. Sin esto, el entrenamiento no construye nada. Revisa [cómo elegir proteína según tu objetivo](/blog/como-elegir-proteina-segun-tu-objetivo/).
+1. **Proteína adecuada**: 1.6-2.2 g/kg/día. Si pesas 70 kg, necesitas 112-154 g diarios. Sin esto, el entrenamiento no construye nada. Revisa [cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/).
 2. **Sobrecarga progresiva**: cada semana debes hacer algo más — más peso, más repeticiones, o mejor técnica. Si haces lo mismo por 3 meses, tu cuerpo se adapta y deja de cambiar.
-3. **Recuperación real**: dormir 7-9 horas, hidratación adecuada ([calcula cuánta agua necesitas](/blog/cuanta-agua-tomar-si-entrenas/)), y no entrenar el mismo grupo muscular dos días seguidos.
+3. **Recuperación real**: dormir 7-9 horas, hidratación adecuada ([calcula cuánta agua necesitas](/cuanta-agua-tomar-si-entrenas/)), y no entrenar el mismo grupo muscular dos días seguidos.
 
 ## Errores de principiantes que debes evitar
 
@@ -146,7 +146,7 @@ Un principiante puede ganar entre **1-1.5 kg de músculo magro en los primeros 3
 
 **Compararte con otros** — El tipo que está levantando 100 kg al lado tuyo lleva probablemente 3-5 años entrenando. Tu única competencia es quién eras la semana pasada.
 
-Completa tu estrategia con [checklist de domingo para una semana fit](/blog/checklist-domingo-preparacion-semana-fit/).
+Completa tu estrategia con [checklist de domingo para una semana fit](/checklist-domingo-preparacion-semana-fit/).
 
 ## Señales de que el plan te está funcionando
 
@@ -164,4 +164,4 @@ No necesitas entrenar 6 o 7 dias para progresar. No necesitas 10 ejercicios por 
 
 ### CTA
 
-Si ya llevas varias semanas y te sientes estancado, sigue con: [como romper un estancamiento en el gym](/blog/como-romper-un-estancamiento-en-el-gym/). Y si necesitas organizar toda tu semana para que esta rutina encaje en tu vida, revisa la [checklist de domingo para una semana fit](/blog/checklist-domingo-preparacion-semana-fit/).
+Si ya llevas varias semanas y te sientes estancado, sigue con: [como romper un estancamiento en el gym](/como-romper-un-estancamiento-en-el-gym/). Y si necesitas organizar toda tu semana para que esta rutina encaje en tu vida, revisa la [checklist de domingo para una semana fit](/checklist-domingo-preparacion-semana-fit/).

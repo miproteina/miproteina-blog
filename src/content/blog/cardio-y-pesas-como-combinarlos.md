@@ -8,7 +8,7 @@ tags:
   - "cardio"
   - "fuerza"
   - "rutina"
-author: "Equipo Mi Proteína"
+author: "Equipo Miproteina"
 wpSlug: "cardio-y-pesas-como-combinarlos"
 ---
 
@@ -61,11 +61,11 @@ La semana ideal depende de tu objetivo, pero aquí hay tres plantillas probadas:
 - 2-3 días de cardio variado
 - 1-2 días de descanso activo
 
-La regla universal: **nunca más de 2 sesiones de HIIT por semana** si también entrenas pesas. El HIIT es una herramienta potente, no un estilo de vida. Para entender mejor cómo planificar, revisa [errores comunes al empezar en el gimnasio](/blog/errores-comunes-al-empezar-gimnasio/).
+La regla universal: **nunca más de 2 sesiones de HIIT por semana** si también entrenas pesas. El HIIT es una herramienta potente, no un estilo de vida. Para entender mejor cómo planificar, revisa [errores comunes al empezar en el gimnasio](/errores-comunes-al-empezar-gimnasio/).
 
 ![Sesion de entrenamiento en gimnasio con pesas y equipo cardiovascular](https://images.pexels.com/photos/8611937/pexels-photo-8611937.jpeg?auto=compress&cs=tinysrgb&w=800)
 
-Si estas iniciando, te puede servir esta base: [plan basico de 4 dias para principiantes](/blog/plan-basico-4-dias-para-principiantes/).
+Si estas iniciando, te puede servir esta base: [plan basico de 4 dias para principiantes](/plan-basico-4-dias-para-principiantes/).
 
 ## Qué dice la ciencia sobre el tipo de cardio
 
@@ -95,7 +95,7 @@ El HIIT diario encima de pesas pesadas es una receta para sobreentrenamiento. Un
 - **Duración**: 25-35 minutos
 - **Gasto calórico**: comparable a correr en banda, pero con **80% menos impacto articular**
 
-Un estudio de la Universidad de Wisconsin encontró que caminar en inclinación al 15% quema aproximadamente **65% más calorías** que caminar en plano al mismo ritmo. Si quieres perder grasa sin destruir tus rodillas ni tu recuperación para pesas, esta es tu mejor opción. Complementa con buena hidratación usando [nuestra guía de cuánta agua tomar si entrenas](/blog/cuanta-agua-tomar-si-entrenas/).
+Un estudio de la Universidad de Wisconsin encontró que caminar en inclinación al 15% quema aproximadamente **65% más calorías** que caminar en plano al mismo ritmo. Si quieres perder grasa sin destruir tus rodillas ni tu recuperación para pesas, esta es tu mejor opción. Complementa con buena hidratación usando [nuestra guía de cuánta agua tomar si entrenas](/cuanta-agua-tomar-si-entrenas/).
 
 ## Interferencia concurrente: cómo evitarla
 
@@ -104,7 +104,7 @@ La interferencia concurrente ocurre cuando el cardio y la fuerza compiten por la
 - **Separa las sesiones por al menos 6-8 horas** si vas a hacer ambas el mismo día (pesas en la mañana, cardio en la noche)
 - **Haz cardio de bajo impacto** (bicicleta, natación) en lugar de correr si tu prioridad es fuerza en piernas
 - **No hagas cardio largo** (>45 min) el día antes de entrenar piernas pesadas
-- **Come suficiente** — la interferencia es mucho peor en déficit calórico severo. Revisa [el superávit calórico](/blog/superavit-calorico-todo-lo-que-debes-saber/) si tu meta es ganar masa.
+- **Come suficiente** — la interferencia es mucho peor en déficit calórico severo. Revisa [el superávit calórico](/superavit-calorico-todo-lo-que-debes-saber/) si tu meta es ganar masa.
 
 ## Errores que te hacen sentir "sobreentrenado"
 
@@ -122,4 +122,4 @@ Cardio y pesas pueden coexistir perfectamente. La clave es el orden (pesas prime
 
 ### CTA
 
-Para que esta combinacion funcione de verdad, cuida tambien tu hidratacion con esta guia: [cuanta agua tomar si entrenas regularmente](/blog/cuanta-agua-tomar-si-entrenas/). Y si necesitas una rutina estructurada para empezar, el [plan basico de 4 dias para principiantes](/blog/plan-basico-4-dias-para-principiantes/) ya tiene el balance calculado.
+Para que esta combinacion funcione de verdad, cuida tambien tu hidratacion con esta guia: [cuanta agua tomar si entrenas regularmente](/cuanta-agua-tomar-si-entrenas/). Y si necesitas una rutina estructurada para empezar, el [plan basico de 4 dias para principiantes](/plan-basico-4-dias-para-principiantes/) ya tiene el balance calculado.

@@ -55,7 +55,7 @@ wpId: 1028
 <h5><strong>Hidratación: T</strong>iene un alto contenido de agua el pepino (alrededor del 95%), lo que ayuda a mantener la piel hidratada y a prevenir la sequedad. La hidratación es esencial para mantener una piel saludable y radiante.</h5>
 </li>
 <li>
-<h5><strong>Vitaminas y Minerales:</strong> Son ricos en vitaminas y minerales, como la vitamina C y el silicio, que son esenciales para mantener la salud de la piel. La vitamina C es un antioxidante que ayuda a proteger la piel del daño causado por los radicales libres, mientras que el silicio es beneficioso para la formación de colágeno, que es importante para la <a href="https://miproteina.com.co/naturlab/colageno-sportive-hidrolizado/?id=661">elasticidad de la piel</a>.</h5>
+<h5><strong>Vitaminas y Minerales:</strong> Son ricos en vitaminas y minerales, como la vitamina C y el silicio, que son esenciales para mantener la salud de la piel. La vitamina C es un antioxidante que ayuda a proteger la piel del daño causado por los radicales libres, mientras que el silicio es beneficioso para la formación de colágeno, que es importante para la elasticidad de la piel.</h5>
 </li>
 <li>
 <h5><strong>Propiedades Antiinflamatorias:</strong> Contiene compuestos antiinflamatorios, como los flavonoides y los triterpenos, que pueden ayudar a reducir la inflamación y la irritación de la piel. Esto puede ser especialmente útil para calmar la piel en casos de enrojecimiento o irritación.</h5>

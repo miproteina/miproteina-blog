@@ -31,10 +31,10 @@ wpId: 361
 <p>A razón de los dolores y malestares musculares, nacen los linimentos deportivos ¿Sabias que existían?</p>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-775" src="https://cdn.miproteina.com.co/blog/2021/05/32.jpg" alt="" width="1502" height="999" /></p>
 <h2>¿Qué son los linimentos deportivos?</h2>
-<p>Los <strong><a href="https://miproteina.com.co/vite-lite/vita-lite/?id=350">linimentos deportivos</a></strong> son aerosoles que ayudan a calmar los calambres musculares, así que si eres atleta, deportista, entrenador o estas en el mundo fitness sabes muy bien lo que se siente.</p>
+<p>Los <strong>linimentos deportivos</strong> son aerosoles que ayudan a calmar los calambres musculares, así que si eres atleta, deportista, entrenador o estas en el mundo fitness sabes muy bien lo que se siente.</p>
 <p>Estos ayudan a reestablecer la normalidad del funcionamiento de los músculos, normalmente es recomendado  utilizarlo después de las prácticas deportivas ya que relaja el musculo, evitando el dolor posterior.</p>
 <p>Alivia el dolor en todas sus formas dejando una sensación de bienestar después de haber recibido el frio y el calor.</p>
-<p>Existen muchos <strong><a href="https://miproteina.com.co/himalaya/rumalaya/?id=262">linimentos que pueden ser a base de plantas medicinales</a></strong> y fármacos, por lo que su presentación puede variar en ungüentos, aerosoles, emulsiones, todas de uso tópico.</p>
+<p>Existen muchos <strong>linimentos que pueden ser a base de plantas medicinales</strong> y fármacos, por lo que su presentación puede variar en ungüentos, aerosoles, emulsiones, todas de uso tópico.</p>
 <h2>¿Cómo se debe aplicar un Linimento deportivo?</h2>
 <p>El linimento deportivo debe ser aplicado en el área muscular que se presenta el dolor o la cual trabajaras para mejorar la movilidad muscular y asegurarse de obtener un tono muscular optimo.</p>
 <p>Si lo aplicas posterior a la actividad física brindara una <strong><em>sensación de alivio</em></strong>, que inicia con un frio y luego una sensación caliente en la piel.</p>

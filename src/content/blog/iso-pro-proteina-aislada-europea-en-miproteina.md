@@ -1,5 +1,5 @@
 ---
-title: "Iso pro: Proteina aislada europea en MiProteina"
+title: "Iso pro: Proteina aislada europea en Miproteina"
 description: "Iso pro es un alimento aislado de proteína de suero de leche de primera calidad complementado con enzimas digestivas"
 pubDate: 2024-11-29
 updatedDate: 2024-11-29
@@ -19,7 +19,7 @@ wpId: 1595
 <p><span style="font-weight: 400;">La bromelina extraída de la piña <strong><a href="https://miproteina.com.co/oxidacion-de-grasa/">contribuye a la quema de grasas</a></strong> y tiene ademas propiedad antiinflamatorias; y  la papaína extraída de la papaya puede aliviar los problemas digestivos y las molestias digestivas  ayudando a la utilización de las proteínas. </span></p>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1642" src="https://cdn.miproteina.com.co/blog/2024/11/WhatsApp-Image-2024-11-07-at-1.42.41-PM.jpeg" alt="" width="1024" height="1280" /></p>
 <h3><b>Variedad de sabores de Iso Pro Nutriversum</b></h3>
-<p><span style="font-weight: 400;">No solo tendrás 1 opción para tu proteína aislada. <strong><a href="https://miproteina.com.co/nutriversum/iso-pro/">Tienes una amplia gama de opciones para que seas tú quien elija el sabor que te hará amarla</a></strong>. </span><span style="font-weight: 400;">Opciones de sabores que encontrarás; vainilla, chocolate con nuez, chocolate blanco con fresas. leche de chocolate, entre muchos mas. </span></p>
+<p><span style="font-weight: 400;">No solo tendrás 1 opción para tu proteína aislada. <strong><a href="https://miproteina.com.co/proteina-aislada-isolate/">Tienes una amplia gama de opciones para que seas tú quien elija el sabor que te hará amarla</a></strong>. </span><span style="font-weight: 400;">Opciones de sabores que encontrarás; vainilla, chocolate con nuez, chocolate blanco con fresas. leche de chocolate, entre muchos mas. </span></p>
 <p><span style="font-weight: 400;">En el lanzamiento de Miproteia de los productos Nutriversum para finales de este 2024 en Colombia vamos a manejar 2 presentaciones de esta proteína que son de 2,2 lb y de 4,4 libras.</span></p>
 <h3><b>¿Que hace a IsoPro una proteina de alta calidad?</b></h3>
 <p><span style="font-weight: 400;">Es una proteína que no contiene cafeína. Su contenido de proteína es alto, lo mejor es que no contiene azúcares añadidos, únicamente azúcares naturales, y su cantidad extra de agentes activos es alta. </span></p>

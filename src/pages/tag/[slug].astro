@@ -1,52 +1,55 @@
 ---
-import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
-import tagsData from '../../data/tags.json';
+import { SITE_URL } from '../../consts';
+import { agruparEtiquetas, articulosPublicados, etiquetaIndexable, type Grupo } from '../../lib/taxonomia';
+import { breadcrumbList, grafo } from '../../lib/schema';
+import { recortar, tituloPagina } from '../../lib/titulos';
 
 export async function getStaticPaths() {
-  const now = new Date();
-  const posts = (await getCollection('blog')).filter((post) => post.data.pubDate <= now);
-  // Collect all unique tag names across all posts
-  const allTags = new Set();
-  posts.forEach((p) => p.data.tags.forEach((t) => allTags.add(t)));
-
-  return [...allTags].map((tagName) => {
-    const tagPosts = posts.filter((p) => p.data.tags.includes(tagName));
-    const tagData = tagsData.find((t) => t.name === tagName);
-    const slug = tagData?.slug || String(tagName).toLowerCase().replace(/\s+/g, '-');
-    return {
-      params: { slug },
-      props: { name: tagName, posts: tagPosts },
-    };
-  });
+  const posts = await articulosPublicados();
+  return agruparEtiquetas(posts).map((grupo) => ({ params: { slug: grupo.slug }, props: { grupo } }));
 }
 
-const { name, posts } = Astro.props;
-const sortedPosts = posts.sort(
-  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+const { grupo } = Astro.props as { grupo: Grupo };
+const { nombre, posts } = grupo;
+const n = posts.length;
+const url = `${SITE_URL}/tag/${grupo.slug}/`;
+const descripcion = recortar(
+  `${n} artículo${n !== 1 ? 's' : ''} con la etiqueta «${nombre}» en el blog de Miproteina. El más reciente: ${posts[0].data.title}`,
 );
+const jsonLd = grafo([
+  breadcrumbList([
+    { nombre: 'Inicio', url: `${SITE_URL}/` },
+    { nombre: `Etiqueta: ${nombre}`, url },
+  ]),
+]);
 ---
 
-<BaseLayout title={`${name} - Blog Mi Proteína`} description={`Artículos etiquetados con ${name} - Blog Mi Proteína`}>
+<BaseLayout
+  title={tituloPagina(`Etiqueta: ${nombre}`)}
+  description={descripcion}
+  noindex={!etiquetaIndexable(grupo)}
+  jsonLd={jsonLd}
+>
   <section class="max-w-5xl mx-auto px-4 py-12">
     <header class="mb-10">
-      <nav class="text-sm text-[var(--color-brand-gray-500)] mb-2">
+      <nav class="text-sm text-[var(--color-brand-gray-500)] mb-2" aria-label="Ruta de navegación">
         <a href="/" class="hover:text-[var(--color-primary)]">Inicio</a>
         <span class="mx-1">/</span>
         <span>Etiqueta</span>
         <span class="mx-1">/</span>
-        <span class="text-[var(--color-brand-black)]">{name}</span>
+        <span class="text-[var(--color-brand-black)]" aria-current="page">{nombre}</span>
       </nav>
-      <h1 class="text-3xl md:text-4xl font-bold text-[var(--color-brand-black)]">{name}</h1>
+      <h1 class="text-3xl md:text-4xl font-bold text-[var(--color-brand-black)]">{nombre}</h1>
       <p class="mt-2 text-[var(--color-brand-gray-500)]">
-        {sortedPosts.length} artículo{sortedPosts.length !== 1 ? 's' : ''} con esta etiqueta
+        {n} artículo{n !== 1 ? 's' : ''} con esta etiqueta
       </p>
     </header>
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-      {sortedPosts.map((post) => (
-        <PostCard post={post} />
+      {posts.map((post) => (
+        <PostCard post={post} headingLevel={2} />
       ))}
     </div>
   </section>

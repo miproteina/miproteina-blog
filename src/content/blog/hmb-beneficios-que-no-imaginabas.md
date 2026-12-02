@@ -23,7 +23,7 @@ wpId: 351
 <h2>Funciones de este suplemento en el organismo</h2>
 <p>Una de las principales funciones del hmb es evitar la proteólisis, mejorando estados de recuperación, evitar el daño muscular post entrenamiento.</p>
 <p>Para un atleta de alto rendimiento el consumo de hmb deberían ser 3 gramos diarios. Utilizando estos 3 gramos diarios, al evitar la pérdida de masa muscular, favorecerá los procesos de ganancia muscular.</p>
-<p>Algunas proteínas contienen este componente, este es el caso de la <a href="https://miproteina.com.co/neopharma/whey-standard/">High Standard Whey</a>, con un gramo de este  es una muy buena opción para después de entrenar.</p>
+<p>Algunas proteínas contienen este componente, este es el caso de la <a href="https://miproteina.com.co/proteinas/">High Standard Whey</a>, con un gramo de este  es una muy buena opción para después de entrenar.</p>
 <p>Favoreciendo los procesos de recuperación , ganancia de masa muscular, mejorando el rendimiento físico y sensación de bienestar muscular.</p>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1184" src="https://cdn.miproteina.com.co/blog/2021/05/quemadores-grasa-protein-1.jpg" alt="" width="1000" height="563" /></p>
 <h2>¡El hmb aumenta la testosterona!</h2>
