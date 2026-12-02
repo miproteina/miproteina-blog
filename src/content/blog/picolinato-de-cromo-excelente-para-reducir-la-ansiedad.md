@@ -35,8 +35,8 @@ wpId: 367
 <li>Es uno de los suplementos con más funcionamiento</li>
 <li>Suprime el apetito</li>
 <li>Ayuda a bajar de peso, y conseguir el objetivo que deseas.</li>
-<li>Puedes consumirlo en proteínas que ya incluyen este componente como son la <strong><a href="https://miproteina.com.co/allen-nutrition/magfyt-whey-hydrolyzed/?id=359">Magfit</a> </strong>y la<strong> <a href="https://miproteina.com.co/nutramerican-pharma/bipro-lite/?id=96">Bi-pro Lite</a></strong></li>
-<li>También se combina con quemadores de grasa para una mayor efectividad como es el caso del <a href="https://miproteina.com.co/healthy-sports/esquare/?id=345"><strong>Esquare</strong></a></li>
+<li>Puedes consumirlo en proteínas que ya incluyen este componente como son la <strong><a href="https://miproteina.com.co/proteina-aislada-isolate/">Magfit</a> </strong>y la<strong> <a href="https://miproteina.com.co/nutramerican-pharma/bipro-lite/">Bi-pro Lite</a></strong></li>
+<li>También se combina con quemadores de grasa para una mayor efectividad como es el caso del <strong>Esquare</strong></li>
 <li>Permite tener un mayor control de azúcar en la sangre.</li>
 <li>Reduce el consumo externo de insulina por parte de pacientes con diabetes,</li>
 <li>Este puede ser consumido durante un semestre continuo y suspenderlo durante 1 mes para descansar</li>

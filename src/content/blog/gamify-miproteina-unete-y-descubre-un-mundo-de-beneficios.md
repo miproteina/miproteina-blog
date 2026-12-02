@@ -26,13 +26,13 @@ wpId: 1466
 <p>Cada vez que adquieras tus <strong><a href="https://miproteina.com.co/deseo-aumentar-mi-fuerza-fisica/">suplementos favoritos</a></strong> en miproteina.com.co o en nuestras tiendas físicas, acumularás puntos que te acercarán más a desbloquear recompensas emocionantes. ¡Es como ganar mientras compras!</li>
 <li>
 <h4><strong>Escalada de Niveles:</strong></h4>
-<p>Con Gamify Miproteina, con los puntos <strong><a href="https://miproteina.com.co/niveles/">avanzaras de nivel</a></strong>! A medida que acumules más puntos, alcanzarás nuevos niveles en el programa, desbloqueando <strong>beneficios cada vez más exclusivos</strong> y emocionantes. Desde descuentos especiales hasta envios gratuitos, ¡las posibilidades son infinitas!</li>
+<p>Con Gamify Miproteina, con los puntos <strong>avanzaras de nivel</strong>! A medida que acumules más puntos, alcanzarás nuevos niveles en el programa, desbloqueando <strong>beneficios cada vez más exclusivos</strong> y emocionantes. Desde descuentos especiales hasta envios gratuitos, ¡las posibilidades son infinitas!</li>
 <li>
 <h4><strong>Puntos que Nunca Caducan:</strong></h4>
 <p>Olvídate de los puntos que caducan. En Gamify Miproteina, tus puntos son tuyos para siempre. Mientras mantengas tu cuenta activa, tus puntos permanecerán disponibles para que los utilices cuando lo desees. Es una <a href="https://miproteina.com.co/micuenta/"><strong>recompensa que perdura en el tiempo</strong></a>.</li>
 <li>
 <h4><strong>Beneficios Exclusivos:</strong></h4>
-<p>¿Te imaginas tener acceso a beneficios exclusivos que solo están disponibles para los miembros de Gamify Miproteina? Desde dinero para tus compras hasta eventos especiales, ser parte de nuestro programa de lealtad te garantiza una<a href="https://miproteina.com.co/tabla-clasificacion/"><strong> experiencia única y privilegiada</strong>.</a></li>
+<p>¿Te imaginas tener acceso a beneficios exclusivos que solo están disponibles para los miembros de Gamify Miproteina? Desde dinero para tus compras hasta eventos especiales, ser parte de nuestro programa de lealtad te garantiza una<strong> experiencia única y privilegiada</strong>.</li>
 </ol>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1474" src="https://cdn.miproteina.com.co/blog/2024/05/woman-screaming-after-hearing-great-news-1.jpg" alt="" width="1500" height="1500" /></p>
 <h3><strong>¡Únete a Gamify de  Grupo Miproteina Hoy Mismo!</strong></h3>

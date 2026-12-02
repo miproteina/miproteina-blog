@@ -26,7 +26,7 @@ wpId: 1563
 <ul>
 <li style="list-style-type: none;">
 <ul>
-<li><strong><a href="https://miproteina.com.co/proteina-concentrada/">Proteína Aislada</a>:</strong> Es ideal para personas con intolerancia a la lactosa o quienes están en programas de pérdida de peso, ya que es baja en calorías y grasas. También es adecuada para atletas que buscan una rápida absorción post-entrenamiento.</li>
+<li><strong><a href="https://miproteina.com.co/proteina-aislada-isolate/">Proteína Aislada</a>:</strong> Es ideal para personas con intolerancia a la lactosa o quienes están en programas de pérdida de peso, ya que es baja en calorías y grasas. También es adecuada para atletas que buscan una rápida absorción post-entrenamiento.</li>
 <li><a href="https://miproteina.com.co/proteina-concentrada/"><strong>Proteína Concentrada:</strong></a> Recomendable para aquellos que desean aumentar masa muscular y necesitan una fuente de energía adicional. Es una buena opción para ser consumida antes de entrenamientos intensos.</li>
 </ul>
 </li>

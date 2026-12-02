@@ -22,7 +22,7 @@ wpId: 546
 <p>Entre la gran variedad de suplementos que podemos encontrar en las tiendas especializadas, la l-arginina es uno de los más efectivos.</p>
 <p>Una de sus grandes propiedades es la de ser un precursor del óxido nítrico, un producto muy utilizado como pre-entrenamiento entre los atletas y demás en el gimnasio, por considerarse uno de los pilares de la suplementación de culturistas y otros deportistas</p>
 <h2>Función de la L-arginina</h2>
-<p>Su función principal es la de ser un <a href="https://miproteina.com.co/ultimate/l-arginine/?id=245"><strong>precursor del óxido nítrico</strong></a>, y por ello muchos suplementos pre entrenamiento llevan este ingrediente.</p>
+<p>Su función principal es la de ser un <a href="https://miproteina.com.co/aminoacidos/"><strong>precursor del óxido nítrico</strong></a>, y por ello muchos suplementos pre entrenamiento llevan este ingrediente.</p>
 <p>Pero, ¿Qué es el oxido nítrico? En esencia, permite que se transporte mayor cantidad de nutrientes y oxígeno a través de la sangre gracias a la vasodilatación que provoca.</p>
 <p>&nbsp;</p>
 <ul>

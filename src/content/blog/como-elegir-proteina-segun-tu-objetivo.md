@@ -26,7 +26,7 @@ Antes de mirar un solo tarro, contesta esto:
 - **¿Quieres perder grasa conservando músculo?** La proteína es tu mejor aliada porque es el macronutriente más saciante. Aquí una proteína con menos carbohidratos (aislada) puede tener sentido, pero no es obligatorio.
 - **¿Quieres mantener peso y mejorar recuperación?** Cualquier proteína de calidad hace el trabajo.
 
-El 80% de personas que compran proteína no tienen claro su objetivo. Por eso terminan cambiando de producto cada mes y diciendo que "ninguno funciona". Si quieres entender mejor los fundamentos, lee [qué función cumplen los macronutrientes](/blog/que-funcion-cumplen-los-macronutrientes/).
+El 80% de personas que compran proteína no tienen claro su objetivo. Por eso terminan cambiando de producto cada mes y diciendo que "ninguno funciona". Si quieres entender mejor los fundamentos, lee [qué función cumplen los macronutrientes](/que-funcion-cumplen-los-macronutrientes/).
 
 ## Mito vs Realidad: la proteína más cara NO es la mejor
 
@@ -58,7 +58,7 @@ No asumas que te cae mal "la proteína". Probablemente te cae mal la lactosa. Ca
 - **Lactosa**: moderada (3-8 g por porción)
 - **Mejor para**: la mayoría de personas que entrenan y no tienen problemas con lácteos
 
-La concentrada tiene un perfil de aminoácidos excelente y es la que mejor relación costo-beneficio ofrece. Si no te da problemas digestivos, no tienes razón para comprar otra cosa. Puedes [ver proteínas concentradas en MiProteina](https://miproteina.com.co/categorias/proteinas/proteina-concentrada){rel="noopener"} para comparar opciones y precios.
+La concentrada tiene un perfil de aminoácidos excelente y es la que mejor relación costo-beneficio ofrece. Si no te da problemas digestivos, no tienes razón para comprar otra cosa. Puedes [ver proteínas concentradas en MiProteina](https://miproteina.com.co/proteina-concentrada/) para comparar opciones y precios.
 
 ### Whey aislada — para los sensibles a la lactosa (no para impresionar)
 
@@ -68,7 +68,7 @@ La concentrada tiene un perfil de aminoácidos excelente y es la que mejor relac
 - **Lactosa**: mínima (<1 g por porción)
 - **Mejor para**: personas con intolerancia a lactosa o en déficit calórico estricto
 
-La aislada no es "mejor" que la concentrada. Es más procesada para eliminar lactosa y grasa. Si no eres intolerante, estás pagando el doble por una diferencia que no vas a notar en tus resultados. Si la lactosa sí es un problema, [revisa las proteínas aisladas en MiProteina](https://miproteina.com.co/categorias/proteinas/proteina-aislada-isolate){rel="noopener"} para encontrar opciones que se ajusten a tu presupuesto. Para profundizar, revisa [aislada o concentrada: elige tu proteína](/blog/aislada-o-concentrada-elige-tu-proteina/).
+La aislada no es "mejor" que la concentrada. Es más procesada para eliminar lactosa y grasa. Si no eres intolerante, estás pagando el doble por una diferencia que no vas a notar en tus resultados. Si la lactosa sí es un problema, [revisa las proteínas aisladas en MiProteina](https://miproteina.com.co/proteina-aislada-isolate/) para encontrar opciones que se ajusten a tu presupuesto. Para profundizar, revisa [aislada o concentrada: elige tu proteína](/aislada-o-concentrada-elige-tu-proteina/).
 
 ### Proteína vegana — útil pero incompleta
 
@@ -77,7 +77,7 @@ La aislada no es "mejor" que la concentrada. Es más procesada para eliminar lac
 - **Trade-off principal**: las proteínas vegetales individuales son **incompletas** — les faltan aminoácidos esenciales
 - **Mejor para**: veganos, personas con alergia a lácteos, o quienes buscan variedad
 
-Aquí hay que ser honestos: un estudio en *Nutrients* comparó whey vs proteína de guisante y encontró que la whey producía una **mayor síntesis de proteína muscular** en las 3 horas post-consumo. Las proteínas veganas pueden funcionar, pero necesitas combinar fuentes (guisante + arroz, por ejemplo) para obtener un perfil completo de aminoácidos. Si buscas opciones plant-based, [explora las proteínas vegetales en MiProteina](https://miproteina.com.co/categorias/proteinas/proteina-vegetal){rel="noopener"}. Para más contexto, lee [proteina vegana: todo lo que no sabías](/blog/proteina-vegana-todo-lo-que-no-sabias/).
+Aquí hay que ser honestos: un estudio en *Nutrients* comparó whey vs proteína de guisante y encontró que la whey producía una **mayor síntesis de proteína muscular** en las 3 horas post-consumo. Las proteínas veganas pueden funcionar, pero necesitas combinar fuentes (guisante + arroz, por ejemplo) para obtener un perfil completo de aminoácidos. Si buscas opciones plant-based, [explora las proteínas vegetales en MiProteina](https://miproteina.com.co/proteina-vegetal/). Para más contexto, lee [proteina vegana: todo lo que no sabías](/proteina-vegana-todo-lo-que-no-sabias/).
 
 ![Comparacion visual de diferentes tipos de proteina en polvo whey concentrada aislada y vegana](https://images.pexels.com/photos/11501481/pexels-photo-11501481.jpeg?auto=compress&cs=tinysrgb&w=800)
 
@@ -91,7 +91,7 @@ La cantidad de proteína que necesitas no es un número fijo. Depende de tu peso
 
 Hagamos números: si pesas 75 kg y entrenas 4 veces por semana, necesitas entre **120 g y 165 g de proteína diarios**. No los 60 g que te dice tu nutricionista de la EPS. Un scoop de proteína te da ~25 g. El resto viene de comida real — pollo, huevos, yogur, atún, carne magra. El suplemento **complementa** tu alimentación, no la reemplaza.
 
-Para entender el timing óptimo, revisa [proteina whey: cuando tomarla para mejores resultados](/blog/proteina-whey-cuando-tomarla/).
+Para entender el timing óptimo, revisa [proteina whey: cuando tomarla para mejores resultados](/proteina-whey-cuando-tomarla/).
 
 ## Lo que te venden vs Lo que funciona: errores al comprar
 
@@ -114,15 +114,15 @@ Cuando tengas el tarro en la mano, busca esto:
 3. **Aminoácidos añadidos** — Algunas marcas baratas agregan glicina o taurina para inflar el número de proteína en la etiqueta. Es un truco viejo llamado "amino spiking"
 4. **Certificaciones** — Informed Choice, NSF, o al menos registro INVIMA vigente
 
-Para complementar este tema, revisa [proteina whey: cuando tomarla para mejores resultados](/blog/proteina-whey-cuando-tomarla/).
+Para complementar este tema, revisa [proteina whey: cuando tomarla para mejores resultados](/proteina-whey-cuando-tomarla/).
 
 ## Productos Recomendados
 
 Si ya tienes claro qué tipo de proteína necesitas, estas son opciones con buena relación calidad-precio disponibles en Colombia:
 
-- [**Whey Pro** (4.4 lb, $280.000)](https://miproteina.com.co/categorias/proteinas/proteina-concentrada){rel="noopener"} — concentrada nacional, mejor costo-beneficio del mercado
-- [**Iso Pro** (2.2 lb, $230.000)](https://miproteina.com.co/categorias/proteinas/proteina-aislada-isolate){rel="noopener"} — si buscas aislada sin pagar de más
-- [**Vegan Proteína** (Caja x 12, $94.000)](https://miproteina.com.co/categorias/proteinas/proteina-vegetal){rel="noopener"} — opción plant-based accesible
+- [**Whey Pro** (4.4 lb, $280.000)](https://miproteina.com.co/proteina-concentrada/) — concentrada nacional, mejor costo-beneficio del mercado
+- [**Iso Pro** (2.2 lb, $230.000)](https://miproteina.com.co/proteina-aislada-isolate/) — si buscas aislada sin pagar de más
+- [**Vegan Proteína** (Caja x 12, $94.000)](https://miproteina.com.co/proteina-vegetal/) — opción plant-based accesible
 
 ## Conclusión
 
@@ -130,4 +130,4 @@ La mejor proteína no es la más costosa ni la que tiene el marketing más agres
 
 ### CTA
 
-Si quieres empezar hoy con una opcion facil y rapida, mira [desayuno alto en proteina en 10 minutos](/blog/desayuno-alto-en-proteina-en-10-minutos/). Y si aún no tienes claro si necesitas suplementar o cuánto, empieza por entender [qué función cumplen los macronutrientes](/blog/que-funcion-cumplen-los-macronutrientes/) en tu cuerpo.
+Si quieres empezar hoy con una opcion facil y rapida, mira [desayuno alto en proteina en 10 minutos](/desayuno-alto-en-proteina-en-10-minutos/). Y si aún no tienes claro si necesitas suplementar o cuánto, empieza por entender [qué función cumplen los macronutrientes](/que-funcion-cumplen-los-macronutrientes/) en tu cuerpo.

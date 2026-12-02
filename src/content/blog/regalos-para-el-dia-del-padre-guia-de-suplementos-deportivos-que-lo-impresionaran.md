@@ -47,7 +47,7 @@ wpId: 1068
 <li> Entrenamiento con peso adecuado y cantidad alta de repeticiones</li>
 <li>Alimentos bajos en calorías</li>
 <li>Proteínas <strong><a href="https://miproteina.com.co/proteina-aislada-isolate/">hidrolizadas o aisladas</a></strong> para una mayor absorción de proteínas con porcentaje muy bajo de calorías</li>
-<li>Utilizar <strong><a href="https://miproteina.com.co/perdida-de-peso/">quemadores</a></strong> o productos que produzcan termogénesis</li>
+<li>Utilizar <strong><a href="https://miproteina.com.co/quiero-perder-peso-y-adelgazar/">quemadores</a></strong> o productos que produzcan termogénesis</li>
 <li>Picolinato de chromo para reducir la ansiedad de comer</li>
 </ol>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1083" src="https://cdn.miproteina.com.co/blog/2023/06/opinion-primer-hombres-mujer-entrenamiento-gimnasio-2.jpg" alt="" width="2500" height="1200" /></p>

@@ -14,7 +14,7 @@ wpSlug: "proteina-whey-cuando-tomarla"
 
 La "ventana anabólica" de 30 minutos es un mito que viene de los años 90. La ciencia moderna dice que tienes una ventana de 4-6 horas para consumir proteína después de entrenar, no 30 minutos. Si te estás apurando para batir tu scoop en el vestuario del gym como si tu músculo fuera a desaparecer en media hora, puedes relajarte. Tu cuerpo no funciona así.
 
-La proteína whey es una de las formas más prácticas de llegar a tu meta diaria de proteína, especialmente cuando tienes poco tiempo para cocinar. Puedes [encontrar tu whey en MiProteina](https://miproteina.com.co/categorias/proteinas/proteina-concentrada){rel="noopener"} para comparar marcas y precios. Pero el cuándo tomarla importa mucho menos que el cuánta tomas en total. Vamos a desmontar los mitos y darte un protocolo real.
+La proteína whey es una de las formas más prácticas de llegar a tu meta diaria de proteína, especialmente cuando tienes poco tiempo para cocinar. Puedes [encontrar tu whey en MiProteina](https://miproteina.com.co/proteina-concentrada/) para comparar marcas y precios. Pero el cuándo tomarla importa mucho menos que el cuánta tomas en total. Vamos a desmontar los mitos y darte un protocolo real.
 
 ![Infografia whey protein: mejores momentos del dia para tomarla segun objetivo de ganancia muscular o perdida de grasa](/blog/infographics/whey-cuando-tomarla-guia.svg)
 
@@ -58,7 +58,7 @@ Rápido y cómodo para iniciar recuperación. No necesitas batirlo en el vestuar
 Si tu desayuno habitual tiene menos de 15 g de proteína, un scoop de whey con avena o fruta puede ser la diferencia entre empezar el día con 25 g de proteína o con 5 g.
 
 ### Momento 3: Media tarde (para evitar llegar con hambre extrema a la cena)
-El momento de las 4-5 pm es donde la mayoría de personas se salen del plan. Un batido o un [snack alto en proteína](/blog/3-snacks-altos-en-proteina-para-la-tarde/) mantiene la saciedad y evita que ataques la nevera a las 7 pm.
+El momento de las 4-5 pm es donde la mayoría de personas se salen del plan. Un batido o un [snack alto en proteína](/3-snacks-altos-en-proteina-para-la-tarde/) mantiene la saciedad y evita que ataques la nevera a las 7 pm.
 
 ![Batido de proteina whey y reloj mostrando el momento ideal para consumirla despues de entrenar](https://images.pexels.com/photos/4378523/pexels-photo-4378523.jpeg?auto=compress&cs=tinysrgb&w=800)
 
@@ -70,7 +70,7 @@ Como referencia general para personas activas:
 - Si estás en déficit calórico: apunta al rango alto (2.0-2.2 g/kg) para preservar masa muscular.
 - Si estás en superávit: el rango bajo (1.6-1.8 g/kg) es suficiente.
 
-Si aún no tienes clara tu estrategia de alimentos, te puede ayudar leer [cómo elegir proteína según tu objetivo](/blog/como-elegir-proteina-segun-tu-objetivo/).
+Si aún no tienes clara tu estrategia de alimentos, te puede ayudar leer [cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/).
 
 ## Plantilla práctica para usar whey sin complicarte
 
@@ -104,15 +104,15 @@ Si un día entrenas y necesitas más, agregas medio scoop o un snack proteico. S
 - **Concentrada:** buena relación costo-beneficio para la mayoría. ~70-80% de proteína por scoop, con algo de lactosa y grasa.
 - **Aislada:** opción útil si tienes digestión sensible a lactosa. ~85-90% de proteína, casi sin lactosa. Más cara pero más limpia.
 
-Puedes profundizar aquí: [aislada o concentrada: elige tu proteína](/blog/aislada-o-concentrada-elige-tu-proteina/).
+Puedes profundizar aquí: [aislada o concentrada: elige tu proteína](/aislada-o-concentrada-elige-tu-proteina/).
 
 ## Productos Recomendados
 
 Si necesitas una whey de calidad para tu rutina diaria, estas son opciones sólidas con envío a toda Colombia:
 
-- [**100% Whey Gold Standard** (5 lb, $459.900)](https://miproteina.com.co/categorias/proteinas/proteina-concentrada){rel="noopener"} — el gold standard de Optimum Nutrition, una de las más vendidas del mundo
-- [**Whey Pro** (4.4 lb, $280.000)](https://miproteina.com.co/categorias/proteinas/proteina-concentrada){rel="noopener"} — opción nacional con excelente relación costo-beneficio y envío gratis
-- [**Iso Pro** (2.2 lb, $230.000)](https://miproteina.com.co/categorias/proteinas/proteina-aislada-isolate){rel="noopener"} — si prefieres aislada para evitar lactosa
+- [**100% Whey Gold Standard** (5 lb, $459.900)](https://miproteina.com.co/proteina-concentrada/) — el gold standard de Optimum Nutrition, una de las más vendidas del mundo
+- [**Whey Pro** (4.4 lb, $280.000)](https://miproteina.com.co/proteina-concentrada/) — opción nacional con excelente relación costo-beneficio y envío gratis
+- [**Iso Pro** (2.2 lb, $230.000)](https://miproteina.com.co/proteina-aislada-isolate/) — si prefieres aislada para evitar lactosa
 
 ## Conclusión
 
@@ -120,4 +120,4 @@ La whey funciona mejor cuando es parte de una estrategia simple: objetivo claro,
 
 ### CTA
 
-Si quieres una idea fácil para hoy, revisa estas opciones: [3 snacks altos en proteína para la tarde](/blog/3-snacks-altos-en-proteina-para-la-tarde/). Y si necesitas entender mejor los macronutrientes, lee [qué función cumplen los macronutrientes](/blog/que-funcion-cumplen-los-macronutrientes/).
+Si quieres una idea fácil para hoy, revisa estas opciones: [3 snacks altos en proteína para la tarde](/3-snacks-altos-en-proteina-para-la-tarde/). Y si necesitas entender mejor los macronutrientes, lee [qué función cumplen los macronutrientes](/que-funcion-cumplen-los-macronutrientes/).

@@ -45,9 +45,9 @@ wpId: 627
 <p><em>¡Cuando tienes tu objetivo claro una ayuda no esta de mas! </em></p>
 <p>Por eso en miproteina contamos con asesores listos para guiarte en tu proceso de definición, así que te damos nuestro top 5 de productos para fase de definición:</p>
 <ol>
-<li><a href="https://miproteina.com.co/prosupps/l-carnitine-ignite/?id=566">L-Carnitina</a></li>
-<li><a href="https://miproteina.com.co/allen-nutrition/magfyt-whey-hydrolyzed/?id=359">Proteína Limpia con Picolinato de Cromo</a></li>
-<li><a href="https://miproteina.com.co/muscletech/hydroxycut-elite/?id=573">Quemador de grasa </a></li>
-<li><a href="https://miproteina.com.co/dragon-pharma/dry-up/?id=645">Diurético</a></li>
-<li><a href="https://miproteina.com.co/gmn/cla/?id=706">Cla</a></li>
+<li><a href="https://miproteina.com.co/oxidacion-de-grasa/">L-Carnitina</a></li>
+<li><a href="https://miproteina.com.co/proteina-aislada-isolate/">Proteína Limpia con Picolinato de Cromo</a></li>
+<li><a href="https://miproteina.com.co/termogenicos/">Quemador de grasa </a></li>
+<li>Diurético</li>
+<li><a href="https://miproteina.com.co/oxidacion-de-grasa/">Cla</a></li>
 </ol>

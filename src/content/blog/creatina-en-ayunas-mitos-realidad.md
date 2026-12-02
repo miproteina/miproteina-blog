@@ -64,13 +64,13 @@ Al final de la cuarta semana, ambos métodos llegan al mismo nivel. El "cuando" 
 
 ## Dosis práctica para la mayoría
 
-- **3 a 5 g al día** de creatina monohidratada — la forma más estudiada y económica. [Ver creatinas en MiProteina](https://miproteina.com.co/categorias/creatinas/creatina-monohidrata){rel="noopener"} para opciones con envío a toda Colombia.
+- **3 a 5 g al día** de creatina monohidratada — la forma más estudiada y económica. [Ver creatinas en MiProteina](https://miproteina.com.co/creatina-monohidrata/) para opciones con envío a toda Colombia.
 - También en días de descanso — la creatina no es solo para días de entreno
-- Acompáñala con hidratación adecuada (agua y electrolitos si sudas mucho). Revisa [cuánta agua tomar si entrenas](/blog/cuanta-agua-tomar-si-entrenas/) para más detalles.
+- Acompáñala con hidratación adecuada (agua y electrolitos si sudas mucho). Revisa [cuánta agua tomar si entrenas](/cuanta-agua-tomar-si-entrenas/) para más detalles.
 
 ![Cucharada medidora de creatina monohidratada lista para preparar](https://images.pexels.com/photos/13779103/pexels-photo-13779103.jpeg?auto=compress&cs=tinysrgb&w=800)
 
-Si todavía tienes dudas con la estrategia de carga, revisa también [fase de carga de creatina: sí o no](/blog/creatina-carga-si-o-no/).
+Si todavía tienes dudas con la estrategia de carga, revisa también [fase de carga de creatina: sí o no](/creatina-carga-si-o-no/).
 
 ## ¿Cuándo podría convenirte evitarla en ayunas?
 
@@ -79,7 +79,7 @@ En algunas personas, tomarla sin comida puede generar ligera molestia digestiva.
 1. **Toma la dosis con el desayuno o post-entreno.** No pierdes nada en efectividad y ganas en confort.
 2. **Divide la dosis** si tomas más de 5 g (ejemplo: 2.5 g en la mañana + 2.5 g en la tarde). Reduce la carga sobre el sistema digestivo.
 3. **Mantente en la misma marca por varias semanas** para evaluar bien. Cambiar de marca cada semana no te da información suficiente para saber si el problema es la creatina en general o una marca específica.
-4. **Prueba con micronizada** si la monohidratada estándar te cae mal. La micronizada se disuelve mejor y algunos reportan mejor tolerancia. Más info en [creatina monohidratada y micronizada: diferencias](/blog/creatina-monohidratada-y-micronizada-diferencias/).
+4. **Prueba con micronizada** si la monohidratada estándar te cae mal. La micronizada se disuelve mejor y algunos reportan mejor tolerancia. Más info en [creatina monohidratada y micronizada: diferencias](/creatina-monohidratada-y-micronizada-diferencias/).
 
 ## Protocolo práctico: cómo organizar tu dosis
 
@@ -115,8 +115,8 @@ La regla es simple: ancla la creatina a algo que ya haces todos los días. No cr
 
 Si necesitas una creatina confiable para empezar tu protocolo de 3-5 g diarios:
 
-- [**Creatine Monohydrate Nutrex** (2.2 lb, $220.000)](https://miproteina.com.co/categorias/creatinas/creatina-monohidrata){rel="noopener"} — monohidratada pura, rinde meses con dosis estándar
-- [**Celltech Performance** (3 lb, $190.000)](https://miproteina.com.co/categorias/creatinas/otras-creatinas){rel="noopener"} — creatina con carbohidratos para quienes buscan volumen y fuerza
+- [**Creatine Monohydrate Nutrex** (2.2 lb, $220.000)](https://miproteina.com.co/creatina-monohidrata/) — monohidratada pura, rinde meses con dosis estándar
+- [**Celltech Performance** (3 lb, $190.000)](https://miproteina.com.co/otras-creatinas/) — creatina con carbohidratos para quienes buscan volumen y fuerza
 
 ## Conclusión
 
@@ -124,4 +124,4 @@ Tomar creatina en ayunas **puede funcionar**, pero no es superior por sí solo. 
 
 ### CTA
 
-¿Quieres combinar creatina con proteína para potenciar recuperación? Mira esta guía: [proteína y creatina: el match perfecto](/blog/proteina-y-creatina-el-match-perfecto/). Y si quieres entender mejor todos los beneficios de la creatina, revisa [beneficios de la creatina](/blog/beneficios-de-la-creatina-2/).
+¿Quieres combinar creatina con proteína para potenciar recuperación? Mira esta guía: [proteína y creatina: el match perfecto](/proteina-y-creatina-el-match-perfecto/). Y si quieres entender mejor todos los beneficios de la creatina, revisa [beneficios de la creatina](/beneficios-de-la-creatina-2/).

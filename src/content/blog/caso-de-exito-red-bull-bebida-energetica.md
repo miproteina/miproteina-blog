@@ -35,7 +35,7 @@ wpId: 1131
 <h3>¿Los atletas pueden consumir RedBull?</h3>
 <p>El consumo de Red Bull u otras bebidas energéticas por parte de atletas profesionales es un tema que ha generado debates y opiniones encontradas en la comunidad deportiva y médica. Aquí hay algunos aspectos a considerar:</p>
 <ol>
-<li><strong>Contenido de Cafeína:</strong> Red Bull contiene <a href="https://miproteina.com.co/muscle-power/caffeine-muscle-power/?id=856"><strong>cafeína, un estimulante que puede mejorar temporalmente el estado de alerta y la concentración</strong></a>, lo que puede ser beneficioso en ciertos deportes. Sin embargo, el consumo excesivo de cafeína puede llevar a nerviosismo, insomnio, taquicardia y otros efectos secundarios no deseados.</li>
+<li><strong>Contenido de Cafeína:</strong> Red Bull contiene <strong>cafeína, un estimulante que puede mejorar temporalmente el estado de alerta y la concentración</strong>, lo que puede ser beneficioso en ciertos deportes. Sin embargo, el consumo excesivo de cafeína puede llevar a nerviosismo, insomnio, taquicardia y otros efectos secundarios no deseados.</li>
 </ol>
 <p>Los atletas deben moderar su ingesta de cafeína y tener en cuenta su tolerancia individual.</p>
 <ol>
@@ -47,5 +47,5 @@ wpId: 1131
 <li><strong>Salud Cardiovascular:</strong> La cafeína en Red Bull puede aumentar la frecuencia cardíaca y la presión arterial. Los atletas con problemas cardíacos o hipertensión deben ser especialmente cautelosos.</li>
 <li><strong>Interacciones con Medicamentos o Suplementos:</strong> Los atletas que toman medicamentos o suplementos deben considerar posibles interacciones con la cafeína y otros ingredientes de las bebidas energéticas.</li>
 </ol>
-<p>En general, <strong>no se recomienda el consumo regular de bebidas energéticas como una parte fundamental de la dieta de un atleta profesional.</strong> En su lugar, es preferible que los atletas se centren en una alimentación equilibrada y en la <a href="https://miproteina.com.co/nutramerican-pharma/energy-x/?id=220"><strong>hidratación adecuada</strong> </a>para satisfacer sus necesidades nutricionales y de rendimiento.</p>
+<p>En general, <strong>no se recomienda el consumo regular de bebidas energéticas como una parte fundamental de la dieta de un atleta profesional.</strong> En su lugar, es preferible que los atletas se centren en una alimentación equilibrada y en la <strong>hidratación adecuada</strong> para satisfacer sus necesidades nutricionales y de rendimiento.</p>
 <p>La cafeína y otros estimulantes pueden utilizarse con moderación antes o durante eventos deportivos específicos para obtener un impulso de energía, pero siempre bajo la supervisión de profesionales de la salud o nutricionistas.</p>

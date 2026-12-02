@@ -44,4 +44,4 @@ wpId: 465
 5. Para quemar las grasas se requiere de un proceso de movilización de grasas, y una buena hidratación, un buen porcentaje de agua ayuda a acelerar el proceso de quema de grasas.<br />
 6. Si dejas de consumir agua abundantemente, puede disminuir tu energía, un consumo menos del 2 % normal reducirá tu circulación y tu energía entre otras cosas.</p>
 <p>En cada proceso que el organismo acciona para movilizar y quemar las grasas  se requiere agua como mediador metabólico y también, para eliminar sustancias de desecho.</p>
-<p>Además si sientes que necesitas hidratación extra cuando estés practicando algún deporte o en el gym, consulta cual de nuestros <strong><a href="https://miproteina.com.co/titanium/">hidratantes deportivos</a></strong> te puede ayudar.</p>
+<p>Además si sientes que necesitas hidratación extra cuando estés practicando algún deporte o en el gym, consulta cual de nuestros <strong>hidratantes deportivos</strong> te puede ayudar.</p>

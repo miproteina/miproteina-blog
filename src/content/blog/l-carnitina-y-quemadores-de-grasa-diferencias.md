@@ -29,9 +29,9 @@ wpId: 589
 <li>Protege el musculo</li>
 <li>Ayuda al alcanzar una recuperación muscular más rápida</li>
 <li>Excelente opción para aquellas personas que no pueden consumir cafeína</li>
-<li>Suplemento de fácil absorción en presentación liquida como <strong><em><a href="https://miproteina.com.co/healthy-sports/l-carnitinee-3000mg/?id=499">L-carnitina 1500 de Healthy sports</a></em></strong></li>
+<li>Suplemento de fácil absorción en presentación liquida como <strong><em><a href="https://miproteina.com.co/oxidacion-de-grasa/">L-carnitina 1500 de Healthy sports</a></em></strong></li>
 </ul>
-<p>La diferencia entre los miligramos de las L-carnitinas dependerá de la cantidad de componentes ;mientras que algunas marcas como la <strong><em><a href="https://miproteina.com.co/prosupps/l-carnitine-ignite/?id=566">L-carnitine Ignite de Prosupps</a></em></strong> presentan una versión con Termogénico y dosis de cafeína sutil para un efecto mayor.</p>
+<p>La diferencia entre los miligramos de las L-carnitinas dependerá de la cantidad de componentes ;mientras que algunas marcas como la <strong><em><a href="https://miproteina.com.co/oxidacion-de-grasa/">L-carnitine Ignite de Prosupps</a></em></strong> presentan una versión con Termogénico y dosis de cafeína sutil para un efecto mayor.</p>
 <h2>¿Qué son los quemadores de grasa?</h2>
 <p>Este tipo de productos se reconocen por sus componentes como:</p>
 <ul>

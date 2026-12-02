@@ -20,7 +20,7 @@ wpId: 337
 ---
 <p style="text-align: center;"><em>La perdida de grasa es un hecho evidente que muchos no saben como atacar</em></p>
 <p>Existe mucha controversia con respecto cuales son las mejores horas para la perdida de grasa, asociándolos a algo externo, cuando en realidad el proceso es mas interno y depende de cada uno.</p>
-<p>Bien sea en la mañana, tarde o noche, la perdida de grasa parte de la alimentación, continua con el entrenamiento y finaliza con la <strong><a href="https://miproteina.com.co/titanium/bebida-hidratante-power/?id=235">hidratación.</a></strong></p>
+<p>Bien sea en la mañana, tarde o noche, la perdida de grasa parte de la alimentación, continua con el entrenamiento y finaliza con la <strong>hidratación.</strong></p>
 <p>Sin embargo, los entrenos en las mañanas promueven una perdida de grasa optima si se hace de la forma indicada, y en Miproteina te enseñamos como.</p>
 <h2>Reduce los niveles de grasa en horas de la mañana</h2>
 <ol>
@@ -41,7 +41,7 @@ wpId: 337
 <p>Si tu cuerpo no esta bien hidratado será imposible alcanzar una perdida de grasa que se deba al gasto calórico que tu cuerpo esta produciendo por la actividad física, al contrario podría convertirse en una deshidratación rápida.</p>
 <p>Es conocido que si excedes las cantidades y momentos en los que te hidratas pueda que experimentes sensación de llenura y nauseas por el movimiento constante.</p>
 <p>La hidratación ideal se basa en agua y  líquidos que contengan sales minerales, potasio, sodio, electrolitos que además de recuperar tu cuerpo, aporte energía para que continúes con tus actividades.</p>
-<p>También resulta magnifico para este proceso la incorporación de un <strong><a href="https://miproteina.com.co/muscletech/hydroxycut-hardcore-next-gen/?id=339">quemador</a> </strong>o<strong><a href="https://miproteina.com.co/prosupps/l-carnitine-ignite/?id=520"> movilizador de grasas</a></strong> para conseguir tu objetivo</p>
+<p>También resulta magnifico para este proceso la incorporación de un <strong><a href="https://miproteina.com.co/termogenicos/">quemador</a> </strong>o<strong><a href="https://miproteina.com.co/oxidacion-de-grasa/"> movilizador de grasas</a></strong> para conseguir tu objetivo</p>
 <h2>Rutina para la perdida de grasa</h2>
 <ul>
 <li>Levántate a las 6 de la mañana</li>

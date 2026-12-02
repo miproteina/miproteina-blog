@@ -37,7 +37,7 @@ Tu plan mínimo viable necesita:
 - **Rangos de repeticiones** claros (ejemplo: 3 series de 8-12 reps)
 - **Registro simple de cargas** — una nota en el celular sirve
 
-Si necesitas una base concreta, revisa [plan básico de 4 días para principiantes](/blog/plan-basico-4-dias-para-principiantes/). No necesitas diseñar nada desde cero. Solo necesitas seguir algo que tenga sentido.
+Si necesitas una base concreta, revisa [plan básico de 4 días para principiantes](/plan-basico-4-dias-para-principiantes/). No necesitas diseñar nada desde cero. Solo necesitas seguir algo que tenga sentido.
 
 ### El error detrás del error
 
@@ -88,7 +88,7 @@ Los números que importan para un principiante:
 
 No necesitas una báscula de comida ni contar cada caloría desde el día uno. Pero sí necesitas saber cuánta proteína comes aproximadamente. Un simple registro de 3 días en MyFitnessPal o una nota en el celular te da una foto clara de dónde estás.
 
-Te recomendamos complementar con [cuánta agua tomar si entrenas regularmente](/blog/cuanta-agua-tomar-si-entrenas/).
+Te recomendamos complementar con [cuánta agua tomar si entrenas regularmente](/cuanta-agua-tomar-si-entrenas/).
 
 ## 5) Cambiar rutina cada semana
 
@@ -125,4 +125,4 @@ No necesitas hacerlo perfecto; necesitas hacerlo sostenido. Un plan simple y rep
 
 ### CTA
 
-Si ya llevas semanas sin avances, este siguiente paso te va a servir: [cómo romper un estancamiento en el gym](/blog/como-romper-un-estancamiento-en-el-gym/). Y para mantener la motivación a largo plazo, revisa estos [tips de motivación para hacer ejercicio](/blog/tips-de-motivacion-para-hacer-ejercicio/).
+Si ya llevas semanas sin avances, este siguiente paso te va a servir: [cómo romper un estancamiento en el gym](/como-romper-un-estancamiento-en-el-gym/). Y para mantener la motivación a largo plazo, revisa estos [tips de motivación para hacer ejercicio](/tips-de-motivacion-para-hacer-ejercicio/).

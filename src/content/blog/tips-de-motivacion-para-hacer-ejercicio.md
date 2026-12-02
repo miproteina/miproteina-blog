@@ -65,5 +65,5 @@ La vida de un ser humano pasa por muchas situaciones difíciles superar pero no 
 <ul>
 <li><em>Date un </em><i>empujón</i></li>
 </ul>
-<p>Si el problema es tu fatiga un <a href="https://miproteina.com.co/universal/animal-fury/">pre entreno</a> o <a href="https://miproteina.com.co/titanium/bebida-hidratante-power/">energizante</a> puede reactivar tus ganas para dar todo en el gimnasio; solo recuerda que debes tomar las dosis indicadas en el envase y asesorarte con personal calificado.</p>
+<p>Si el problema es tu fatiga un <a href="https://miproteina.com.co/pre-entrenos/">pre entreno</a> o energizante puede reactivar tus ganas para dar todo en el gimnasio; solo recuerda que debes tomar las dosis indicadas en el envase y asesorarte con personal calificado.</p>
 <p><img loading="lazy" decoding="async" class="aligncenter wp-image-934 " src="https://cdn.miproteina.com.co/blog/2022/11/motivation3.jpg" alt="miproteina-tips-motivation-3" width="1706" height="1089" /></p>

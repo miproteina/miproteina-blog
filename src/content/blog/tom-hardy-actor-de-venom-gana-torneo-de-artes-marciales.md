@@ -18,7 +18,7 @@ wpSlug: "tom-hardy-actor-de-venom-gana-torneo-de-artes-marciales"
 wpId: 897
 ---
 <h2>Tom hardy y el campeonato abierto de jiu-jitsu en Wolverhampton</h2>
-<p>El actor  de &#8220;<a href="https://miproteina.com.co/dragon-pharma/venom-pre-workout/?id=577"><strong>Venom</strong></a>&#8221;  (Tom Hardy) resulto victorioso con 2 medallas de oro el fin de semana pasado al participar en un combate de jiu-jitsu.</p>
+<p>El actor  de &#8220;<a href="https://miproteina.com.co/pre-entrenos/"><strong>Venom</strong></a>&#8221;  (Tom Hardy) resulto victorioso con 2 medallas de oro el fin de semana pasado al participar en un combate de jiu-jitsu.</p>
 <p>Se llevo a cabo en Reino Unido  el 20 de Agosto a beneficio de veteranos, militares y prestadores de servicio de emergencia que tengan  afectaciones psicológicas traumáticas, estrés, lesiones graves e incapacidades.</p>
 <p>En su presentación, se posiciona como campeón en las divisiones Gi y no Gi, por sumisión.</p>
 <p>Muchos medios resultaron sorprendidos por su participación, pero esta faceta no es nueva.</p>
@@ -34,8 +34,8 @@ wpId: 897
 <p>No existe una técnica infalible para conseguir los mismos resultados.</p>
 <p>Sin embargo, en Miproteina te recomendamos las generalidades para esta disciplina.</p>
 <ol>
-<li>Hidratación: Juega un papel mas que importante, por la constante sudoración y fuerza ejercida muscularmente. Por ejemplo: <strong><a href="https://miproteina.com.co/titanium/bebida-hidratante-power/?id=235">Titanium Power</a></strong> (ideal para actividades de alto rendimiento)</li>
-<li>Whey protein: Proteína limpiar para acompañar la dieta balanceada, que normalmente es baja en calorías, 0grasas, 0 azúcar. Por ejemplo: <a href="https://miproteina.com.co/dymatize/iso-100/?id=149"><strong>Iso 100</strong></a> (posee un método de filtrado de excelente calidad lo que la vuelve una proteína de pureza alta)</li>
-<li>Pre-Entreno: Este siempre dependerá de la resistencia que tenga la persona hacia la cafeína y componentes  varios que logran los <a href="https://blog.miproteina.com.co/pre-entrenos-mas-rendimiento-mas-fuerza/"><em>efectos del pre-workout</em></a> . Por ejemplo: <a href="https://miproteina.com.co/gmn/full-energy/?id=207"><strong>Full Energy </strong></a>, <a href="https://miproteina.com.co/proscience/intenze-preworkout/?id=208"><strong>Intenze </strong></a>o <a href="https://miproteina.com.co/cellucor/c4-original/?id=238"><strong>C4</strong></a></li>
+<li>Hidratación: Juega un papel mas que importante, por la constante sudoración y fuerza ejercida muscularmente. Por ejemplo: <strong>Titanium Power</strong> (ideal para actividades de alto rendimiento)</li>
+<li>Whey protein: Proteína limpiar para acompañar la dieta balanceada, que normalmente es baja en calorías, 0grasas, 0 azúcar. Por ejemplo: <a href="https://miproteina.com.co/dymatize/iso-100/"><strong>Iso 100</strong></a> (posee un método de filtrado de excelente calidad lo que la vuelve una proteína de pureza alta)</li>
+<li>Pre-Entreno: Este siempre dependerá de la resistencia que tenga la persona hacia la cafeína y componentes  varios que logran los <a href="https://blog.miproteina.com.co/pre-entrenos-mas-rendimiento-mas-fuerza/"><em>efectos del pre-workout</em></a> . Por ejemplo: <a href="https://miproteina.com.co/pre-entrenos/"><strong>Full Energy </strong></a>, <a href="https://miproteina.com.co/pre-entrenos/"><strong>Intenze </strong></a>o <a href="https://miproteina.com.co/pre-entrenos/"><strong>C4</strong></a></li>
 </ol>
 <p>Recuerda que puedes consumir este tipo de suplementos durante la preparación, al momento de competir tu entrenador o federación fijara las condiciones de consumo o no de productos.</p>

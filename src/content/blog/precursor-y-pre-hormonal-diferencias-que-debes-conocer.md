@@ -58,5 +58,5 @@ wpId: 572
 <h2>La manera natural</h2>
 <p>Puede hacerse más grande muscularmente con un buen régimen de levantamiento de pesas y un potenciador de testosterona adecuado.</p>
 <p>A continuación, encontrará nuestro suplemento precursor de testosterona recomendado en tiendas Miproteina, que lo ayudará a alcanzar la mayoría de sus objetivos y ganancias, sean cuales sean:</p>
-<p><strong><a href="https://miproteina.com.co/elitepharma/testabolic-hd/?id=248">Testabolic HD de ElitePharma</a></strong></p>
+<p><strong>Testabolic HD de ElitePharma</strong></p>
 <p>Incrementa niveles de testosterona y masa muscular, utilizando ingredientes con propiedades anti catabólicas, disminuyen la hormona del estrés y aumentan la vitalidad.</p>

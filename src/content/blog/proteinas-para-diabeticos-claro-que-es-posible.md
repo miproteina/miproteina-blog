@@ -34,6 +34,6 @@ wpId: 153
 <p><strong>La proteína ideal para diabéticos es la limpia</strong>, mejor conocida como <em>Proteína de Suero de Leche</em> o <em>Proteína Aislada de suero de Leche</em> (Whey protein o Whey Protein Isolate ) por tratarse de un suplemento libre de azúcar, grasas y calorías.</p>
 <p>Las proteínas limpias pueden disolverse en agua, en leche descremada/ deslactosada o en partes iguales de agua y jugo de frutas naturales para ingerir tras el entrenamiento o actividad física.</p>
 <p>Se deben consumir al día entre 1,2 y 1,5 gramos por cada kilo de peso corporal, ejemplo si pesas 80 kilos debes consumir 120 gramos de proteína aproximadamente.</p>
-<p>Se recomienda para estos casos es la <strong><a href="https://miproteina.com.co/pure-bulk/wpi90/?id=371">WPI90 de la Marca PURE BULK</a></strong>:  no contiene azúcar, gluten o estabilizantes. Cuenta con 5Mg de colesterol, 55mg de Sodio y por cada servicio  recibirá 27 gramos de proteína.</p>
+<p>Se recomienda para estos casos es la <strong><a href="https://miproteina.com.co/proteina-aislada-isolate/">WPI90 de la Marca PURE BULK</a></strong>:  no contiene azúcar, gluten o estabilizantes. Cuenta con 5Mg de colesterol, 55mg de Sodio y por cada servicio  recibirá 27 gramos de proteína.</p>
 <p>&nbsp;</p>
 <p>Es importante recordarte que antes de tomar cualquier decisión, es de suma importancia que consultes con un Medico.</p>

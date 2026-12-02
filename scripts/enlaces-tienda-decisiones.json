@@ -1,0 +1,33 @@
+{
+  "rutas": {
+    "/naturlab/calcio/": {
+      "destino": null,
+      "motivo": "suplemento de calcio retirado; la tienda no tiene categoría de minerales y multivitamínicos no es el mismo tipo de producto"
+    },
+    "/nutramerican-pharma/energy-x/": {
+      "destino": null,
+      "motivo": "el ancla habla de hidratación; la categoría de pre-entrenos a la que redirige la tienda no corresponde al texto"
+    },
+    "/optimun-nutrition/optimen/": {
+      "destino": "/optimun-nutrition/",
+      "motivo": "Optimen ya no existe; el ancla («amplia gama de productos») habla de la marca, así que el destino equivalente es la página de Optimum Nutrition"
+    },
+    "/leucine/": {
+      "destino": "/aminoacidos/",
+      "motivo": "la categoría de leucina ya no existe; la leucina es un aminoácido y la tienda ya redirige la ficha de leucina a /aminoacidos/"
+    },
+    "/optimun-nutrition/creatine-powder/": {
+      "destino": "/creatina-monohidrata/",
+      "motivo": "se enlaza la categoría de creatina monohidratada en vez de la ficha mientras la ficha está en revisión (ver informe F2-04)"
+    }
+  },
+  "anclas": [
+    {
+      "archivo": "aislada-o-concentrada-elige-tu-proteina.md",
+      "ancla": "Proteína Aislada",
+      "antes": "https://miproteina.com.co/proteina-concentrada/",
+      "destino": "/proteina-aislada-isolate/",
+      "motivo": "el ancla «Proteína Aislada» apuntaba a la categoría de proteína concentrada; se corrige a la categoría de aislada"
+    }
+  ]
+}

@@ -37,11 +37,11 @@ wpId: 281
 <p style="padding-left: 40px; text-align: center;"><em><strong><span style="color: #808080;">Primero que todo, que ante una lesión nunca se debe aguantar el dolor, ignorar el cuerpo cuando da estos avisos, es el peor error. </span></strong></em><em><strong><span style="color: #808080;">La intensión de seguir pese a una lesión puede agravar mas la situación, lo mas recomendable es descansar, pausar el ejercicio por un tiempo, porque el continuar puede empeorar la situación. Algunas lesiones deben ser inmediatamente examinadas por el medico.</span></strong></em></p>
 <h2><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1167" src="https://cdn.miproteina.com.co/blog/2021/04/EItU_8hXYAIiW12-1.jpg" alt="" width="900" height="600" />¿Qué productos usar ante una lesión deportiva?:</h2>
 <ul>
-<li><a href="https://miproteina.com.co/healthy-america/collagen-biotin-complex/?id=440">Colágeno</a> y gelatina para articulaciones, tendones y musculo.</li>
+<li>Colágeno y gelatina para articulaciones, tendones y musculo.</li>
 <li>Hidratación pilar básico</li>
 <li>Vitamina d</li>
 <li>Hacer un buen estiramiento o recuperación después del entrenamiento.</li>
 <li>Y buen ejercicio para fortalecer los músculos.</li>
 </ul>
-<p>La presentación de estos productos en la mayoría de los casos, c<a href="https://miproteina.com.co/vite-lite/vita-lite/?id=350">omo se trata del tratamiento de una lesión muscular son en gel, ungüentos y aspersores.</a></p>
+<p>La presentación de estos productos en la mayoría de los casos, como se trata del tratamiento de una lesión muscular son en gel, ungüentos y aspersores.</p>
 <p>Cuídate de las lesiones, asesórate de los mejores. Y adelante a conseguir el objetivo que quieres.</p>

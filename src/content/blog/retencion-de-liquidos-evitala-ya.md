@@ -52,13 +52,13 @@ wpId: 611
 <p>En Miproteina manejamos variedad de productos para mejorar tu retención de líquidos:</p>
 <p>Están los <strong><em>diuréticos</em></strong>, que sirven básicamente para expulsar los excesos de sal del organismo a través de la orina.</p>
 <ul>
-<li><a href="https://miproteina.com.co/mhp/xpel/?id=322">X-pel</a></li>
-<li><a href="https://miproteina.com.co/universal/animal-cuts/?id=665">Animal Cuts</a></li>
-<li><a href="https://miproteina.com.co/dragon-pharma/dry-up/?id=645">Dry up</a></li>
+<li>X-pel</li>
+<li><a href="https://miproteina.com.co/termogenicos/">Animal Cuts</a></li>
+<li>Dry up</li>
 </ul>
 <p>También existen los<strong><em> drenadores hepáticos</em></strong> que ayudan limpiando todo el sistema hepático, conformado por riñones, hígado, bilis, páncreas, ect.</p>
 <ul>
-<li><a href="https://miproteina.com.co/healthy-america/milk-thistle/?id=647">Milk Tistle</a></li>
+<li>Milk Tistle</li>
 <li>Liv.52</li>
-<li><a href="https://miproteina.com.co/healthy-sports/dtx/?id=206">DTX</a></li>
+<li>DTX</li>
 </ul>

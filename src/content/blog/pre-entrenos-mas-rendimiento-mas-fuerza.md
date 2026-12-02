@@ -16,7 +16,7 @@ author: "jhosmery"
 wpSlug: "pre-entrenos-mas-rendimiento-mas-fuerza"
 wpId: 162
 ---
-<p>Los <strong><a href="https://miproteina.com.co/neopharma/legendary/?id=210"><em>pre entrenos</em></a> </strong>forman parte de la suplementación necesaria al momento de entrenar. Si te sientes sin energía, que no puedes dar el máximo en tus entrenamientos este articulo seguramente te será de ayudará.</p>
+<p>Los <strong><a href="https://miproteina.com.co/pre-entrenos/"><em>pre entrenos</em></a> </strong>forman parte de la suplementación necesaria al momento de entrenar. Si te sientes sin energía, que no puedes dar el máximo en tus entrenamientos este articulo seguramente te será de ayudará.</p>
 <p>Con el paso del tiempo el ejercicio se vuelve molesto y te desmotivas a continuar.  Es aquí cuando los deportistas o cualquier tipo de persona pueden consumir los pre entrenos, para obtener mas energía, menos fatiga muscular, y dar el 100 % en los entrenamientos.</p>
 <p>Parte importante de los pre entrenos es entender que por si solos no te van a dar la energía siempre; son ayudas, mas no van a cumplir el 100 % de lo que espera sino es acompañado por una dieta balanceada, dormir bien, entre otras cosas.</p>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1002" src="https://cdn.miproteina.com.co/blog/2021/04/miproteona-batido-6.jpg" alt="" width="1200" height="800" /></p>

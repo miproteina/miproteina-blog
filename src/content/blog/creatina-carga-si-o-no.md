@@ -77,11 +77,11 @@ Otros hallazgos relevantes del *Journal of the International Society of Sports N
 
 Aquí viene el segundo engaño. Te venden "creatina micronizada", "creatina con transporte", "creatina HCL", "creatina缓冲izada" — todas con un precio 2-3 veces superior a la monohidratada básica. Un estudio de 2017 en el *Journal of Dietary Supplements* concluyó que **la creatina monohidratada es la forma más estudiada, más segura y más efectiva** disponible. Las otras formas tienen menos evidencia, no más.
 
-La creatina monohidratada barata funciona igual que las versiones "premium" que cuestan el triple. Si el pote dice "Creatine Monohydrate" y tiene certificación de terceros (Creapure, NSF, Informed Sport), estás listo. Lo demás es empaque y marketing. Puedes [ver creatinas monohidratadas en MiProteina](https://miproteina.com.co/categorias/creatinas/creatina-monohidrata){rel="noopener"} para comparar opciones certificadas.
+La creatina monohidratada barata funciona igual que las versiones "premium" que cuestan el triple. Si el pote dice "Creatine Monohydrate" y tiene certificación de terceros (Creapure, NSF, Informed Sport), estás listo. Lo demás es empaque y marketing. Puedes [ver creatinas monohidratadas en MiProteina](https://miproteina.com.co/creatina-monohidrata/) para comparar opciones certificadas.
 
 ![Suplemento de creatina monohidratada con cucharada medidora sobre mesa](https://images.pexels.com/photos/15120889/pexels-photo-15120889.jpeg?auto=compress&cs=tinysrgb&w=800)
 
-También te puede servir esta lectura complementaria: [creatina en ayunas: mitos y realidad](/blog/creatina-en-ayunas-mitos-realidad/).
+También te puede servir esta lectura complementaria: [creatina en ayunas: mitos y realidad](/creatina-en-ayunas-mitos-realidad/).
 
 ## Protocolo práctico: cómo tomar creatina sin complicarte
 
@@ -107,7 +107,7 @@ Sea que elijas carga o no, aquí tienes el plan exacto:
 ## Errores comunes en ambas estrategias
 
 - **Saltarse días de uso.** El 70% de personas que toman creatina no la toman consistentemente — y la consistencia es lo ÚNICO que importa para mantener los depósitos saturados.
-- **No hidratarse bien.** La creatina retiene agua intramuscular. Si no bebes suficiente agua, puedes sentir calambres y pesadez. Revisa [cuánta agua tomar si entrenas](/blog/cuanta-agua-tomar-si-entrenas/).
+- **No hidratarse bien.** La creatina retiene agua intramuscular. Si no bebes suficiente agua, puedes sentir calambres y pesadez. Revisa [cuánta agua tomar si entrenas](/cuanta-agua-tomar-si-entrenas/).
 - **Creer que más gramos = mejores resultados.** Tu cuerpo tiene un techo de almacenamiento. Tomar 10 g diarios cuando ya estás saturado es literalmente tirar creatina por el inodoro.
 - **Abandonar antes de completar un mes.** Si no haces carga, necesitas al menos 3-4 semanas para evaluar. Mucha gente abandona en la semana 2 porque "no siente nada" — es porque sus depósitos aún no están llenos.
 - **Cambiar de marca cada semana.** Dale al menos 4 semanas a una misma marca antes de juzgar.
@@ -122,8 +122,8 @@ Tu protocolo ideal no es el más avanzado ni el que te venden en TikTok. Es el q
 
 Para empezar tu protocolo de creatina con una marca confiable, revisa estas opciones:
 
-- [**Creatine Monohydrate Nutrex** (2.2 lb, $220.000)](https://miproteina.com.co/categorias/creatinas/creatina-monohidrata){rel="noopener"} — monohidratada pura, 2.2 lb te rinden meses, envío gratis
-- [**Celltech Performance** (3 lb, $190.000)](https://miproteina.com.co/categorias/creatinas/otras-creatinas){rel="noopener"} — creatina con carbohidratos para quienes buscan volumen y recuperación
+- [**Creatine Monohydrate Nutrex** (2.2 lb, $220.000)](https://miproteina.com.co/creatina-monohidrata/) — monohidratada pura, 2.2 lb te rinden meses, envío gratis
+- [**Celltech Performance** (3 lb, $190.000)](https://miproteina.com.co/otras-creatinas/) — creatina con carbohidratos para quienes buscan volumen y recuperación
 
 ## Conclusión
 
@@ -131,4 +131,4 @@ La mejor estrategia de creatina no es la más "avanzada", sino la que realmente 
 
 ### CTA
 
-Si quieres potenciar resultados en fuerza y recuperación, revisa cómo combinar suplementos: [proteína y creatina: el match perfecto](/blog/proteina-y-creatina-el-match-perfecto/). Y si quieres entender mejor las diferencias entre tipos de creatina, no te pierdas [creatina monohidratada y micronizada: diferencias](/blog/creatina-monohidratada-y-micronizada-diferencias/).
+Si quieres potenciar resultados en fuerza y recuperación, revisa cómo combinar suplementos: [proteína y creatina: el match perfecto](/proteina-y-creatina-el-match-perfecto/). Y si quieres entender mejor las diferencias entre tipos de creatina, no te pierdas [creatina monohidratada y micronizada: diferencias](/creatina-monohidratada-y-micronizada-diferencias/).
