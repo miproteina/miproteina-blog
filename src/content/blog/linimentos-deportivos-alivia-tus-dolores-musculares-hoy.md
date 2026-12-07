@@ -12,6 +12,7 @@ tags:
   - "músculos tonificados"
 author: "jhosmery"
 wpSlug: "linimentos-deportivos-alivia-tus-dolores-musculares-hoy"
+noindex: true
 wpId: 361
 ---
 <h2>¿Cómo funcionan los Linimentos deportivos?</h2>

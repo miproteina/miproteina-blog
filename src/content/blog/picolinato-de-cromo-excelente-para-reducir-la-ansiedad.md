@@ -14,6 +14,7 @@ tags:
   - "reduccion de medidas"
 author: "jhosmery"
 wpSlug: "picolinato-de-cromo-excelente-para-reducir-la-ansiedad"
+noindex: true
 wpId: 367
 ---
 <h2 style="text-align: center;">¿El Picolinato de cromo es realmente efectivo?</h2>

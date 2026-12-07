@@ -4,7 +4,7 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 
 export async function GET(context) {
   const now = new Date();
-  const posts = (await getCollection('blog')).filter((post) => post.data.pubDate <= now);
+  const posts = (await getCollection('blog')).filter((post) => post.data.pubDate <= now && !post.data.noindex);
   return rss({
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
