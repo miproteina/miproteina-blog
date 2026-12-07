@@ -16,6 +16,7 @@ tags:
   - "reduccion de medidas"
 author: "jhosmery"
 wpSlug: "retencion-de-liquidos-evitala-ya"
+noindex: true
 wpId: 611
 ---
 <blockquote><p>No es un secreto que la retención de líquidos afecta a muchas personas, sobre todo en el mundo del fitness , ¿Pero, como podemos evitarla?</p></blockquote>

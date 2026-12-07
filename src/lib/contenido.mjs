@@ -33,6 +33,7 @@ export function leerArticulos(root) {
       const tags = [...tagBlock.matchAll(/-[ \t]+"?([^"\n]+)"?/g)].map((m) => m[1].trim());
       return {
         slug: campo(fm, 'wpSlug'),
+        noindex: /^noindex:\s*true\s*$/m.test(fm),
         pubDate,
         // Algunas fechas de WordPress tienen updatedDate anterior a pubDate: se usa la mayor.
         modificado: updated && new Date(updated) > pubDate ? new Date(updated) : pubDate,
@@ -68,5 +69,7 @@ export function datosSitemap(root) {
   const etiquetasNoIndexables = new Set(
     [...conteoEtiquetas].filter(([, n]) => n < ETIQUETA_MIN_ARTICULOS).map(([t]) => `/tag/${t}/`),
   );
-  return { lastmod, etiquetasNoIndexables, ultimaModificacion: lastmod.get('/') };
+  // Artículos marcados noindex (F7 B2): fuera del sitemap.
+  const articulosNoIndexables = new Set(articulos.filter((a) => a.noindex).map((a) => `/${a.slug}/`));
+  return { lastmod, etiquetasNoIndexables, articulosNoIndexables, ultimaModificacion: lastmod.get('/') };
 }

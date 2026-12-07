@@ -14,6 +14,7 @@ tags:
   - "whey protein"
 author: "jhosmery"
 wpSlug: "proteinas-para-diabeticos-claro-que-es-posible"
+noindex: true
 wpId: 153
 ---
 <p style="text-align: center;"><em>Las proteínas para diabéticos son un tema complicado, ya qué llevar un nivel de azúcar estable requiere cuidado&#8230;.Pero no es imposible si mejoras tus hábitos alimenticios.</em></p>

@@ -11,7 +11,7 @@ function resolveHeroImage(image: string): string {
 export const GET: APIRoute = async () => {
   const now = new Date();
   const posts = (await getCollection('blog'))
-    .filter((post) => post.data.pubDate <= now)
+    .filter((post) => post.data.pubDate <= now && !post.data.noindex)
     .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
     .slice(0, 4)
     .map((post) => {

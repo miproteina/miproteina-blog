@@ -16,7 +16,7 @@ interface Props {
 }
 
 const { post, relacionados } = Astro.props;
-const { title, pubDate, updatedDate, heroImage, category, tags, author, wpSlug } = post.data;
+const { title, pubDate, updatedDate, heroImage, category, tags, author, wpSlug, noindex } = post.data;
 
 const url = `${SITE_URL}/${wpSlug}/`;
 const categoriaUrl = `/category/${slugCategoria(category)}/`;
@@ -56,6 +56,7 @@ const jsonLd = grafo([
       ogImage={imagen}
       ogImageAlt={title}
       type="article"
+      noindex={noindex}
       jsonLd={jsonLd}
       article={{ publishedTime: pubDate, modifiedTime: modificado, section: category, tags }}
     />

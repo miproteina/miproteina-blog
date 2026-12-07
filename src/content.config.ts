@@ -14,6 +14,9 @@ const blog = defineCollection({
     author: z.string().default('Miproteina'),
     wpSlug: z.string(),
     wpId: z.number().optional(),
+    // Afirmaciones de salud graves pendientes de revisión (F7 B2): la URL sigue respondiendo con noindex,follow
+    // y el artículo sale del sitemap, del RSS y del listado de la tienda. Reversible quitando el campo.
+    noindex: z.boolean().default(false),
   }),
 });
 
