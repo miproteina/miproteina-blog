@@ -137,8 +137,8 @@ Este sistema elimina la decisión y la improvisación. Y la disciplina, al final
 
 Para armar tus desayunos proteicos sin complicarte, estas opciones son prácticas y con buen precio:
 
-- [**Whey Pro** (4.4 lb, $280.000)](https://miproteina.com.co/proteina-concentrada/) — ideal para tus batidos express de la mañana
-- [**Vegan Proteína** (Caja x 12, $94.000)](https://miproteina.com.co/proteina-vegetal/) — alternativa vegana lista para mezclar con avena o yogur
+- [Ver las proteínas concentradas disponibles en Miproteina](https://miproteina.com.co/proteina-concentrada/)
+- [Ver las proteínas vegetales disponibles en Miproteina](https://miproteina.com.co/proteina-vegetal/)
 
 ## Conclusión
 
