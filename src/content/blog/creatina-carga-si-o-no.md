@@ -122,8 +122,8 @@ Tu protocolo ideal no es el más avanzado ni el que te venden en TikTok. Es el q
 
 Para empezar tu protocolo de creatina con una marca confiable, revisa estas opciones:
 
-- [**Creatine Monohydrate Nutrex** (2.2 lb, $220.000)](https://miproteina.com.co/creatina-monohidrata/) — monohidratada pura, 2.2 lb te rinden meses, envío gratis
-- [**Celltech Performance** (3 lb, $190.000)](https://miproteina.com.co/otras-creatinas/) — creatina con carbohidratos para quienes buscan volumen y recuperación
+- [**Creatine Monohydrate Nutrex** (2.2 lb)](https://miproteina.com.co/creatina-monohidrata/) — monohidratada pura, 2.2 lb te rinden meses
+- [**Celltech Performance** (3 lb)](https://miproteina.com.co/otras-creatinas/) — creatina con carbohidratos para quienes buscan volumen y recuperación
 
 ## Conclusión
 

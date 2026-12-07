@@ -2,7 +2,7 @@
 title: "3 Snacks Altos en Proteína para la Tarde — Recetas Fáciles"
 description: "Tres opciones prácticas y ricas en proteína para controlar el hambre de la tarde, mejorar la saciedad y mantener tu meta nutricional cada día."
 pubDate: 2026-05-26T00:00:01Z
-heroImage: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&630&fit=crop&q=80"
+heroImage: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&h=630&fit=crop&q=80"
 category: "Dietas y Recetas"
 tags:
   - "snacks saludables"
@@ -128,8 +128,8 @@ Esto significa que tu snack de la tarde no es solo para "no tener hambre" — es
 
 Para armar tus snacks proteicos de la tarde sin perder tiempo:
 
-- [**Whey Pro** (4.4 lb, $280.000)](https://miproteina.com.co/proteina-concentrada/) — perfecto para tu batido de la tarde, buena relación costo-beneficio
-- [**Vegan Proteína** (Caja x 12, $94.000)](https://miproteina.com.co/proteina-vegetal/) — opción vegana práctica para mezclar con yogur o preparar al momento
+- [Ver las proteínas concentradas disponibles en Miproteina](https://miproteina.com.co/proteina-concentrada/)
+- [Ver las proteínas vegetales disponibles en Miproteina](https://miproteina.com.co/proteina-vegetal/)
 
 ## Conclusión
 

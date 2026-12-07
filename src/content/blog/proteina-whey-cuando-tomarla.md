@@ -2,7 +2,7 @@
 title: "Proteína Whey: Cuándo Tomarla para Mejores Resultados"
 description: "Aprende cuáles son los mejores momentos del día para tomar proteína whey según tu objetivo. Guía práctica para maximizar resultados sin complicarte."
 pubDate: 2026-05-26T00:00:00Z
-heroImage: "https://images.unsplash.com/photo-1594381898411-846e7d193883?w=1200&630&fit=crop&q=80"
+heroImage: "https://images.unsplash.com/photo-1594381898411-846e7d193883?w=1200&h=630&fit=crop&q=80"
 category: "Proteinas"
 tags:
   - "whey protein"
@@ -110,9 +110,9 @@ Puedes profundizar aquí: [aislada o concentrada: elige tu proteína](/aislada-o
 
 Si necesitas una whey de calidad para tu rutina diaria, estas son opciones sólidas con envío a toda Colombia:
 
-- [**100% Whey Gold Standard** (5 lb, $459.900)](https://miproteina.com.co/proteina-concentrada/) — el gold standard de Optimum Nutrition, una de las más vendidas del mundo
-- [**Whey Pro** (4.4 lb, $280.000)](https://miproteina.com.co/proteina-concentrada/) — opción nacional con excelente relación costo-beneficio y envío gratis
-- [**Iso Pro** (2.2 lb, $230.000)](https://miproteina.com.co/proteina-aislada-isolate/) — si prefieres aislada para evitar lactosa
+- [**100% Whey Gold Standard** (5 lb)](https://miproteina.com.co/optimun-nutrition/100-whey-gold-standard/) — el gold standard de Optimum Nutrition, una de las más vendidas del mundo
+- [Ver las proteínas concentradas disponibles en Miproteina](https://miproteina.com.co/proteina-concentrada/)
+- [Ver las proteínas aisladas (isolate) disponibles en Miproteina](https://miproteina.com.co/proteina-aislada-isolate/)
 
 ## Conclusión
 

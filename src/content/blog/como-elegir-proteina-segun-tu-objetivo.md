@@ -120,9 +120,9 @@ Para complementar este tema, revisa [proteina whey: cuando tomarla para mejores 
 
 Si ya tienes claro qué tipo de proteína necesitas, estas son opciones con buena relación calidad-precio disponibles en Colombia:
 
-- [**Whey Pro** (4.4 lb, $280.000)](https://miproteina.com.co/proteina-concentrada/) — concentrada nacional, mejor costo-beneficio del mercado
-- [**Iso Pro** (2.2 lb, $230.000)](https://miproteina.com.co/proteina-aislada-isolate/) — si buscas aislada sin pagar de más
-- [**Vegan Proteína** (Caja x 12, $94.000)](https://miproteina.com.co/proteina-vegetal/) — opción plant-based accesible
+- [Ver las proteínas concentradas disponibles en Miproteina](https://miproteina.com.co/proteina-concentrada/)
+- [Ver las proteínas aisladas (isolate) disponibles en Miproteina](https://miproteina.com.co/proteina-aislada-isolate/)
+- [Ver las proteínas vegetales disponibles en Miproteina](https://miproteina.com.co/proteina-vegetal/)
 
 ## Conclusión
 

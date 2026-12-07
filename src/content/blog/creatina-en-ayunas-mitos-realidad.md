@@ -2,7 +2,7 @@
 title: "Creatina en Ayunas: Mitos y Realidad — Guía con Evidencia"
 description: "Descubre si tomar creatina en ayunas tiene beneficios reales. Revisamos la evidencia científica y te damos pautas claras para usarla con éxito cada día."
 pubDate: 2026-05-25T08:00:00-05:00
-heroImage: "https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?w=1200&630&fit=crop&q=80"
+heroImage: "https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?w=1200&h=630&fit=crop&q=80"
 category: "Creatina"
 tags:
   - "creatina"
@@ -115,8 +115,8 @@ La regla es simple: ancla la creatina a algo que ya haces todos los días. No cr
 
 Si necesitas una creatina confiable para empezar tu protocolo de 3-5 g diarios:
 
-- [**Creatine Monohydrate Nutrex** (2.2 lb, $220.000)](https://miproteina.com.co/creatina-monohidrata/) — monohidratada pura, rinde meses con dosis estándar
-- [**Celltech Performance** (3 lb, $190.000)](https://miproteina.com.co/otras-creatinas/) — creatina con carbohidratos para quienes buscan volumen y fuerza
+- [**Creatine Monohydrate Nutrex** (2.2 lb)](https://miproteina.com.co/creatina-monohidrata/) — monohidratada pura, rinde meses con dosis estándar
+- [**Celltech Performance** (3 lb)](https://miproteina.com.co/otras-creatinas/) — creatina con carbohidratos para quienes buscan volumen y fuerza
 
 ## Conclusión
 
