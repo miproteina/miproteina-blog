@@ -1,0 +1,10 @@
+{
+  "_nota": "Etiqueta (slug) -> categoría de la tienda del mismo tipo de producto (Fase IX, A1 #23). Solo etiquetas que reciben consultas de compra en Search Console. Rutas verificadas en el sitemap de la tienda el 12-dic-2026.",
+  "pre-entreno": { "ruta": "/pre-entrenos/", "nombre": "Pre-entrenos" },
+  "pre-workout": { "ruta": "/pre-entrenos/", "nombre": "Pre-entrenos" },
+  "whey-protein": { "ruta": "/proteinas/", "nombre": "Proteínas" },
+  "proteinas": { "ruta": "/proteinas/", "nombre": "Proteínas" },
+  "creatina-monohidratada": { "ruta": "/creatina-monohidrata/", "nombre": "Creatina monohidratada" },
+  "creatina-micronizada": { "ruta": "/creatina-monohidrata/", "nombre": "Creatina monohidratada" },
+  "proteina-vegana": { "ruta": "/proteina-vegetal/", "nombre": "Proteína vegetal" }
+}

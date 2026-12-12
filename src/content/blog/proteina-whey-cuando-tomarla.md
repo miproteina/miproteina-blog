@@ -118,6 +118,4 @@ Si necesitas una whey de calidad para tu rutina diaria, estas son opciones sóli
 
 La whey funciona mejor cuando es parte de una estrategia simple: objetivo claro, comida base sólida y suplemento para cerrar la meta. El momento exacto del día importa mucho menos que el total diario. Deja de preocuparte por si la tomas 20 o 60 minutos después de entrenar y enfócate en llegar a tus gramos todos los días.
 
-### CTA
-
 Si quieres una idea fácil para hoy, revisa estas opciones: [3 snacks altos en proteína para la tarde](/3-snacks-altos-en-proteina-para-la-tarde/). Y si necesitas entender mejor los macronutrientes, lee [qué función cumplen los macronutrientes](/que-funcion-cumplen-los-macronutrientes/).

@@ -75,7 +75,7 @@ Otros hallazgos relevantes del *Journal of the International Society of Sports N
 
 ## Creatina "premium" vs monohidratada barata: otra mentira más
 
-Aquí viene el segundo engaño. Te venden "creatina micronizada", "creatina con transporte", "creatina HCL", "creatina缓冲izada" — todas con un precio 2-3 veces superior a la monohidratada básica. Un estudio de 2017 en el *Journal of Dietary Supplements* concluyó que **la creatina monohidratada es la forma más estudiada, más segura y más efectiva** disponible. Las otras formas tienen menos evidencia, no más.
+Aquí viene el segundo engaño. Te venden "creatina micronizada", "creatina con transporte", "creatina HCL", "creatina tamponada" — todas con un precio 2-3 veces superior a la monohidratada básica. Un estudio de 2017 en el *Journal of Dietary Supplements* concluyó que **la creatina monohidratada es la forma más estudiada, más segura y más efectiva** disponible. Las otras formas tienen menos evidencia, no más.
 
 La creatina monohidratada barata funciona igual que las versiones "premium" que cuestan el triple. Si el pote dice "Creatine Monohydrate" y tiene certificación de terceros (Creapure, NSF, Informed Sport), estás listo. Lo demás es empaque y marketing. Puedes [ver creatinas monohidratadas en Miproteina](https://miproteina.com.co/creatina-monohidrata/) para comparar opciones certificadas.
 
@@ -128,7 +128,5 @@ Para empezar tu protocolo de creatina con una marca confiable, revisa estas opci
 ## Conclusión
 
 La mejor estrategia de creatina no es la más "avanzada", sino la que realmente puedes sostener todos los días. Para la gran mayoría de personas, 3-5 g diarios de monohidratada sin fase de carga es todo lo que necesitas. No dejes que el marketing te haga gastar más ni sufrir malestar innecesario.
-
-### CTA
 
 Si quieres potenciar resultados en fuerza y recuperación, revisa cómo combinar suplementos: [proteína y creatina: el match perfecto](/proteina-y-creatina-el-match-perfecto/). Y si quieres entender mejor las diferencias entre tipos de creatina, no te pierdas [creatina monohidratada y micronizada: diferencias](/creatina-monohidratada-y-micronizada-diferencias/).

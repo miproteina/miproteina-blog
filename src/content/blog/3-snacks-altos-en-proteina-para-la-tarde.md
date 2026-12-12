@@ -135,6 +135,4 @@ Para armar tus snacks proteicos de la tarde sin perder tiempo:
 
 Un snack bien armado puede cambiar toda tu tarde: menos hambre impulsiva, mejor energía y más adherencia al plan. La clave no es encontrar el snack más caro o más de moda — es tener opciones prácticas que te den 20+ g de proteína sin exigirte 30 minutos de preparación. Prepara el domingo, ejecuta de lunes a viernes.
 
-### CTA
-
 Si quieres completar el día con un inicio igual de práctico, mira este artículo: [desayuno alto en proteína en 10 minutos](/desayuno-alto-en-proteina-en-10-minutos/). Y para entender mejor cómo encajar los snacks en tu plan nutricional, revisa [qué función cumplen los macronutrientes](/que-funcion-cumplen-los-macronutrientes/).

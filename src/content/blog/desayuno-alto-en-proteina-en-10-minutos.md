@@ -127,7 +127,7 @@ Para más ideas de snacks proteicos durante el día, revisa [3 snacks altos en p
 No necesitas meal prep elaborado. Necesitas esto:
 
 1. **Domingo en la noche**: deja en la alacena los ingredientes secos de tu batido ya medidos (avena + mantequilla de maní en un recipiente pequeño)
-2. **Lunes a viernes**:唯一的 decisión es "hoy huevos o batido". No hay más opciones.
+2. **Lunes a viernes**: la única decisión es "hoy huevos o batido". No hay más opciones.
 3. **Fruta**: siempre ten banano o fruta picada lista en la nevera. Para las mañanas con menos tiempo, las barras de proteína son una alternativa rápida como acompañamiento.
 4. **Proteína**: tu tarro de whey siempre en el mismo lugar, shaker limpio
 
@@ -143,7 +143,5 @@ Para armar tus desayunos proteicos sin complicarte, estas opciones son práctica
 ## Conclusión
 
 No necesitas recetas de chef ni 45 minutos cada mañana. Con una plantilla clara (proteína + carbohidrato inteligente + grasa saludable) y tres opciones rotativas, puedes desayunar 35-40g de proteína todos los días en menos de 10 minutos. Tu cuerpo, tu energía y tu composición corporal van a notar la diferencia.
-
-### CTA
 
 ¿Quieres completar tu dia con una merienda igual de facil? Lee [3 snacks altos en proteina para la tarde](/3-snacks-altos-en-proteina-para-la-tarde/). Y si quieres entender mejor cuánta proteína necesitas en total, revisa [cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/).

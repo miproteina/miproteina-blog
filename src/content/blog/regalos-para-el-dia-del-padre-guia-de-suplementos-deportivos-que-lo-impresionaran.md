@@ -15,6 +15,7 @@ tags:
 author: "jhosmery"
 wpSlug: "regalos-para-el-dia-del-padre-guia-de-suplementos-deportivos-que-lo-impresionaran"
 wpId: 1068
+noindex: true
 ---
 <blockquote>
 <p style="text-align: center;">El día del padre es comercial en corbatas, cachuchas y perfumes pero, ¿Si regalas algo realmente útil?</p>
