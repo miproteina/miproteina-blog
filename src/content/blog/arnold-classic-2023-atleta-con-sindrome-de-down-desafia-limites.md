@@ -16,6 +16,7 @@ tags:
 author: "jhosmery"
 wpSlug: "arnold-classic-2023-atleta-con-sindrome-de-down-desafia-limites"
 wpId: 1034
+noindex: true
 ---
 <blockquote>
 <p style="text-align: center;">El Arnold Classic 2023 fue un evento histórico para el fisicoculturismo, no sólo por la participación de Kyle, sino también por el mensaje de inclusión y superación que transmite</p>

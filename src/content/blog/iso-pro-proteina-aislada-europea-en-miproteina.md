@@ -13,6 +13,7 @@ tags:
 author: "jhosmery"
 wpSlug: "iso-pro-proteina-aislada-europea-en-miproteina"
 wpId: 1595
+noindex: true
 ---
 <p><span style="font-weight: 400;">La proteína aislada Iso pro; desde europa llega a Colombia y lo mejor es que llega a nuestra tienda Miproteina para ser una nueva opción la cual puedes elegir para hacer parte de tus entrenamientos día a día. Iso pro es un alimento aislado de proteína de suero de leche de primera calidad complementado con enzimas digestivas. </span></p>
 <h2><b>Iso pro y sus dos enzimas digestivas</b></h2>

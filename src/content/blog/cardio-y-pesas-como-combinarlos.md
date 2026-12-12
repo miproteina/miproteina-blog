@@ -120,6 +120,4 @@ La interferencia concurrente ocurre cuando el cardio y la fuerza compiten por la
 
 Cardio y pesas pueden coexistir perfectamente. La clave es el orden (pesas primero, cardio después), el volumen (más no es mejor) y el tipo de cardio (prioriza zona 2 y caminata inclinada sobre HIIT diario). Organiza tu semana en función de tu objetivo principal, no de lo que vio trending en TikTok.
 
-### CTA
-
 Para que esta combinacion funcione de verdad, cuida tambien tu hidratacion con esta guia: [cuanta agua tomar si entrenas regularmente](/cuanta-agua-tomar-si-entrenas/). Y si necesitas una rutina estructurada para empezar, el [plan basico de 4 dias para principiantes](/plan-basico-4-dias-para-principiantes/) ya tiene el balance calculado.

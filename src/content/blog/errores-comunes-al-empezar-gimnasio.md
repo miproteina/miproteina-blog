@@ -123,6 +123,4 @@ Si tienes 3 de estas 4 señales después de 4 semanas, estás en el camino corre
 
 No necesitas hacerlo perfecto; necesitas hacerlo sostenido. Un plan simple y repetible vence a la motivación pasajera. Los mejores resultados no vienen de la rutina más compleja o los suplementos más caros — vienen de la consistencia aburrida de hacer lo básico bien durante meses.
 
-### CTA
-
 Si ya llevas semanas sin avances, este siguiente paso te va a servir: [cómo romper un estancamiento en el gym](/como-romper-un-estancamiento-en-el-gym/). Y para mantener la motivación a largo plazo, revisa estos [tips de motivación para hacer ejercicio](/tips-de-motivacion-para-hacer-ejercicio/).

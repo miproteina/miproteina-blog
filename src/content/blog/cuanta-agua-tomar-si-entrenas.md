@@ -112,6 +112,4 @@ Si quieres ir más profundo en cómo los hábitos pequeños generan resultados g
 
 Una hidratación inteligente no es beber 2 litros porque sí. Es calcular lo que tu cuerpo realmente necesita según tu peso, tu entrenamiento y tu entorno, y ejecutarlo con un protocolo simple. El agua es el suplemento más barato, más seguro y más subestimado del mundo fitness. Deja de gastar dinero en cosas que no necesitas si ni siquiera estás bebiendo suficiente agua.
 
-### CTA
-
 Si quieres una rutina semanal completa que se beneficie de este protocolo, revisa [plan basico de 4 dias para principiantes](/plan-basico-4-dias-para-principiantes/). Y si ya llevas tiempo entrenando y te sientes estancado, quizás no sea tu rutina — revisa [como romper un estancamiento en el gym](/como-romper-un-estancamiento-en-el-gym/) y empieza por verificar si estás hidratado.
