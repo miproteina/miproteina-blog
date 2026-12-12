@@ -109,6 +109,4 @@ Puedes reforzar tu base con [errores comunes al empezar en el gimnasio](/errores
 
 Romper un estancamiento no depende de una rutina "secreta" ni de un suplemento mágico. Depende de diagnosticar bien y ajustar con criterio. El 80% de las veces, la solución es comer un poco más, dormir un poco mejor y ser más consistente con la sobrecarga progresiva. Lo otro es ruido.
 
-### CTA
-
 Para evitar volver a estancarte, planifica tu semana con este sistema: [checklist de domingo para una semana fit](/checklist-domingo-preparacion-semana-fit/). Y si necesitas una base de entrenamiento sólida, arranca con este [plan básico de 4 días para principiantes](/plan-basico-4-dias-para-principiantes/).

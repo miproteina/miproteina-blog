@@ -2,7 +2,7 @@ import { type CollectionEntry, getCollection } from 'astro:content';
 import categoriesData from '../data/categories.json';
 import tagsData from '../data/tags.json';
 import { CDN_URL, SITE_URL } from '../consts';
-import { ETIQUETA_MIN_ARTICULOS } from './contenido.mjs';
+import { ETIQUETA_MIN_ARTICULOS, ETIQUETAS_INDEXABLES } from './contenido.mjs';
 import { recortar } from './titulos';
 
 export type Post = CollectionEntry<'blog'>;
@@ -59,8 +59,8 @@ export const agruparCategorias = (posts: Post[]) =>
 export const agruparEtiquetas = (posts: Post[]) =>
   agrupar(posts, (p) => p.data.tags, slugEtiqueta, tagsData);
 
-/** Etiquetas con pocos artículos: noindex,follow (SEO-BLOG-06). El sitemap usa el mismo umbral. */
-export const etiquetaIndexable = (g: Grupo) => g.posts.length >= ETIQUETA_MIN_ARTICULOS;
+/** Etiquetas: noindex,follow si no se indexan etiquetas (Fase IX) o si tienen pocos artículos (SEO-BLOG-06). El sitemap usa la misma regla. */
+export const etiquetaIndexable = (g: Grupo) => ETIQUETAS_INDEXABLES && g.posts.length >= ETIQUETA_MIN_ARTICULOS;
 
 /**
  * Artículos relacionados con la taxonomía real: +3 por compartir categoría, +1 por cada etiqueta

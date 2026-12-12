@@ -101,6 +101,4 @@ Complementa este plan con [plan basico de 4 dias para principiantes](/plan-basic
 
 Planificar no te quita libertad: te evita decisiones impulsivas y te acerca más rápido a tu objetivo. Treinta minutos del domingo pueden ser la diferencia entre una semana consistente y otra semana de "el lunes empiezo en serio". La disciplina no es una característica de personalidad — es un sistema que construyes. Y este es el sistema.
 
-### CTA
-
 ¿Quieres revisar si tu progreso se detuvo por falta de estructura? Lee: [como romper un estancamiento en el gym](/como-romper-un-estancamiento-en-el-gym/). Y si necesitas organizar no solo tu semana sino tus hábitos desde cero, empieza con los [errores comunes al empezar en el gimnasio](/errores-comunes-al-empezar-gimnasio/) para no repetir los que ya cometieron otros.

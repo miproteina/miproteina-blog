@@ -162,6 +162,4 @@ No necesitas un DXA cada mes. Estas son las señales reales:
 
 No necesitas entrenar 6 o 7 dias para progresar. No necesitas 10 ejercicios por sesión ni 2 horas en el gimnasio. Cuatro sesiones bien ejecutadas con un split upper/lower, ejercicios base, progresión inteligente y suficiente recuperación pueden transformar tu nivel más rápido que cualquier rutina complicada que copies de internet. La consistencia en un plan simple siempre vence a la inconsistencia en un plan perfecto.
 
-### CTA
-
 Si ya llevas varias semanas y te sientes estancado, sigue con: [como romper un estancamiento en el gym](/como-romper-un-estancamiento-en-el-gym/). Y si necesitas organizar toda tu semana para que esta rutina encaje en tu vida, revisa la [checklist de domingo para una semana fit](/checklist-domingo-preparacion-semana-fit/).

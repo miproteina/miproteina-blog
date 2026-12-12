@@ -3,3 +3,9 @@
 # /sitemap_index.xml es el que Search Console tiene enviado desde WordPress (hoy 404).
 /sitemap.xml /sitemap-index.xml 301
 /sitemap_index.xml /sitemap-index.xml 301
+
+# Fase IX (A11): artículos duplicados consolidados en el del mismo tema con más impresiones en Search Console.
+/guia-practica-8-pasos-para-un-deficit-calorico-saludable-y-duradero/ /deficit-calorico-perfecto-6-consejos-para-conseguirlo/ 301
+/guia-practica-8-pasos-para-un-deficit-calorico-saludable-y-duradero /deficit-calorico-perfecto-6-consejos-para-conseguirlo/ 301
+/macronutrientes-aprende-todo-sobre-ellos/ /que-funcion-cumplen-los-macronutrientes/ 301
+/macronutrientes-aprende-todo-sobre-ellos /que-funcion-cumplen-los-macronutrientes/ 301

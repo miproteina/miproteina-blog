@@ -122,6 +122,4 @@ Si necesitas una creatina confiable para empezar tu protocolo de 3-5 g diarios:
 
 Tomar creatina en ayunas **puede funcionar**, pero no es superior por sí solo. No hay magia en el horario, no hay ventaja en el ayuno, no necesitas ciclarla ni combinarla con jugo. Si quieres mejores resultados, enfócate en consistencia, entrenamiento progresivo y nutrición base. La creatina es la herramienta más simple y efectiva que tienes — no la compliques.
 
-### CTA
-
 ¿Quieres combinar creatina con proteína para potenciar recuperación? Mira esta guía: [proteína y creatina: el match perfecto](/proteina-y-creatina-el-match-perfecto/). Y si quieres entender mejor todos los beneficios de la creatina, revisa [beneficios de la creatina](/beneficios-de-la-creatina-2/).

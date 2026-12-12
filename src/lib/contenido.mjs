@@ -6,6 +6,13 @@ import { join } from 'node:path';
 /** Una etiqueta con menos artículos que esto se publica con noindex,follow y no va al sitemap (SEO-BLOG-06). */
 export const ETIQUETA_MIN_ARTICULOS = 3;
 
+/**
+ * Fase IX (A1 #23, A11): ninguna etiqueta se indexa. Las etiquetas competían con las categorías de la tienda
+ * («pre entreno» → /tag/pre-workout/ en lugar de /pre-entrenos/) y no aportan contenido propio.
+ * Siguen respondiendo 200 con noindex,follow. Reversible poniendo true.
+ */
+export const ETIQUETAS_INDEXABLES = false;
+
 const slugify = (s) => String(s).toLowerCase().replace(/\s+/g, '-');
 
 function campo(fm, nombre) {
@@ -67,7 +74,7 @@ export function datosSitemap(root) {
     }
   }
   const etiquetasNoIndexables = new Set(
-    [...conteoEtiquetas].filter(([, n]) => n < ETIQUETA_MIN_ARTICULOS).map(([t]) => `/tag/${t}/`),
+    [...conteoEtiquetas].filter(([, n]) => !ETIQUETAS_INDEXABLES || n < ETIQUETA_MIN_ARTICULOS).map(([t]) => `/tag/${t}/`),
   );
   // Artículos marcados noindex (F7 B2): fuera del sitemap.
   const articulosNoIndexables = new Set(articulos.filter((a) => a.noindex).map((a) => `/${a.slug}/`));

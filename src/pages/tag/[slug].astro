@@ -1,7 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
-import { SITE_URL } from '../../consts';
+import { SITE_URL, STORE_URL } from '../../consts';
+import etiquetasTienda from '../../data/etiquetas-tienda.json';
 import { agruparEtiquetas, articulosPublicados, etiquetaIndexable, type Grupo } from '../../lib/taxonomia';
 import { breadcrumbList, grafo } from '../../lib/schema';
 import { recortar, tituloPagina } from '../../lib/titulos';
@@ -15,6 +16,8 @@ const { grupo } = Astro.props as { grupo: Grupo };
 const { nombre, posts } = grupo;
 const n = posts.length;
 const url = `${SITE_URL}/tag/${grupo.slug}/`;
+const enTienda = (etiquetasTienda as Record<string, { ruta: string; nombre: string } | string>)[grupo.slug];
+const categoriaTienda = typeof enTienda === 'object' ? enTienda : undefined;
 const descripcion = recortar(
   `${n} artículo${n !== 1 ? 's' : ''} con la etiqueta «${nombre}» en el blog de Miproteina. El más reciente: ${posts[0].data.title}`,
 );
@@ -45,6 +48,13 @@ const jsonLd = grafo([
       <p class="mt-2 text-[var(--color-brand-gray-500)]">
         {n} artículo{n !== 1 ? 's' : ''} con esta etiqueta
       </p>
+      {categoriaTienda && (
+        <p class="mt-3">
+          <a href={`${STORE_URL}${categoriaTienda.ruta}`} class="font-semibold text-[var(--color-primary)] hover:underline">
+            Ver la categoría {categoriaTienda.nombre} en la tienda Miproteina
+          </a>
+        </p>
+      )}
     </header>
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
