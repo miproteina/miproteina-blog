@@ -2,6 +2,7 @@
 title: "Thor revela el secreto para el físico perfecto"
 description: "El entrenamiento de Thor se ha basado en el control del peso y aumento de masa muscular, destacando su definición ¡Miproteina te cuenta!"
 pubDate: 2022-05-16
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2022/05/portada.jpg"
 category: "Masa Magra"

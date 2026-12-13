@@ -2,6 +2,7 @@
 title: "Cardio y Pesas: Cómo Combinarlos sin Perder Músculo — Guía"
 description: "Aprende a organizar cardio y pesas en tu semana sin sacrificar masa muscular. Orden óptimo, volumen ideal, y por qué hacer HIIT todos los días está destruyendo tus ganancias."
 pubDate: 2026-05-26T00:00:05Z
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1200&h=630&fit=crop&q=80"
 category: "Actividad Fisica"

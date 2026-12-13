@@ -2,6 +2,7 @@
 title: "Alimentos para aumentar glúteos: qué comer si entrenas pierna"
 description: "Qué comer para aumentar glúteos: proteína suficiente, energía para entrenar y alimentos de cada grupo. Ningún alimento hace crecer una zona concreta: el entrenamiento manda."
 pubDate: 2023-06-27
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2023/06/Proyecto-nuevo-25.jpg"
 category: "Alimentos Saludables"

@@ -2,6 +2,7 @@
 title: "Plan Básico de 4 Días para Principiantes en el Gimnasio"
 description: "Rutina semanal de 4 días diseñada para principiantes: split upper/lower basado en evidencia, ejercicios base con progresión real, y por qué entrenar 6 días a la semana es el peor error que puedes cometer al empezar."
 pubDate: 2026-05-26T00:00:08Z
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&h=630&fit=crop&q=80"
 category: "Ejercicios"

@@ -2,6 +2,7 @@
 title: "Tips de motivación para hacer ejercicio"
 description: "Tips de motivación, para que no te juzgues si el cansancio te vence, pero tampoco consideres abandonar tu meta física (4 tips prácticos)"
 pubDate: 2022-11-09
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2022/11/motivation1.jpg"
 category: "Actividad Fisica"

@@ -2,6 +2,7 @@
 title: "Cómo saber si un suplemento es original en Colombia: 6 comprobaciones"
 description: "Registro INVIMA, lote, vencimiento, sello y verificación de la marca: qué revisar en el empaque de tu suplemento y dónde consultarlo."
 pubDate: 2021-06-02
+estado: publicado
 updatedDate: 2026-12-12
 heroImage: "/blog/2021/06/27.jpg"
 category: "Productos originales"

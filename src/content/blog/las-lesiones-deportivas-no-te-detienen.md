@@ -2,6 +2,7 @@
 title: "¡Las lesiones deportivas no te detienen!"
 description: "Las lesiones deportivas ocurren cuando se realiza un mal movimiento,  exceso de peso,  limites musculares, caídas intencionales o no"
 pubDate: 2021-04-23
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/04/L4V6eqxpBVc-1.jpg"
 category: "Lesiones"

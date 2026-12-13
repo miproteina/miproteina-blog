@@ -2,6 +2,7 @@
 title: "¿Porque dejar de fumar cuando haces ejercicio?"
 description: "Los fumadores y vaper lovers enfrentan numerosas consecuencias asociadas al tabaco que afectan su rendimiento físico y su capacidad de..."
 pubDate: 2023-05-29
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2023/05/Proyecto-nuevo-21.jpg"
 category: "Actividad Fisica"

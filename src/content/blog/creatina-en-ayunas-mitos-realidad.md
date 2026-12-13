@@ -2,6 +2,7 @@
 title: "Creatina en ayunas: ¿se puede tomar y rompe el ayuno?"
 description: "Sí, puedes tomar creatina en ayunas si te cae bien. No tiene ventaja especial: lo que importa es tomarla todos los días. Qué pasa con el ayuno y cómo evitar molestias."
 pubDate: 2026-05-25T08:00:00-05:00
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?w=1200&h=630&fit=crop&q=80"
 category: "Creatina"

@@ -2,6 +2,7 @@
 title: "Lácteos ¿Debo detenerlos durante la dieta?"
 description: "¿Es correcto consumir lácteos durante un régimen alimenticio? ¿Afecta tu suplementación nutricional? ¡Aquí te lo contamos!"
 pubDate: 2021-07-22
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/07/22.jpg"
 category: "Alimentos Saludables"

@@ -2,6 +2,7 @@
 title: "Proteína aislada, concentrada e hidrolizada: diferencias en la etiqueta"
 description: "Qué significan «isolate», «concentrate» y «hydrolyzed» en una proteína de suero, cómo se fabrican y cómo leerlo en la etiqueta antes de comprar."
 pubDate: 2024-08-09
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2024/08/plantillabanner3.jpg"
 category: "Proteínas Limpias"

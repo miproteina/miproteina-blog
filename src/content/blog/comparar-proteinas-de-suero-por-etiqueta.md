@@ -2,6 +2,7 @@
 title: "Gold Standard, Nitro-Tech Whey Gold, Syntha-6 y Bipro Classic: cómo compararlas por etiqueta"
 description: "Porción, proteína por porción, porcentaje de proteína del polvo y tipo de proteína de cuatro proteínas de suero, leídos en la etiqueta oficial de cada fabricante."
 pubDate: 2027-02-15T05:00:00Z
+estado: aprobado
 heroImage: "/blog/2024/06/Miproteina-proteinas-1.jpg"
 category: "Suplementos"
 tags: []

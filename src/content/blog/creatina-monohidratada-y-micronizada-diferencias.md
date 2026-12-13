@@ -2,6 +2,7 @@
 title: "Creatina monohidratada o micronizada: qué cambia realmente"
 description: "La creatina micronizada es creatina monohidratada con partículas más finas. Qué cambia, qué no y cómo verlo en la etiqueta antes de comprar."
 pubDate: 2021-08-21
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/08/19.jpg"
 category: "Creatina"

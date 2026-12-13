@@ -2,6 +2,7 @@
 title: "Colágeno: 3 productos ideales para consumir"
 description: "A partir de los 40 años aproximadamente, nuestro organismo deja de producir consecutivamente la cantidad de colágeno en nuestro cuerpo."
 pubDate: 2022-04-11
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2022/04/1jpg.jpg"
 category: "Cuidado muscular"

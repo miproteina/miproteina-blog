@@ -2,6 +2,7 @@
 title: "HMB ¡Beneficios que no imaginabas!"
 description: "El HMB detiene la pérdida de masa muscular, mejora el rendimiento deportivo, un suplemento de excelente calidad y de grandes resultados."
 pubDate: 2021-05-28
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/05/34.jpg"
 category: "Anticatabolizante"

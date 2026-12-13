@@ -2,6 +2,7 @@
 title: "Pollo proteína preferida"
 description: "El pollo Ayuda a mantener la masa muscular y a preservar un metabolismo mucho más saludable, pero sin aportar grasas ni calorías excesivas"
 pubDate: 2021-09-04
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/09/141.jpg"
 category: "Alimentos Saludables"

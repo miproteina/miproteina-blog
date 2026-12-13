@@ -2,6 +2,7 @@
 title: "3 snacks altos en proteína para la tarde: recetas fáciles"
 description: "Tres snacks con proteína para la tarde, fáciles y con ingredientes de Colombia: yogur griego con fruta, arepa con pollo y batido de proteína. Cómo prepararlos y cuándo elegir cada uno."
 pubDate: 2026-05-26T00:00:01Z
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&h=630&fit=crop&q=80"
 category: "Dietas y Recetas"

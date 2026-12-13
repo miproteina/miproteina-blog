@@ -2,6 +2,7 @@
 title: "¿Qué es la Retracción Escapular?"
 description: "Una mala postura puede traducirse en una lesión, por eso te contamos todo acerca de retracción escapular. ¡Te lo contamos todo!"
 pubDate: 2022-02-16
+estado: publicado
 updatedDate: 2022-04-11
 heroImage: "/blog/2022/02/maxresdefault.jpg"
 category: "Actividad Fisica"

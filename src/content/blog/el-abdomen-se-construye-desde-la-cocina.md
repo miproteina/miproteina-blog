@@ -2,6 +2,7 @@
 title: "El abdomen se construye desde la cocina"
 description: "La adaptación del estomago a una alimentación sana no se logra en solo un día por eso construye tu abdomen poco a poco desde la cocina"
 pubDate: 2021-05-14
+estado: publicado
 updatedDate: 2023-10-12
 heroImage: "/blog/2021/05/sports-1621018956264-2696-1.jpg"
 category: "Alimentos Saludables"

@@ -2,6 +2,7 @@
 title: "Cómo leer la tabla nutricional de una proteína o un suplemento"
 description: "Porción, cantidad por porción, % del valor diario, mezclas patentadas y leyendas obligatorias: cómo leer la etiqueta de un suplemento paso a paso."
 pubDate: 2027-02-08T05:00:00Z
+estado: aprobado
 heroImage: "/blog/2024/06/Miproeina-proteinas-3.jpg"
 category: "Suplementos"
 tags: []

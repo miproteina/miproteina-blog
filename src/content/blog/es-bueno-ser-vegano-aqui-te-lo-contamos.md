@@ -2,6 +2,7 @@
 title: "¿Es Bueno ser vegano? ¡Aquí te lo contamos!"
 description: "Muchos especialistas en nutrición reconocen que una alimentación vegana correcta es beneficioso para nuestro organismo. Solo existen riesgos"
 pubDate: 2021-08-10
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/08/20.jpg"
 category: "Alimentos Saludables"

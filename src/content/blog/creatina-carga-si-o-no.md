@@ -2,6 +2,7 @@
 title: "Fase de carga de creatina: ¿sí o no? Cómo se hace y cuándo no hace falta"
 description: "La fase de carga de creatina no es obligatoria: con 3-5 g al día llegas al mismo punto en 3-4 semanas. Cómo se hace la carga, cuándo tiene sentido y qué dice la evidencia."
 pubDate: 2026-05-26T00:00:03Z
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=1200&h=630&fit=crop&q=80"
 category: "Creatina"

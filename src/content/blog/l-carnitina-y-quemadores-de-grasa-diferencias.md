@@ -2,6 +2,7 @@
 title: "L-carnitina y quemadores de grasa ¡Diferencias!"
 description: "En qué se diferencian la L-carnitina y los termogénicos: qué es cada uno, qué ingredientes llevan, cuál trae estimulantes y qué revisar en la etiqueta."
 pubDate: 2021-12-02
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/12/9999.jpg"
 category: "Perdida de grasa"

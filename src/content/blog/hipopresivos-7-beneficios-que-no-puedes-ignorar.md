@@ -2,6 +2,7 @@
 title: "Hipopresivos: 7 Beneficios que no puedes ignorar"
 description: "En el mundo del fitness, una de las metas que más se desea es el Abdomen perfecto, y para esto los hipopresivos juegan un papel fundamental."
 pubDate: 2022-04-27
+estado: publicado
 updatedDate: 2022-04-27
 heroImage: "/blog/2022/04/close-up-of-attractive-sporty-young-woman-doing-hypopressive-exercises-in-living-room-at-home.jpg"
 category: "Rutinas y Ejercicios"

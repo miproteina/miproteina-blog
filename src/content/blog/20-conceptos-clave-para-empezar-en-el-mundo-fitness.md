@@ -2,6 +2,7 @@
 title: "20 conceptos clave para empezar en el mundo fitness"
 description: "Un buen apasionado del fitness para cumplir sus metas y cuerpo deseado debe tener en cuenta desde el día 1 lo siguiente.."
 pubDate: 2024-01-27
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2024/01/deportiva-mujer-sonriente-haciendo-tablas-pilates-mientras-su-entrenador-personal-agacha-junto-ella-anima-1.jpg"
 category: "Actividad Fisica"

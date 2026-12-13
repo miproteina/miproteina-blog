@@ -2,6 +2,7 @@
 title: "Tostada de aguacate y queso: receta pre-entreno"
 description: "Prepara una tostada de aguacate y queso ideal para antes de entrenar. Deliciosa, nutritiva y cargada de energía. Aprende a hacerla paso a paso"
 pubDate: 2025-11-22
+estado: publicado
 updatedDate: 2025-11-20
 heroImage: "/blog/2025/11/plentila-im-destacada-bloeg.jpg"
 category: "Dietas y Recetas"

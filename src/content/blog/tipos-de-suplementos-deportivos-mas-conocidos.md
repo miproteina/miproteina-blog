@@ -2,6 +2,7 @@
 title: "Suplementos deportivos: cuáles son los más conocidos y para qué se usan"
 description: "Los suplementos deportivos más conocidos para el gimnasio: proteína en polvo, creatina, aminoácidos, pre-entrenos, ganadores de peso y multivitamínicos. Qué es cada uno y qué revisar."
 pubDate: 2024-03-23
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2024/03/Proyecto-nuevo-3.jpg"
 category: "Cuidado muscular"

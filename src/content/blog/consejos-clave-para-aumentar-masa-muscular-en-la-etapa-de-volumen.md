@@ -2,6 +2,7 @@
 title: "Cómo aumentar el volumen muscular: consejos para la etapa de volumen"
 description: "Qué hacer en la etapa de volumen: cuántas calorías y cuánta proteína según revisiones publicadas, cómo entrenar y por qué el descanso cuenta."
 pubDate: 2024-03-21
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2024/03/Proyecto-nuevo.jpg"
 category: "Cuidado muscular"

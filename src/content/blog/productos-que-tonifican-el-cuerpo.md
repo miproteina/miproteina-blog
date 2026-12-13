@@ -2,6 +2,7 @@
 title: "Productos que tonifican el cuerpo"
 description: "Para verte y sentirte mejor  optar por productos que tonifican el cuerpo es un excelente método sin apártate de lo saludable"
 pubDate: 2021-04-14
+estado: publicado
 updatedDate: 2023-10-12
 heroImage: "/blog/2021/04/productos-tonificadores-del-cuerpo-1.jpg"
 category: "Perdida de grasa"

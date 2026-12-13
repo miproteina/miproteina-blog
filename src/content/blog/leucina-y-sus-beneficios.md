@@ -2,6 +2,7 @@
 title: "La leucina y sus beneficios"
 description: "Leucina tiene más potencial para mejorar los entrenamientos, luchar contra el catabolismo y el mantenimiento energético a nivel muscular."
 pubDate: 2021-09-04
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/09/16.jpg"
 category: "Alto Rendimiento"

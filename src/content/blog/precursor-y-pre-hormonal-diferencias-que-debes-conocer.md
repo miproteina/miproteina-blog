@@ -2,6 +2,7 @@
 title: "Precursor y Pre Hormonal diferencias que debes conocer"
 description: "El físico perfecto lleva a probar de todo, pero entre precursor de testosterona y pro hormonal existe una gran diferencia."
 pubDate: 2021-11-20
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/11/101.jpg"
 category: "Precursores"
