@@ -56,7 +56,7 @@ No hay una sola «mejor». Revisa estas cosas en la etiqueta:
 
 Como cualquier suplemento, la creatina se puede falsificar. Compra en tiendas que te den factura y revisa el sello y la etiqueta al recibirla. Lo explicamos paso a paso en [cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/).
 
-En la tienda puedes ver la categoría de [creatina monohidratada](https://miproteina.com.co/creatina-monohidrata/), por ejemplo [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) o [Micronized Creatine Powder de Optimum Nutrition](https://miproteina.com.co/optimun-nutrition/creatine-powder/), y [otras creatinas](https://miproteina.com.co/otras-creatinas/).
+En la tienda puedes ver la categoría de [creatina monohidratada](https://miproteina.com.co/creatina-monohidrata/), por ejemplo [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) o [Creatine Monohydrate de Nutrex](https://miproteina.com.co/nutrex/creatine-monohydrate-nutrex/), y [otras creatinas](https://miproteina.com.co/otras-creatinas/).
 
 ## Un consejo para prepararla
 
