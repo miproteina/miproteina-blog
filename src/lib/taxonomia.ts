@@ -15,12 +15,25 @@ export const slugCategoria = (nombre: string) =>
 export const slugEtiqueta = (nombre: string) =>
   tagsData.find((t) => t.name === nombre)?.slug || slugify(nombre);
 
+/**
+ * Marca de dato pendiente en los borradores (fase IX, A11). Un artículo publicado que la contenga
+ * hace fallar el build: así un borrador fusionado o programado no sale con datos sin comprobar.
+ * Se busca en el texto fuente (body), también dentro de tablas y comentarios.
+ */
+export const MARCA_PENDIENTE = 'POR CONFIRMAR';
+
 /** Artículos publicados (pubDate <= ahora), del más reciente al más antiguo. */
 export async function articulosPublicados(): Promise<Post[]> {
   const ahora = new Date();
-  return (await getCollection('blog'))
-    .filter((p) => p.data.pubDate <= ahora)
-    .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+  const publicados = (await getCollection('blog')).filter((p) => p.data.pubDate <= ahora);
+  const pendientes = publicados.filter((p) => p.body?.includes(MARCA_PENDIENTE)).map((p) => p.data.wpSlug);
+  // PERMITIR_PENDIENTES=1 solo para revisar borradores en local; el build de CI y de despliegue no lo define.
+  const permitir = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process?.env
+    ?.PERMITIR_PENDIENTES === '1';
+  if (pendientes.length && !permitir) {
+    throw new Error(`Artículos publicados con «${MARCA_PENDIENTE}»: ${pendientes.join(', ')}. Completa los datos o mueve pubDate al futuro.`);
+  }
+  return publicados.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 }
 
 export interface Grupo {

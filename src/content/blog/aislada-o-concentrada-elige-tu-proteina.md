@@ -1,44 +1,86 @@
 ---
-title: "¿Aislada o Concentrada? Elige tu proteína"
-description: "Si tu principal objetivo es la recuperación muscular después del ejercicio o la pérdida de peso, la proteína aislada puede ser..."
+title: "Proteína aislada, concentrada e hidrolizada: diferencias en la etiqueta"
+description: "Qué significan «isolate», «concentrate» y «hydrolyzed» en una proteína de suero, cómo se fabrican y cómo leerlo en la etiqueta antes de comprar."
 pubDate: 2024-08-09
-updatedDate: 2024-08-09
+updatedDate: 2026-12-12
 heroImage: "/blog/2024/08/plantillabanner3.jpg"
 category: "Proteínas Limpias"
 tags: []
-author: "jhosmery"
+author: "Equipo Miproteina"
 wpSlug: "aislada-o-concentrada-elige-tu-proteina"
 wpId: 1563
 ---
-<p style="text-align: center;"><em>La proteina aislada y concentrada son de las opciones mas comerciales y demandadas ¿ las conoces?</em></p>
-<p>En el fitness y la nutrición, la proteína es clave para alcanzar objetivos de salud y rendimiento físico. Junto con el ejercicio y una dieta equilibrada, apoya el desarrollo muscular y la recuperación después del entrenamiento.</p>
-<p>Con tantas opciones en el mercado, elegir la proteína adecuada puede ser complicado, pero entender las <strong><a href="https://miproteina.com.co/proteinas/">diferencias entre las proteínas aisladas y concentradas</a></strong> te ayudará a tomar decisiones informadas.</p>
-<p><img loading="lazy" decoding="async" class="wp-image-1565 aligncenter" src="https://cdn.miproteina.com.co/blog/2024/06/Miproteina-proteinas-1.jpg" alt="" width="1259" height="839" /></p>
-<h3>Proteína Aislada o Concentrada?</h3>
-<p>Las proteínas aisladas y concentradas provienen del suero de leche, pero su proceso de producción y composición nutricional varían, afectando su eficacia.</p>
-<p><strong>Producción y Pureza:</strong></p>
-<ul>
-<li><strong>Proteína Aislada:</strong> Se somete a microfiltración intensiva, eliminando casi toda la lactosa, grasas y carbohidratos. Es la opción más pura, con más del 90% de contenido proteico. Ideal para quienes buscan maximizar la ingesta de proteínas sin añadir calorías innecesarias.</li>
-<li><strong>Proteína Concentrada:</strong> Pasa por un filtrado menos riguroso, manteniendo más lactosa, grasas y carbohidratos. Ofrece entre un 70% y 80% de proteína, con un perfil más equilibrado de nutrientes, lo que puede ser útil para una energía sostenida.</li>
-</ul>
-<p><img loading="lazy" decoding="async" class="aligncenter wp-image-1567" src="https://cdn.miproteina.com.co/blog/2024/06/Miproteina-proteinas-2.png" alt="" width="1318" height="738" /></p>
-<h3>¿Quién Debería Consumir Cada Tipo?</h3>
-<ul>
-<li style="list-style-type: none;">
-<ul>
-<li><strong><a href="https://miproteina.com.co/proteina-aislada-isolate/">Proteína Aislada</a>:</strong> Es ideal para personas con intolerancia a la lactosa o quienes están en programas de pérdida de peso, ya que es baja en calorías y grasas. También es adecuada para atletas que buscan una rápida absorción post-entrenamiento.</li>
-<li><a href="https://miproteina.com.co/proteina-concentrada/"><strong>Proteína Concentrada:</strong></a> Recomendable para aquellos que desean aumentar masa muscular y necesitan una fuente de energía adicional. Es una buena opción para ser consumida antes de entrenamientos intensos.</li>
-</ul>
-</li>
-</ul>
-<p><img loading="lazy" decoding="async" class="aligncenter wp-image-1568" src="https://cdn.miproteina.com.co/blog/2024/06/Miproeina-proteinas-3.jpg" alt="" width="1302" height="869" /></p>
-<h3>Contraindicaciones y Consideraciones</h3>
-<ul>
-<li><strong>Proteína Aislada:</strong> Aunque es excelente para la mayoría, quienes tienen problemas renales deben consumirla con precaución, ya que su alta concentración puede ser difícil de procesar.</li>
-<li><strong>Proteína Concentrada:</strong> Puede no ser ideal para personas con intolerancia a la lactosa debido a su contenido más alto en lactosa. Además, su mayor contenido calórico puede no ser adecuado para quienes buscan reducir peso.</li>
-</ul>
-<h3>Tips Adicionales:</h3>
-<ul>
-<li><strong>Alérgicos a la leche:</strong> Ambas proteínas provienen del suero de leche, por lo que quienes son alérgicos deben evitarlas y optar por proteínas vegetales.</li>
-<li><strong>Complementa tu dieta:</strong> La elección de proteína debe complementar tu dieta general. Si consumes muchas calorías y carbohidratos, la proteína aislada puede equilibrar tu ingesta.</li>
-</ul>
+
+La proteína de suero concentrada y la aislada salen de la misma materia prima, el suero de la leche. La diferencia es cuánto se filtra. La aislada pasa por más pasos de filtrado, que separan más lactosa y grasa, y por eso tiene una proporción de proteína más alta. La hidrolizada es una proteína (concentrada o aislada) que se ha tratado con enzimas para partirla en fragmentos más pequeños.
+
+En la etiqueta lo verás como «whey protein concentrate», «whey protein isolate» y «hydrolyzed whey protein».
+
+## Concentrada, aislada e hidrolizada en una tabla
+
+| | Concentrada | Aislada | Hidrolizada |
+|---|---|---|---|
+| En la etiqueta | Whey protein concentrate | Whey protein isolate | Hydrolyzed whey protein (concentrate o isolate) |
+| Cómo se obtiene | Filtrado del suero | Más pasos de filtrado | Hidrólisis con enzimas digestivas |
+| Proteína en la materia prima | Del 29 % al 80 % en peso seco; en nutrición deportiva se usan sobre todo del 70 % al 80 % | Más del 90 % | Depende de si parte de concentrada o de aislada |
+
+Fuente de las definiciones: posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)).
+
+## Qué es la proteína concentrada
+
+Para fabricar suplementos de proteína de leche hay que separar la proteína de la lactosa y de la grasa. Según la misma revisión, un concentrado es cualquier producto proteico con entre el 29 % y el 80 % de proteína en peso seco, y los productos deportivos suelen usar concentrados del 70 % al 80 %.
+
+Esos porcentajes se refieren a la materia prima, no al polvo que compras: el producto final lleva además saborizantes, endulzantes u otros ingredientes. Lo que te dice cuánta proteína recibes es la tabla nutricional (gramos de proteína por porción).
+
+## Qué es la proteína aislada
+
+Si se añaden más pasos de filtrado, la pureza del producto sube. Cuando el resultado tiene más del 90 % de proteína, se considera un aislado. La revisión describe dos familias de métodos:
+
+- **Intercambio iónico:** separa la proteína de la lactosa y la grasa aprovechando su carga eléctrica.
+- **Microfiltración y ultrafiltración:** membranas cerámicas que retienen la proteína, que es una molécula más grande, y dejan pasar la lactosa y otros componentes.
+
+## Qué es la proteína hidrolizada
+
+Es proteína que se expuso antes a enzimas digestivas, que la parten en fragmentos pequeños (péptidos de dos, tres o cuatro aminoácidos). Puede partir de concentrado o de aislado, por eso en la etiqueta verás, por ejemplo, «hydrolyzed whey protein isolate».
+
+Un producto puede llevar solo una parte hidrolizada. La lista de ingredientes es la que te dice qué fuentes de proteína lleva.
+
+## Cómo saber cuál estás comprando
+
+1. **Lee la lista de ingredientes,** no solo el frente del envase. Muchas proteínas son mezclas: aislado más concentrado, o aislado más hidrolizado.
+2. **Mira la proteína por porción** en la tabla nutricional y compárala con el tamaño de la porción.
+3. **Revisa la lactosa, el azúcar y la grasa por porción** si te interesan; están en la misma tabla.
+4. **Ten en cuenta que las tres vienen de la leche.** La lista de ingredientes y las advertencias del rótulo lo indican.
+
+## Proteínas de la tienda según su etiqueta
+
+POR CONFIRMAR: el propietario completa cada fila con la foto de la lista de ingredientes y de la tabla nutricional, y la fecha de comprobación. No se llena con datos de otras webs.
+
+| Producto | Fuentes de proteína en la lista de ingredientes | Proteína por porción (g) | Porción (g) | Comprobado |
+|---|---|---|---|---|
+| [ISO 100, Dymatize](https://miproteina.com.co/dymatize/iso-100/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
+| [Isolate Gold Standard, Optimum Nutrition](https://miproteina.com.co/optimun-nutrition/isolate-gold-standard/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
+| [Isopure Zero Carb, Nature's Best](https://miproteina.com.co/nature-best/isopure-zero-carb/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
+| [Sascha Isolate](https://miproteina.com.co/sascha-fitness/sascha-isolate/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
+| [Isolate Basic, Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
+| [Elite Whey Protein, Dymatize](https://miproteina.com.co/dymatize/elite-whey-protein/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
+| [Whey Basic, Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
+| [Whey Pure, Smart Nutrition](https://miproteina.com.co/smart-nutrition/whey-pure/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
+
+## Entonces, ¿cuál elegir?
+
+Depende de lo que quieras comparar, y todo se puede ver en la etiqueta:
+
+- **Proteína por porción:** gramos de proteína frente al tamaño de la porción.
+- **Lactosa, azúcar y grasa por porción,** si te importan.
+- **Precio por porción:** divide el precio entre las porciones del envase. El precio actualizado está en cada ficha.
+- **Ingredientes y advertencias:** qué fuentes de proteína lleva.
+
+El modo de uso es el que indica la etiqueta de cada producto. Si tienes una condición de salud, consulta con un profesional antes de tomar cualquier suplemento.
+
+## Sigue leyendo
+
+- [Cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/)
+
+En la tienda puedes [ver las proteínas aisladas](https://miproteina.com.co/proteina-aislada-isolate/), [ver las proteínas concentradas](https://miproteina.com.co/proteina-concentrada/) o [todas las proteínas](https://miproteina.com.co/proteinas/).
+
+*Fuente: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Se usa solo para las definiciones y los procesos de fabricación, no para hablar de efectos. Etiquetas de los productos.*
