@@ -2,6 +2,7 @@
 title: "Plan Básico de 4 Días para Principiantes en el Gimnasio"
 description: "Rutina semanal de 4 días diseñada para principiantes: split upper/lower basado en evidencia, ejercicios base con progresión real, y por qué entrenar 6 días a la semana es el peor error que puedes cometer al empezar."
 pubDate: 2026-05-26T00:00:08Z
+updatedDate: 2026-12-13
 heroImage: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&h=630&fit=crop&q=80"
 category: "Ejercicios"
 tags:
@@ -14,7 +15,7 @@ wpSlug: "plan-basico-4-dias-para-principiantes"
 
 El error #1 de principiantes no es tener mala técnica ni comer mal. Es querer entrenar 6 días a la semana copiando la rutina de un fisicoculturista de YouTube que lleva 10 años entrenando y usa más pedazos de su cuerpo de los que tú imaginas. Tu cuerpo no crece cuando entrenas. Crece cuando **descansas**. El entrenamiento es el estímulo; la recuperación es donde ocurre la magia.
 
-Un meta-análisis publicado en *Journal of Sports Sciences* por Schoenfeld y colegas encontró que entrenar cada grupo muscular **2 veces por semana** produce significativamente más hipertrofia que entrenarlo 1 vez por semana con más volumen. Eso significa que el típico split de "lunes pecho, martes espalda, miércoles pierna, jueves hombro, viernes brazos" es subóptimo para el 90% de principiantes.
+Un metaanálisis de Schoenfeld y colaboradores publicado en *Sports Medicine* en 2016 encontró que, con el mismo volumen, entrenar cada grupo muscular **2 veces por semana** produce más hipertrofia que entrenarlo 1 vez por semana ([Schoenfeld et al., 2016](https://doi.org/10.1007/s40279-016-0543-8)). Por eso el típico split de "lunes pecho, martes espalda, miércoles pierna, jueves hombro, viernes brazos" no es la mejor opción para empezar.
 
 Lo que necesitas es un **split upper/lower de 4 días**. Simple, efectivo, basado en evidencia y — lo más importante — sostenible. No necesitas 10 ejercicios por sesión ni 2 horas en el gimnasio. Necesitas 4-5 ejercicios bien ejecutados, progresión gradual y constancia.
 
@@ -41,7 +42,7 @@ Esta es la distribución que la evidencia respalda para principiantes:
 - **Viernes (Día 4)**: Tren inferior — énfasis en hipertrofia
 - **Sábado y Domingo**: Recuperación activa, caminata, y planificación
 
-¿Por qué funciona? Porque cada grupo muscular se entrena **2 veces por semana** (la frecuencia óptima según la ciencia), tienes suficiente descanso entre sesiones, y los días de descanso no son "días perdidos" — son cuando tus músculos realmente crecen.
+¿Por qué funciona? Porque cada grupo muscular se entrena **2 veces por semana** (la frecuencia que mejor resultado dio en ese metaanálisis), tienes suficiente descanso entre sesiones, y los días de descanso no son "días perdidos": son parte del plan.
 
 Si necesitas combinar cardio con este plan, revisa [cardio y pesas: cómo combinarlos](/cardio-y-pesas-como-combinarlos/).
 
@@ -97,7 +98,7 @@ Si necesitas combinar cardio con este plan, revisa [cardio y pesas: cómo combin
 
 Cada ejercicio en esta rutina fue seleccionado por una razón:
 
-- **Patrones de movimiento, no músculos aislados** — Press, remo, sentadilla, bisagra. Estos son los patrones que el cuerpo humano está diseñado para hacer. Un estudio en *Journal of Strength and Conditioning Research* mostró que los ejercicios multiarticulares producen **el doble de activación muscular** que los de aislamiento.
+- **Patrones de movimiento, no músculos aislados** — Press, remo, sentadilla, bisagra. Los ejercicios multiarticulares trabajan varios grupos a la vez y son la base de un plan para principiantes.
 - **No hay máquinas innecesarias** — Las máquinas tienen su lugar, pero para un principiante, los ejercicios libres (barra, mancuernas) desarrollan estabilidad, coordinación y propriocepción — cosas que las máquinas no pueden dar. Las máquinas son para rehabilitación o para trabajar alrededor de lesiones, no para construir una base desde cero.
 - **Core integrado, no infinitos crunches** — Las planchas, dead bugs y antirotaciones entrenan el core como realmente funciona: estabilizando el tronco durante movimiento. Los crunches son ejercicio de 2005.
 
@@ -130,9 +131,9 @@ La mayoría de principiantes quieren subir peso desde la primera semana. Error. 
 
 ## Qué dice la ciencia sobre entrenamiento para principiantes
 
-Un principiante puede ganar entre **1-1.5 kg de músculo magro en los primeros 3 meses** de entrenamiento consistente, según un estudio de la Universidad de Oklahoma. Pero ese potencial se desperdicia si no se cumplen tres condiciones:
+Para aprovechar los primeros meses de entrenamiento, cumple tres condiciones:
 
-1. **Proteína adecuada**: 1.6-2.2 g/kg/día. Si pesas 70 kg, necesitas 112-154 g diarios. Sin esto, el entrenamiento no construye nada. Revisa [cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/).
+1. **Proteína adecuada**: entre 1,4 y 2,0 g por kilo de peso al día es suficiente para la mayoría de personas que entrenan ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Si pesas 70 kg, son entre 98 y 140 g diarios. Revisa [cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/).
 2. **Sobrecarga progresiva**: cada semana debes hacer algo más — más peso, más repeticiones, o mejor técnica. Si haces lo mismo por 3 meses, tu cuerpo se adapta y deja de cambiar.
 3. **Recuperación real**: dormir 7-9 horas, hidratación adecuada ([calcula cuánta agua necesitas](/cuanta-agua-tomar-si-entrenas/)), y no entrenar el mismo grupo muscular dos días seguidos.
 
@@ -140,7 +141,7 @@ Un principiante puede ganar entre **1-1.5 kg de músculo magro en los primeros 3
 
 **Cambiar de rutina cada pocos días** — El músculo no sabe si estás haciendo "la rutina del mes" o la misma de hace 6 semanas. Solo responde al estímulo y a la progresión. Quédate con un plan mínimo 8 semanas.
 
-**Entrenar hasta el fallo en todos los ejercicios** — El fallo muscular es una herramienta, no un objetivo. Un estudio en *Medicine & Science in Sports & Exercise* mostró que dejar 1-2 reps en reserva produce los mismos resultados que ir al fallo, con **significativamente menos fatiga**.
+**Entrenar hasta el fallo en todos los ejercicios** — El fallo muscular es una herramienta, no un objetivo. Dejar 1 o 2 repeticiones en reserva en la mayoría de series te ayuda a acumular menos fatiga.
 
 **Ignorar sueño e hidratación** — Puedes tener la rutina perfecta, la dieta perfecta y los suplementos perfectos. Si duermes 5 horas, estás desperdiciando todo.
 

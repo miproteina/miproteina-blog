@@ -1,8 +1,8 @@
 ---
-title: "Dymatize: Elevando el Estándar en Nutrición Deportiva"
-description: "Dymatize ha alcanzado el éxito y el posicionamiento en el mundo del fitness gracias a su compromiso con la calidad, la innovación y la..."
+title: "Dymatize: a qué empresa pertenece y qué productos tiene"
+description: "Dymatize: a qué empresa pertenece, quién la distribuye en Estados Unidos, qué productos tiene y cómo leer su etiqueta, con fuentes oficiales."
 pubDate: 2024-04-01
-updatedDate: 2024-03-22
+updatedDate: 2026-12-13
 heroImage: "/blog/2024/03/Proyecto-nuevo-16.jpg"
 category: "Alto Rendimiento"
 tags:
@@ -16,22 +16,46 @@ author: "jhosmery"
 wpSlug: "dymatize-elevando-el-estandar-en-nutricion-deportiva"
 wpId: 1442
 ---
-<blockquote><p>En el bullicioso mercado de la nutrición deportiva, una marca ha destacado por su compromiso con la calidad, la innovación y el rendimiento: Dymatize.</p></blockquote>
-<p>Fundada en 1994, <strong><a href="https://miproteina.com.co/dymatize/">Dymatize</a></strong> ha logrado un éxito notable y un posicionamiento sólido en la industria del fitness, convirtiéndose en una opción preferida para atletas y entusiastas del ejercicio en todo el mundo.</p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1449" src="https://cdn.miproteina.com.co/blog/2024/03/IMAGEN-DE-ARTICULO.jpg" alt="" width="1280" height="720" /></p>
-<h3><strong>Compromiso con la Calidad:</strong></h3>
-<p>Desde sus inicios,  se ha comprometido a ofrecer productos de la más alta calidad, respaldados por la ciencia y la investigación. La marca se enorgullece de utilizar ingredientes de primera calidad y tecnología de vanguardia en la formulación y fabricación de sus productos. Además, <strong><a href="https://miproteina.com.co/caseina-secuenciales/">Dymatize se somete a rigurosos controles de calidad</a> </strong>para garantizar la pureza y eficacia de cada producto que lleva su nombre.</p>
-<h3><strong>Innovación Constante:</strong></h3>
-<p>Dymatize se destaca por su enfoque en la innovación continua. La marca invierte en investigación y desarrollo para crear fórmulas avanzadas que optimicen el rendimiento y la recuperación. Desde proteínas de suero de leche hasta aminoácidos y<strong><a href="https://miproteina.com.co/pre-entrenos/"> pre-entrenos</a></strong>, ofrece una amplia gama de productos diseñados para satisfacer las necesidades de los atletas más exigentes.</p>
-<h3><strong>Transparencia y Confianza:</strong></h3>
-<p>La transparencia es un pilar fundamental de la filosofía de Dymatize. La marca se compromete a proporcionar a sus clientes información clara y precisa sobre los ingredientes y la composición de sus productos. Los consumidores confían por su honestidad y integridad, lo que ha contribuido a su reputación como una marca de confianza en el mundo del fitness.</p>
-<h3><strong>Patrocinio de Atletas de Élite:</strong></h3>
-<p>Dymatize ha establecido asociaciones estratégicas con atletas de élite en una variedad de disciplinas deportivas. Desde culturistas hasta atletas de resistencia, los profesionales confían en Dymatize para satisfacer sus necesidades nutricionales y mejorar su rendimiento. Estas asociaciones refuerzan la credibilidad de la marca y demuestran su compromiso con la excelencia en el deporte.</p>
-<h3><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1450" src="https://cdn.miproteina.com.co/blog/2024/03/IMAGEN-DE-ARTICULO-1.jpg" alt="" width="1280" height="720" /></h3>
-<h3><strong>Reconocimiento Mundial:</strong></h3>
-<p>El éxito de Dymatize no ha pasado desapercibido, y la marca ha recibido numerosos premios y reconocimientos a lo largo de los años. Desde <strong><a href="https://miproteina.com.co/dymatize/iso-100/">galardones por la calidad de sus productos</a></strong> hasta el reconocimiento como una de las marcas más influyentes en la industria del fitness, Dymatize ha consolidado su posición como líder en su campo.</p>
-<h3><strong>Comunidad y Compromiso Social:</strong></h3>
-<p>Dymatize se preocupa por más que solo el rendimiento deportivo; también se preocupa por el bienestar de la comunidad y el medio ambiente. La marca participa en una variedad de iniciativas sociales y ambientales, incluida la promoción de estilos de vida saludables y sostenibles. Además, colabora con organizaciones sin fines de lucro para apoyar causas importantes y hacer una diferencia positiva en el mundo.</p>
-<h3><strong>Dymatize en Colombia: </strong></h3>
-<p>Actualmente el mercado colombiano esta cada vez mas y mas convenido de que la marca de Dymatize es la mas recomendada en cuando a su calidad y eficiencia. <strong><a href="https://g.co/kgs/cKZy2bv">Miproteina es una tienda multimarca</a></strong> que maneja principalmente Dymatize por mas de 10 años, contando con proveedores autorizados y ofreciendo variedad en su gama de productos.</p>
-<p>En conclusión, Dymatize ha alcanzado el éxito y el posicionamiento en el mundo del fitness gracias a su compromiso con la calidad, la innovación y la transparencia. Con <strong><a href="https://miproteina.com.co">productos de alta calidad</a></strong> respaldados por la ciencia, asociaciones estratégicas con atletas de élite y un enfoque en el bienestar de la comunidad, continúa elevando el estándar en nutrición deportiva y sirviendo como una inspiración para los que aspiran a alcanzar sus metas de fitness y rendimiento.</p>
+
+**Dymatize es una marca de suplementos que hoy pertenece a BellRing Brands**, la empresa dueña también de Premier Protein y PowerBar ([BellRing Brands, marcas](https://bellring.com/brands)). En las etiquetas de sus productos para el mercado estadounidense figura como distribuidor Premier Nutrition, con dirección en Emeryville, California ([etiqueta de ISO100 en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/302414.pdf)).
+
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1449" src="https://cdn.miproteina.com.co/blog/2024/03/IMAGEN-DE-ARTICULO.jpg" alt="" width="1280" height="720" />
+
+## Dymatize en datos
+
+| Dato | Qué dice la fuente |
+|---|---|
+| Empresa a la que pertenece | BellRing Brands |
+| Distribuidor en la etiqueta para Estados Unidos | Premier Nutrition, Emeryville, California |
+| Web oficial | dymatize.com |
+
+Fuentes: web de BellRing Brands y etiqueta oficial registrada en la base de etiquetas de suplementos (DSLD) de los Institutos Nacionales de Salud de Estados Unidos.
+
+## Qué productos de Dymatize hay en la tienda
+
+En la tienda puedes ver los [productos de Dymatize](https://miproteina.com.co/dymatize/) disponibles. Entre ellos:
+
+- [ISO100](https://miproteina.com.co/dymatize/iso-100/): proteína de suero hidrolizada y aislada.
+- [Elite Whey](https://miproteina.com.co/dymatize/elite-whey-protein/): proteína de suero.
+- [Super Mass Gainer](https://miproteina.com.co/dymatize/super-mass-gainer/): ganador de peso.
+
+La disponibilidad, los tamaños y los sabores cambian; la ficha de cada producto muestra lo que hay en el momento.
+
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1450" src="https://cdn.miproteina.com.co/blog/2024/03/IMAGEN-DE-ARTICULO-1.jpg" alt="" width="1280" height="720" />
+
+## Cómo leer la etiqueta de ISO100
+
+En la etiqueta oficial de ISO100 Gourmet Vanilla de 5 lb (DSLD 302414) verás:
+
+- La porción: una medida de 30 g.
+- Unas 76 porciones por envase.
+- Los ingredientes en orden de mayor a menor: proteína de suero aislada hidrolizada y proteína de suero aislada, seguidas de saborizantes, sal, lecitina de soya y edulcorantes.
+- Los alérgenos: leche y soya.
+
+Esos datos son de ese tamaño y ese sabor. Otros sabores o presentaciones pueden tener otra porción o otro número de porciones: compruébalo siempre en la etiqueta del envase que compras. Para entender qué significa «hidrolizada» y «aislada», lee [proteína aislada, concentrada e hidrolizada: diferencias en la etiqueta](/aislada-o-concentrada-elige-tu-proteina/).
+
+## Cómo saber si un producto Dymatize es original
+
+Revisa el sello del envase, el lote y la fecha de vencimiento impresos, y el registro sanitario del INVIMA en la etiqueta en español. Lo explicamos en [cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/).
+
+*Fuentes: BellRing Brands, página «Brands» (bellring.com). Etiqueta de Dymatize ISO100 Hydrolyzed Gourmet Vanilla 5 lb, Dietary Supplement Label Database (DSLD), ID 302414. Consultadas el 13-dic-2026. Se quitaron de la versión anterior el año de fundación, los superlativos y la afirmación sobre los años y proveedores de la tienda, porque no tenían fuente verificable.*

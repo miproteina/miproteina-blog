@@ -2,7 +2,7 @@
 title: "¿Es Bueno ser vegano? ¡Aquí te lo contamos!"
 description: "Muchos especialistas en nutrición reconocen que una alimentación vegana correcta es beneficioso para nuestro organismo. Solo existen riesgos"
 pubDate: 2021-08-10
-updatedDate: 2022-04-11
+updatedDate: 2026-12-13
 heroImage: "/blog/2021/08/20.jpg"
 category: "Alimentos Saludables"
 tags:
@@ -27,12 +27,7 @@ wpId: 502
 <p>Muchos especialistas en nutrición reconocen que llevar una alimentación vegana correcta es beneficioso para nuestro organismo. Solo existen riesgos al adoptar este habito si la dieta es descompensada y no nos preocupamos de mantener el aporte de nutrientes necesarios para que nuestro cuerpo no pueda prescindir por completo del consumo de carne o algunos productos de origen animal.</p>
 <h2>Ventajas de ser vegano</h2>
 <ul>
-<li>Reducir los índices en cuanto al riesgo de enfermedades cardiovasculares.</li>
-<li>Disminuir el riesgo de sufrir hipertensión.</li>
-<li>Minimizar la tasa de diabetes por el uso o consumo moderados de carbohidratos simples.</li>
 <li>Aumento de consumos en cereales, legumbres y frutos secos.</li>
-<li>Regula la probabilidad de sufrir obesidad.</li>
-<li>Mejora el sistema inmunológico y digestivo.</li>
 </ul>
 <h2>Proteínas veganas</h2>
 <p>Una muy buena opción de complementar este tipo de vida alimenticia es el uso de <strong><a href="https://miproteina.com.co/proteina-vegetal/">suplementos a base de frijoles y cereales</a> </strong>que puedes encontrar en Miproteina.</p>

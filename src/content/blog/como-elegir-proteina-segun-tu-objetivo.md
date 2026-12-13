@@ -1,7 +1,8 @@
 ---
-title: "Cómo Elegir Proteína según tu Objetivo — Guía Paso a Paso"
-description: "Whey concentrada, aislada o vegana: elige la proteína correcta según tu meta, tolerancia digestiva y presupuesto. Datos reales sobre qué funciona, qué es marketing y cuánta proteína necesitas de verdad."
+title: "Cómo elegir proteína según tu objetivo: guía paso a paso"
+description: "Cómo escoger una buena proteína en polvo: define tu objetivo, revisa si toleras la lactosa, compara concentrada, aislada y vegetal, y aprende a leer la etiqueta."
 pubDate: 2026-05-26T00:00:07Z
+updatedDate: 2026-12-13
 heroImage: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1200&h=630&fit=crop&q=80"
 category: "Proteinas"
 tags:
@@ -12,120 +13,68 @@ author: "Equipo Miproteina"
 wpSlug: "como-elegir-proteina-segun-tu-objetivo"
 ---
 
-Entraste a la tienda de suplementos y hay 47 tipos de proteína distintos en el estante. El vendedor te dice que la más cara es la mejor. Tu amigo del gym jura que solo sirve la aislada. El tipo de Instagram te vende que la vegana es "más limpia". Todos mienten — o al menos, simplifican tanto que el resultado es el mismo que una mentira.
+**La mejor proteína para ti es la que te ayuda a llegar a tu proteína del día, te cae bien y puedes mantener en el tiempo.** Para elegirla, sigue cuatro pasos: define tu objetivo, revisa si los lácteos te caen bien, compara los tipos de proteína y lee la etiqueta. El tipo de proteína importa menos que la cantidad total que comes en el día.
 
-La realidad: la mejor proteína no es la más cara, ni la que tiene el packaging más bonito. Es la que puedes pagar mes a mes sin estrés, la que toleras digestivamente sin pasar 2 horas en el baño, y la que te ayuda a llegar a tus gramos diarios de proteína. Punto. Todo lo demás es marketing.
+![Infografía para elegir proteína según objetivo: whey concentrada, aislada y vegetal](/blog/infographics/elegir-proteina-objetivo.svg)
 
-![Infografia para elegir proteina segun objetivo: decision tree entre whey concentrada, aislada y vegana](/blog/infographics/elegir-proteina-objetivo.svg)
+## Paso 1: define tu objetivo
 
-## Paso 1: define tu objetivo principal (y sé honesto)
+| Objetivo | Qué importa más | Qué proteína suele encajar |
+|---|---|---|
+| Ganar volumen | Comer un poco más de lo que gastas y llegar a tu proteína diaria | Cualquiera; si te cuesta comer más, mira también los ganadores de peso |
+| Definir o bajar de grasa | Déficit calórico y suficiente proteína | Cualquiera; la aislada suele traer menos carbohidratos y grasa por porción, compáralo en la etiqueta |
+| Mantenerte | Llegar a tu proteína del día | La que más te guste y toleres |
 
-Antes de mirar un solo tarro, contesta esto:
+Para entender las calorías detrás de cada objetivo, lee [superávit calórico](/superavit-calorico-todo-lo-que-debes-saber/) y [déficit calórico](/deficit-calorico-perfecto-6-consejos-para-conseguirlo/).
 
-- **¿Quieres ganar masa muscular?** Necesitas un superávit calórico + proteína alta. Cualquier tipo de proteína funciona siempre y cuando llegues a tus gramos diarios.
-- **¿Quieres perder grasa conservando músculo?** La proteína es tu mejor aliada porque es el macronutriente más saciante. Aquí una proteína con menos carbohidratos (aislada) puede tener sentido, pero no es obligatorio.
-- **¿Quieres mantener peso y mejorar recuperación?** Cualquier proteína de calidad hace el trabajo.
+## Paso 2: revisa si los lácteos te caen bien
 
-El 80% de personas que compran proteína no tienen claro su objetivo. Por eso terminan cambiando de producto cada mes y diciendo que "ninguno funciona". Si quieres entender mejor los fundamentos, lee [qué función cumplen los macronutrientes](/que-funcion-cumplen-los-macronutrientes/).
+Si después de tomar proteína de suero tienes gases, hinchazón o malestar, puede ser por la lactosa. Las opciones:
 
-## Mito vs Realidad: la proteína más cara NO es la mejor
+- **Proteína aislada o hidrolizada:** pasan por más procesos de filtración y suelen tener menos lactosa que la concentrada. Revisa la etiqueta de cada producto.
+- **Proteína vegetal:** no lleva leche. Más en [proteína vegana: qué es y para qué sirve](/proteina-vegana-todo-lo-que-no-sabias/).
 
-Hay proteínas de $250.000 por 2 kg y proteínas de $90.000 por 2 kg. ¿La diferencia real? En la mayoría de casos, está en el marketing, no en el contenido.
+Si tienes alergia a la proteína de la leche (no es lo mismo que intolerancia a la lactosa), ninguna proteína de suero es para ti; consulta con tu médico.
 
-Un análisis de *ConsumerLab* testó más de 30 marcas de proteína y encontró que **las diferencias de calidad entre whey concentradas de marcas reconocidas eran mínimas**. La proteína de $250.000 no tiene 3 veces más proteína que la de $90.000. Lo que tiene es un sponsor en YouTube, un envase premium y un sabor a "brownie de chocolate belga" que contiene más azúcar y saborizantes artificiales de los que crees.
+## Paso 3: compara los tipos de proteína
 
-¿Cuándo sí vale la pena pagar más? Cuando la proteína ha sido testeada por terceros (Informed Choice, NSF Sport), cuando el perfil de aminoácidos está verificado y cuando la marca tiene trazabilidad del origen de la materia prima. Esa información está en la etiqueta, no en el precio.
+| Tipo | Qué es | Para quién suele ser |
+|---|---|---|
+| Whey concentrada | Proteína de suero con algo más de grasa, carbohidratos y lactosa | Quien tolera bien los lácteos |
+| Whey aislada | Proteína de suero más filtrada, con menos grasa y lactosa | Quien quiere menos lactosa, grasa o carbohidratos por porción |
+| Whey hidrolizada | Proteína de suero partida en fragmentos más pequeños | Quien busca una digestión más rápida o tolera mal la concentrada |
+| Caseína | La otra proteína de la leche, de digestión más lenta | Quien quiere proteína antes de dormir |
+| Vegetal | Guisante, arroz, soya, cáñamo o mezclas | Veganos o quien no toma lácteos |
 
-## Paso 2: revisa tolerancia digestiva (esto es más importante de lo que crees)
+Las diferencias exactas de proteína, lactosa y grasa por porción las explicamos con etiquetas reales en [proteína aislada, concentrada e hidrolizada](/aislada-o-concentrada-elige-tu-proteina/).
 
-Aproximadamente el **65% de la población mundial** tiene algún grado de intolerancia a la lactosa, según la *European Journal of Clinical Nutrition*. En Latinoamérica, la cifra es aún mayor. ¿Qué significa esto? Que si te da gases, hinchazón o malestar después de tomar tu proteína concentrada, no es que la proteína "te caiga mal" — es que tu cuerpo no procesa bien la lactosa.
+![Comparación visual de diferentes tipos de proteína en polvo](https://images.pexels.com/photos/11501481/pexels-photo-11501481.jpeg?auto=compress&cs=tinysrgb&w=800)
 
-Si tienes sensibilidad a lactosa, las opciones reales son:
+## ¿Cuánta proteína necesitas?
 
-- **Whey aislada**: tiene menos del 1% de lactosa. Para la mayoría de personas sensibles, esto es suficiente.
-- **Proteína vegana**: cero lactosa, pero con otros trade-offs que vamos a discutir.
-- **Whey con enzimas lactasa**: algunas marcas agregan la enzima que digiere la lactosa. Funciona para sensibilidad leve.
+La posición de la Sociedad Internacional de Nutrición Deportiva considera suficiente, para la mayoría de personas que entrenan, entre **1,4 y 2,0 g de proteína por kilo de peso al día**, repartidos en varias comidas ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Para una persona de 70 kg son entre 98 y 140 g al día. La mayor parte debería venir de la comida (pollo, huevos, lácteos, pescado, carne, legumbres); la proteína en polvo completa lo que falte. Si tienes una condición de salud, la cifra la define un profesional.
 
-No asumas que te cae mal "la proteína". Probablemente te cae mal la lactosa. Cambia a aislada y prueba dos semanas antes de descartar todo.
+## Paso 4: lee la etiqueta en 30 segundos
 
-## Paso 3: compara tipos de proteína con datos reales
+1. **Porción y proteína por porción.** Divide los gramos de proteína entre los gramos de la porción para saber qué parte del polvo es proteína.
+2. **Ingredientes.** El primero debería ser la proteína (por ejemplo, «whey protein concentrate» o «whey protein isolate»).
+3. **Azúcar y calorías por porción**, sobre todo en sabores tipo postre.
+4. **Alérgenos:** leche, soya, gluten.
+5. **Registro sanitario, lote y fecha de vencimiento.** Más en [cómo saber si un suplemento es original](/como-saber-si-mi-producto-importado-es-autentico/).
 
-### Whey concentrada — la mejor para el 80% de personas
+## Errores comunes
 
-- **Contenido proteico**: 70-80% por porción
-- **Costo en Colombia**: $80.000-$130.000 por 2 kg (aprox.)
-- **Absorción**: rápida (ideal post-entreno)
-- **Lactosa**: moderada (3-8 g por porción)
-- **Mejor para**: la mayoría de personas que entrenan y no tienen problemas con lácteos
+- **Elegir por el frente del envase** sin mirar la tabla nutricional.
+- **Pagar por una aislada sin necesitarla**, si toleras bien la concentrada y no te importa la diferencia de grasa o carbohidratos.
+- **Cambiar de proteína cada semana**: no sabrás cuál te cae bien.
+- **Comprar una proteína que no puedes mantener**: la constancia es lo que cuenta.
 
-La concentrada tiene un perfil de aminoácidos excelente y es la que mejor relación costo-beneficio ofrece. Si no te da problemas digestivos, no tienes razón para comprar otra cosa. Puedes [ver proteínas concentradas en Miproteina](https://miproteina.com.co/proteina-concentrada/) para comparar opciones y precios.
+## Sigue leyendo
 
-### Whey aislada — para los sensibles a la lactosa (no para impresionar)
+- [Proteína whey: cuándo tomarla](/proteina-whey-cuando-tomarla/)
+- [Proteína de soya vs. proteína de suero](/proteina-de-soya-vs-proteina-de-suero/)
+- [Desayuno alto en proteína en 10 minutos](/desayuno-alto-en-proteina-en-10-minutos/)
 
-- **Contenido proteico**: 85-92% por porción
-- **Costo en Colombia**: $160.000-$280.000 por 2 kg (aprox.)
-- **Absorción**: rápida
-- **Lactosa**: mínima (<1 g por porción)
-- **Mejor para**: personas con intolerancia a lactosa o en déficit calórico estricto
+En la tienda puedes ver las [proteínas concentradas](https://miproteina.com.co/proteina-concentrada/), las [proteínas aisladas](https://miproteina.com.co/proteina-aislada-isolate/), la [caseína](https://miproteina.com.co/caseina-secuenciales/) y las [proteínas vegetales](https://miproteina.com.co/proteina-vegetal/), con la tabla nutricional de cada producto en su ficha.
 
-La aislada no es "mejor" que la concentrada. Es más procesada para eliminar lactosa y grasa. Si no eres intolerante, estás pagando el doble por una diferencia que no vas a notar en tus resultados. Si la lactosa sí es un problema, [revisa las proteínas aisladas en Miproteina](https://miproteina.com.co/proteina-aislada-isolate/) para encontrar opciones que se ajusten a tu presupuesto. Para profundizar, revisa [aislada o concentrada: elige tu proteína](/aislada-o-concentrada-elige-tu-proteina/).
-
-### Proteína vegana — útil pero incompleta
-
-- **Contenido proteico**: variable (60-80% según la mezcla)
-- **Fuentes**: guisante, arroz, soya, cáñamo
-- **Trade-off principal**: las proteínas vegetales individuales son **incompletas** — les faltan aminoácidos esenciales
-- **Mejor para**: veganos, personas con alergia a lácteos, o quienes buscan variedad
-
-Aquí hay que ser honestos: un estudio en *Nutrients* comparó whey vs proteína de guisante y encontró que la whey producía una **mayor síntesis de proteína muscular** en las 3 horas post-consumo. Las proteínas veganas pueden funcionar, pero necesitas combinar fuentes (guisante + arroz, por ejemplo) para obtener un perfil completo de aminoácidos. Si buscas opciones plant-based, [explora las proteínas vegetales en Miproteina](https://miproteina.com.co/proteina-vegetal/). Para más contexto, lee [proteina vegana: todo lo que no sabías](/proteina-vegana-todo-lo-que-no-sabias/).
-
-![Comparacion visual de diferentes tipos de proteina en polvo whey concentrada aislada y vegana](https://images.pexels.com/photos/11501481/pexels-photo-11501481.jpeg?auto=compress&cs=tinysrgb&w=800)
-
-## Qué dice la ciencia: cuánta proteína necesitas de verdad
-
-La cantidad de proteína que necesitas no es un número fijo. Depende de tu peso, tu objetivo y tu nivel de actividad:
-
-- **Personas sedentarias**: 0.8 g/kg/día (la recomendación mínima de la OMS — insuficiente si entrenas)
-- **Personas activas que entrenan fuerza**: **1.6 a 2.2 g/kg/día** (lo que la evidencia realmente respalda)
-- **Personas en déficit calórico**: 2.0 a 2.4 g/kg/día (más proteína para preservar músculo)
-
-Hagamos números: si pesas 75 kg y entrenas 4 veces por semana, necesitas entre **120 g y 165 g de proteína diarios**. No los 60 g que te dice tu nutricionista de la EPS. Un scoop de proteína te da ~25 g. El resto viene de comida real — pollo, huevos, yogur, atún, carne magra. El suplemento **complementa** tu alimentación, no la reemplaza.
-
-Para entender el timing óptimo, revisa [proteina whey: cuando tomarla para mejores resultados](/proteina-whey-cuando-tomarla/).
-
-## Lo que te venden vs Lo que funciona: errores al comprar
-
-**Elegir solo por marketing, sin revisar etiqueta nutricional** — Si el frente del tarro dice "30g de proteína por porción" pero la porción es 50g de polvo, estás ante un producto con solo 60% de proteína. Las buenas marcas tienen 75-80% en concentradas.
-
-**Pagar el doble por aislada cuando toleras bien la concentrada** — A menos que tengas intolerancia a lactosa o estés en un déficit calórico extremo, la aislada no va a darte mejores resultados. Eso lo confirma un meta-análisis de 2023 publicado en *Journal of the International Society of Sports Nutrition*.
-
-**Comprar proteína con "sabor a postre"** — ¿Sabes cómo logran que tu proteína sepa a brownie de chocolate? Con saborizantes artificiales, sucralosa, acesulfamo K y a veces 3-5 g de azúcar añadida por scoop. Si te importa la calidad de lo que comes, elige sabores simples (vainilla, chocolate natural) o sin sabor.
-
-**Cambiar de producto cada semana** — Tu cuerpo necesita 2-3 semanas para que evalúes tolerancia digestiva real. Cambiar cada 7 días no te da información suficiente.
-
-**No alinear la compra con tu presupuesto mensual** — La proteína que no puedes comprar consistentemente todos los meses es la peor proteína para ti. Consistencia > perfección.
-
-## Cómo leer una etiqueta en 30 segundos
-
-Cuando tengas el tarro en la mano, busca esto:
-
-1. **Porción (g)** vs **Proteína por porción (g)** — La relación debe ser ≥75% en concentrada, ≥85% en aislada
-2. **Ingredientes** — El primero debe ser "whey protein concentrate" o "whey protein isolate". Si el primero es "maltodextrina" o "cocoa", huye
-3. **Aminoácidos añadidos** — Algunas marcas baratas agregan glicina o taurina para inflar el número de proteína en la etiqueta. Es un truco viejo llamado "amino spiking"
-4. **Certificaciones** — Informed Choice, NSF, o al menos registro INVIMA vigente
-
-Para complementar este tema, revisa [proteina whey: cuando tomarla para mejores resultados](/proteina-whey-cuando-tomarla/).
-
-## Productos Recomendados
-
-Si ya tienes claro qué tipo de proteína necesitas, estas son opciones con buena relación calidad-precio disponibles en Colombia:
-
-- [Ver las proteínas concentradas disponibles en Miproteina](https://miproteina.com.co/proteina-concentrada/)
-- [Ver las proteínas aisladas (isolate) disponibles en Miproteina](https://miproteina.com.co/proteina-aislada-isolate/)
-- [Ver las proteínas vegetales disponibles en Miproteina](https://miproteina.com.co/proteina-vegetal/)
-
-## Conclusión
-
-La mejor proteína no es la más costosa ni la que tiene el marketing más agresivo. Es la que puedes pagar todos los meses, la que toleras sin malestar digestivo y la que te ayuda a llegar consistentemente a tus gramos diarios. Define tu objetivo, revisa tu tolerancia, compara números en la etiqueta y compra con cabeza, no con emociones.
-
-Si quieres empezar hoy con una opcion facil y rapida, mira [desayuno alto en proteina en 10 minutos](/desayuno-alto-en-proteina-en-10-minutos/). Y si aún no tienes claro si necesitas suplementar o cuánto, empieza por entender [qué función cumplen los macronutrientes](/que-funcion-cumplen-los-macronutrientes/) en tu cuerpo.
+*Fuente: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultada el 13-dic-2026. Se quitaron de la versión anterior precios, porcentajes y estudios sin fuente verificable.*

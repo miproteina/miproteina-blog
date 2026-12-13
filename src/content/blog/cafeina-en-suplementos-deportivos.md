@@ -1,8 +1,8 @@
 ---
-title: "Cafeína en suplementos deportivos"
-description: "a cafeína esta en ciertos suplementos deportivos, buscando un efecto mas potente ¿pero que la hace tan importante? ¡Aquí te lo contamos!"
+title: "Cafeína en suplementos deportivos: cómo identificarla y cuánta es segura"
+description: "Qué suplementos traen cafeína, con qué nombres aparece en la etiqueta y cuánta cafeína al día considera segura la autoridad europea de alimentos."
 pubDate: 2021-08-21
-updatedDate: 2022-04-11
+updatedDate: 2026-12-13
 heroImage: "/blog/2021/08/18-scaled.jpg"
 category: "Alto Rendimiento"
 tags:
@@ -15,38 +15,53 @@ author: "jhosmery"
 wpSlug: "cafeina-en-suplementos-deportivos"
 wpId: 531
 ---
-<p style="text-align: center;"><em>La cafeína esta en ciertos suplementos deportivos, buscando un efecto mas potente ¿pero que la hace tan importante? ¡Aquí te lo contamos!</em></p>
-<h2>¿Qué suplementos contienen cafeína?</h2>
-<p>La cafeína es un compuesto de la familia de los alcaloides que actúa principalmente en el sistema nervioso central, su origen es natural y su consumo debe ser moderado dependiendo de con que se este combinando.</p>
-<p>Este compuesto no debe tomarse a la ligera, en especial si se sufre de alguna afección cardiaca o cardiopatía.</p>
-<p>Normalmente por sus efectos se encuentra presente en suplementos orientados a un  mayor rendimiento físico y una explosión de energía para llevar tus entrenamientos al siguiente nivel. Los mas comunes son:</p>
-<ul>
-<li><a href="https://miproteina.com.co/pre-entrenos/"><strong>Pre-Entrenos</strong></a></li>
-<li><strong><a href="https://miproteina.com.co/termogenicos/">Quemadores de grasa</a></strong></li>
-<li><a href="https://miproteina.com.co/oxidacion-de-grasa/"><strong>Termogénicos</strong></a></li>
-<li><strong>Capsulas</strong></li>
-</ul>
-<p>Dentro de la comunidad deportiva es vital durante los entrenamientos de alto rendimiento, por esta razón los entrenadores de coachs, se encargan de recomendar marcas certificadas, que cumplan específicamente con el objetivo deseado.</p>
-<h2>Aprende a identificar la cafeína en suplementación</h2>
-<p>Reconocer si un suplemento contiene cafeína no siempre es tan sencillo, esto se debe principalmente a que puede presentarse con diferentes nombres según su origen, cantidad, presentación, entre otros.</p>
-<p>Cualquier marca nacional o internacional sabe reconocer su importancia , por lo que no es de sorprenderse encontrarse con que existen miles de marcas que ofrecen capsulas, termogénicos y demás productos con este compuesto.</p>
-<p>Los nombres por los que puedes encontrar:</p>
-<ol>
-<li>Cafeína anhidra</li>
-<li>Teína</li>
-<li>Teobromina</li>
-</ol>
-<h2>  Beneficios de la cafeína</h2>
-<ul>
-<li>Potencia la movilización de la grasa,</li>
-<li>Estimula el  metabolismo</li>
-<li>Aumenta las contracciones musculares</li>
-<li>Disminuye la sensación de sueño</li>
-<li>Reduce la fatiga estimulando al sistema nervioso</li>
-<li>Efectos a nivel hormonal disminuyendo el cortisol</li>
-</ul>
-<p>Tiene eficacia  demostrada científicamente en deportistas aumentando el rendimiento deportivo.</p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-734" src="https://cdn.miproteina.com.co/blog/2021/08/17.jpg" alt="" width="1501" height="1000" /></p>
-<h2>¿Cuánta cafeína se debería consumir?</h2>
-<p>La dosis recomendada en deportistas es de 3 a 6 mg por kilogramo de peso entre 30 y 90 minutos antes de entrenar.</p>
-<p><em>Dato curioso</em>, un café cargado por cada 250 mililitros puede presentar 200 mg de cafeína y la dosis optima presenta entre 200 mg y 400 mg dependiendo del peso diariamente.</p>
+
+La cafeína es un estimulante natural que está en el café, el té, el cacao y muchas bebidas, y también en varios suplementos deportivos, sobre todo en los [pre-entrenos](https://miproteina.com.co/pre-entrenos/) y en los [termogénicos](https://miproteina.com.co/termogenicos/). Antes de tomar uno, mira en la etiqueta cuántos miligramos de cafeína trae cada porción y súmalos a la cafeína del resto de tu día. Para adultos sanos, la Autoridad Europea de Seguridad Alimentaria (EFSA) concluye que hasta 400 mg al día, repartidos, no generan problemas de seguridad, salvo en el embarazo ([EFSA, cafeína](https://www.efsa.europa.eu/en/topics/topic/caffeine)).
+
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-734" src="https://cdn.miproteina.com.co/blog/2021/08/17.jpg" alt="" width="1501" height="1000" />
+
+## ¿Qué suplementos contienen cafeína?
+
+- **Pre-entrenos:** casi todos la llevan como ingrediente principal. Más en [pre-entreno: qué es y si se puede tomar todos los días](/pre-entrenos-mas-rendimiento-mas-fuerza/).
+- **Termogénicos:** suelen combinar cafeína con otros ingredientes.
+- **Algunos aminoácidos con energía:** por ejemplo, Amino Energy de Optimum Nutrition trae 100 mg de cafeína en cada porción de dos medidas, según su etiqueta oficial ([DSLD 240083](https://api.ods.od.nih.gov/dsld/s3/pdf/240083.pdf)).
+- **Cápsulas de cafeína** y bebidas energéticas.
+
+## Cómo identificar la cafeína en la etiqueta
+
+La cafeína puede aparecer con distintos nombres o dentro de otros ingredientes:
+
+| En la etiqueta | Qué es |
+|---|---|
+| Caffeine anhydrous / cafeína anhidra | Cafeína deshidratada en polvo |
+| Natural caffeine, caffeine from green coffee / green tea | Cafeína de origen vegetal |
+| Guaraná, yerba mate, té verde, café verde | Plantas que contienen cafeína de forma natural |
+| Proprietary blend / mezcla patentada | Puede incluir cafeína sin decir cuánta |
+
+Busca la línea que diga la cafeína total por porción (por ejemplo, «Total caffeine from all sources»). Si solo aparece dentro de una mezcla patentada y no sabes cuánta trae, ten más cuidado con la cantidad.
+
+## ¿Cuánta cafeína es segura?
+
+Las conclusiones de la EFSA para la población general son:
+
+| Grupo | Conclusión de la EFSA |
+|---|---|
+| Adultos sanos, una sola toma | Hasta 200 mg (unos 3 mg por kilo de peso), también si se toma menos de dos horas antes de un ejercicio intenso en condiciones normales |
+| Adultos sanos, total del día | Hasta 400 mg repartidos en el día, excepto en el embarazo |
+| Embarazo y lactancia | Hasta 200 mg al día |
+| Niños y adolescentes | 3 mg por kilo de peso al día |
+| Sueño | Una toma de 100 mg cerca de la hora de dormir puede afectar el sueño en algunas personas |
+
+Son referencias de seguridad, no recomendaciones de consumo. El modo de uso de cada suplemento es el que indica su etiqueta.
+
+## ¿Quién debe tener cuidado con la cafeína?
+
+Consulta con un profesional antes de tomar suplementos con cafeína si estás en embarazo o lactancia, tienes problemas del corazón o presión alta, tomas medicamentos o eres sensible a la cafeína. Las etiquetas de estos productos suelen advertir que no se combinen con otras fuentes de cafeína; respeta esa advertencia.
+
+## Errores comunes
+
+- No contar el café, el té o las bebidas energéticas del día.
+- Tomar doble porción de un pre-entreno o un termogénico.
+- Tomarla en la tarde o en la noche y luego no poder dormir.
+
+*Fuentes: Autoridad Europea de Seguridad Alimentaria (EFSA), página temática sobre la cafeína y opinión científica sobre la seguridad de la cafeína (EFSA Journal 2015;13(5):4102). Etiqueta de Optimum Nutrition Essential Amino Energy, DSLD ID 240083. Consultadas el 13-dic-2026. Se quitaron de la versión anterior la lista de beneficios y la dosis recomendada, que no tenían fuente, y la teobromina, que no es otro nombre de la cafeína.*
