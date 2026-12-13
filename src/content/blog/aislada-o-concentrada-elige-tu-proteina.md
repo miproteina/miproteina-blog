@@ -53,18 +53,16 @@ Un producto puede llevar solo una parte hidrolizada. La lista de ingredientes es
 
 ## Proteínas de la tienda según su etiqueta
 
-POR CONFIRMAR: el propietario completa cada fila con la foto de la lista de ingredientes y de la tabla nutricional, y la fecha de comprobación. No se llena con datos de otras webs.
+Para cada producto tomamos un sabor y un tamaño concretos y copiamos los datos de su etiqueta oficial, con el mismo código de barras que la presentación de la tienda: la del fabricante o la registrada en la base de etiquetas de suplementos de los Institutos Nacionales de Salud de Estados Unidos (DSLD). Son etiquetas de Estados Unidos, en inglés. Si tu envase es de otro sabor, tamaño o lote, los datos pueden cambiar: manda la etiqueta de tu envase.
 
-| Producto | Fuentes de proteína en la lista de ingredientes | Proteína por porción (g) | Porción (g) | Comprobado |
+| Producto (sabor y tamaño) | Fuentes de proteína en la lista de ingredientes | Proteína por porción | Porción | Etiqueta oficial consultada el 12-dic-2026 |
 |---|---|---|---|---|
-| [ISO 100, Dymatize](https://miproteina.com.co/dymatize/iso-100/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
-| [Isolate Gold Standard, Optimum Nutrition](https://miproteina.com.co/optimun-nutrition/isolate-gold-standard/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
-| [Isopure Zero Carb, Nature's Best](https://miproteina.com.co/nature-best/isopure-zero-carb/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
-| [Sascha Isolate](https://miproteina.com.co/sascha-fitness/sascha-isolate/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
-| [Isolate Basic, Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
-| [Elite Whey Protein, Dymatize](https://miproteina.com.co/dymatize/elite-whey-protein/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
-| [Whey Basic, Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
-| [Whey Pure, Smart Nutrition](https://miproteina.com.co/smart-nutrition/whey-pure/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
+| [ISO 100, Dymatize](https://miproteina.com.co/dymatize/iso-100/) (Gourmet Vanilla, 5 lb) | Hydrolyzed whey protein isolate y whey protein isolate | 25 g | 30 g | [DSLD 302414](https://api.ods.od.nih.gov/dsld/s3/pdf/302414.pdf) |
+| [Isolate Gold Standard, Optimum Nutrition](https://miproteina.com.co/optimun-nutrition/isolate-gold-standard/) (Rich Vanilla, 2,91 lb) | Hydrolyzed whey protein isolate y whey protein isolate | 25 g | 30 g | [optimumnutrition.com](https://www.optimumnutrition.com/en-us/products/gold-standard-100-isolate-whey-protein-powder) y [DSLD 331940](https://api.ods.od.nih.gov/dsld/s3/pdf/331940.pdf) |
+| [Isopure Zero Carb, Nature's Best](https://miproteina.com.co/nature-best/isopure-zero-carb/) (Creamy Vanilla, 3 lb) | Whey protein isolate | 25 g | 31 g | [DSLD 173841](https://api.ods.od.nih.gov/dsld/s3/pdf/173841.pdf) |
+| [Elite Whey Protein, Dymatize](https://miproteina.com.co/dymatize/elite-whey-protein/) (Gourmet Vanilla, 5 lb) | Whey protein concentrate, whey protein isolate y hydrolyzed whey protein concentrate | 25 g | 34 g | [dymatize.com](https://dymatize.com/products/elite-100-whey-gourmet-vanilla) y [DSLD 302365](https://api.ods.od.nih.gov/dsld/s3/pdf/302365.pdf) |
+
+ISO 100 e Isolate Gold Standard declaran aislado y aislado hidrolizado; Isopure Zero Carb, solo aislado. Elite Whey es una mezcla de concentrado, aislado y concentrado hidrolizado. Las cuatro declaran 25 g de proteína, pero en porciones de distinto tamaño: por eso conviene mirar los dos datos juntos.
 
 ## Entonces, ¿cuál elegir?
 
@@ -83,4 +81,4 @@ El modo de uso es el que indica la etiqueta de cada producto. Si tienes una cond
 
 En la tienda puedes [ver las proteínas aisladas](https://miproteina.com.co/proteina-aislada-isolate/), [ver las proteínas concentradas](https://miproteina.com.co/proteina-concentrada/) o [todas las proteínas](https://miproteina.com.co/proteinas/).
 
-*Fuente: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Se usa solo para las definiciones y los procesos de fabricación, no para hablar de efectos. Etiquetas de los productos.*
+*Fuentes: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Se usa solo para las definiciones y los procesos de fabricación, no para hablar de efectos. Etiquetas oficiales de los productos (fabricante y base DSLD de los Institutos Nacionales de Salud de Estados Unidos), consultadas el 12-dic-2026.*

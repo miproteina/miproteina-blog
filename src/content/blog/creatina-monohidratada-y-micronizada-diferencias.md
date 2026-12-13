@@ -50,18 +50,19 @@ En la etiqueta, busca:
 
 ## Creatinas de la tienda según su etiqueta
 
-POR CONFIRMAR: el propietario completa cada fila con la foto del envase (forma declarada, gramos por servicio y servicios) y la fecha de comprobación. No se llena con datos de otras webs.
+Estos datos salen de la etiqueta oficial de cada presentación, con el mismo código de barras que la de la tienda: la del fabricante, la registrada en la base de etiquetas de suplementos de los Institutos Nacionales de Salud de Estados Unidos (DSLD) o la etiqueta completa que publica Vitacost. Son etiquetas en inglés. Si tu envase es de otro tamaño o lote, revisa su propia etiqueta.
 
-| Producto | Forma declarada en la etiqueta | g por servicio | Servicios | Comprobado |
+| Producto (presentación) | Forma declarada en la etiqueta | Creatina por servicio | Servicios declarados | Etiqueta oficial consultada el 12-dic-2026 |
 |---|---|---|---|---|
-| [Creatine Monohydrate, Nutrex](https://miproteina.com.co/nutrex/creatine-monohydrate-nutrex/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
-| [Creatine Monohydrate, Healthy Sports](https://miproteina.com.co/healthy-sports/creatine-monohydrate/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
-| [Creatine Monohydrate, Basic Supplements](https://miproteina.com.co/basic-supplements/creatine-monohydrate-basic-supplements/) | POR CONFIRMAR (la ficha dice «micronizada») | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
-| [C-Vass Monohidratada](https://miproteina.com.co/vass-red/c-vass-monohidratada-creatine/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
-| [Platinum Creatine, MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) | POR CONFIRMAR (la ficha dice «micronizada») | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
-| [Platinum Creatine con sabor, MuscleTech](https://miproteina.com.co/muscletech/platinum-sabor/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
-| [Creatine Powder, Optimum Nutrition](https://miproteina.com.co/optimun-nutrition/creatine-powder/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
-| [Creatina ON con Creapure](https://miproteina.com.co/optimun-nutrition/optimum_nutrition_creapure/) | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR | POR CONFIRMAR |
+| [Creatine Monohydrate, Nutrex](https://miproteina.com.co/nutrex/creatine-monohydrate-nutrex/) (400 g) | Creatine monohydrate, sin otros ingredientes | 5 g (1 scoop de 5 g) | 80 | [nutrex.com](https://nutrex.com/products/creatine-monohydrate) |
+| [Creatine Powder, Optimum Nutrition](https://miproteina.com.co/optimun-nutrition/creatine-powder/) (300 g) | «Micronized Creatine Powder»; ingrediente: creatine monohydrate, sin otros ingredientes | 5 g (porción de 5 g) | 60 | [optimumnutrition.com](https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-powder?variant=52106231349515) y [DSLD 319465](https://api.ods.od.nih.gov/dsld/s3/pdf/319465.pdf) |
+| [Platinum Creatine, MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) (100 cápsulas) | Creatine monohydrate, en cápsula vegetal | 2,5 g (2 cápsulas) | 50 | [Vitacost](https://www.vitacost.com/products/muscletech-platinum-100-creatine-monohydrate-100-veggie-capsules-1-25-g-per-capsule-123248) |
+| [Platinum Creatine, MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) (polvo sin sabor) | Micronized creatine monohydrate | 5 g (1 scoop de 5 g) | Depende del tamaño (ver nota) | [MuscleTech](https://international.muscletech.com/products/all/creatine/platinum-100-creatine/) y [Vitacost, 400 g](https://www.vitacost.com/products/muscletech-platinum-100-creatine-monohydrate-unflavored-14-11-oz-400-g-74271) |
+| [Platinum Creatine con sabor, MuscleTech](https://miproteina.com.co/muscletech/platinum-sabor/) (Orange Splash, Grape Freeze y Red Berry) | Micronized creatine monohydrate, con saborizantes, endulzantes y colorantes | 5 g | Aprox. 60 | [MuscleTech](https://international.muscletech.com/products/all/creatine/platinum-100-creatine/) |
+
+Nota sobre Platinum Creatine en polvo: la etiqueta oficial que encontramos con el mismo código de barras es la de 400 g. El dato por servicio no depende del tamaño y es el que ponemos; el número de servicios sí cambia con el tamaño, así que míralo en tu envase.
+
+En la versión con sabor, el servicio pesa más de 5 g porque lleva los saborizantes y los demás ingredientes, pero la creatina por servicio es la misma.
 
 ## Entonces, ¿cuál elegir?
 
@@ -79,4 +80,4 @@ No hay una respuesta única. Estos criterios sí se pueden comprobar:
 
 Puedes [ver las creatinas monohidratadas de la tienda](https://miproteina.com.co/creatina-monohidrata/) o [todas las creatinas](https://miproteina.com.co/creatinas/).
 
-*Fuentes: Kreider RB et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18. Jäger R et al. Analysis of the efficacy, safety, and regulatory status of novel forms of creatine. Amino Acids. 2011;40(5):1369–1383. Etiquetas de los productos. Las fuentes se usan solo para describir las formas de creatina, no para hablar de efectos.*
+*Fuentes: Kreider RB et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18. Jäger R et al. Analysis of the efficacy, safety, and regulatory status of novel forms of creatine. Amino Acids. 2011;40(5):1369–1383. Etiquetas oficiales de los productos (fabricantes, base DSLD de los Institutos Nacionales de Salud de Estados Unidos y Vitacost), consultadas el 12-dic-2026. Las fuentes se usan solo para describir las formas de creatina, no para hablar de efectos.*

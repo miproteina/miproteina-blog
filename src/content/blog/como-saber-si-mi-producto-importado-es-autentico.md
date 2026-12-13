@@ -60,7 +60,9 @@ Algunas marcas tienen un sistema propio para comprobar el envase. Estas son las 
 | Optimum Nutrition | Sticker de originalidad con un código secreto que se raspa. El código se ingresa en la página, o se escanea el QR. La página dice que es la de verificación para Colombia | [onauthentic.com](https://onauthentic.com/) |
 | MuscleTech | Sticker holográfico con un código alfanumérico de 10 caracteres. Se verifica con la app MuscleTech Verify, que muestra la marca, la descripción y el vencimiento para compararlos con el envase. La marca aclara que algunos productos originales todavía no traen el holograma | [international.muscletech.com/verify](https://international.muscletech.com/verify/) |
 
-Si tu marca no ofrece verificación, eso no significa que el producto sea falso: en ese caso cuentan las comprobaciones 1 a 3. POR CONFIRMAR: revisar si otras marcas de la tienda (Dymatize, BSN, Nutrex, Nature's Best) tienen un sistema oficial y añadirlas solo con su enlace.
+BSN e Isopure (que en la tienda aparece como Nature's Best) no ofrecen un código en sus páginas de autenticidad para Estados Unidos, pero explican qué revisar en sus envases originales: un sello protector de cartón en la parte superior del tarro, que no debe mostrar señales de manipulación, y en el fondo o en el costado la fecha de fabricación, la de vencimiento y el lote impresos con tinta. Según las dos marcas, sus productos en polvo tienen una vida útil de 2 años, así que esas dos fechas deberían estar separadas 2 años ([BSN](https://www.gobsn.com/pages/authentic-products), [Isopure](https://www.theisopurecompany.com/pages/authentic-products)).
+
+Si tu marca no ofrece verificación, eso no significa que el producto sea falso: en ese caso cuentan las comprobaciones 1 a 3.
 
 ## 5. Señales de alerta al comprar
 
@@ -85,11 +87,9 @@ No. Una versión anterior de este artículo decía que los productos importados 
 
 En Colombia, el registro sanitario que permite vender un suplemento dietario lo otorga el INVIMA. Por eso la comprobación que cuenta es la del punto 1.
 
-## Cómo lo hacemos en Miproteina
+## Si compraste en Miproteina
 
-POR CONFIRMAR con el propietario, por escrito, antes de publicar: a quién le compra Miproteina cada marca, qué documentos guarda de cada lote (factura del proveedor, declaración de importación, registro sanitario) y cómo atiende un reclamo por originalidad. Solo se publican hechos confirmados. No se escribe «distribuidor oficial» sin contrato.
-
-Si tienes una duda sobre un producto que compraste en Miproteina, escríbenos por los [canales de contacto](https://miproteina.com.co/contactenos/) con una foto del lote.
+Si tienes una duda sobre un producto que compraste en Miproteina, escríbenos por el [WhatsApp de ventas](https://wa.me/573015111507) o por los [canales de contacto](https://miproteina.com.co/contactenos/) con una foto del lote, la fecha de vencimiento y el registro sanitario del envase.
 
 ## Sigue leyendo
 
@@ -97,4 +97,4 @@ Si tienes una duda sobre un producto que compraste en Miproteina, escríbenos po
 
 Si buscas un producto, puedes [ver las creatinas de la tienda](https://miproteina.com.co/creatinas/) o [ver las proteínas de la tienda](https://miproteina.com.co/proteinas/).
 
-*Fuentes consultadas el 12-dic-2026: Decreto 3249 de 2006 (compilación del INVIMA, con las modificaciones del Decreto 3863 de 2008), portal del INVIMA, páginas de verificación de Optimum Nutrition y MuscleTech, y la página de la agencia estadounidense sobre suplementos dietarios («Dietary Supplements»). Este artículo es informativo y no reemplaza la consulta oficial del registro.*
+*Fuentes consultadas el 12-dic-2026: Decreto 3249 de 2006 (compilación del INVIMA, con las modificaciones del Decreto 3863 de 2008), portal del INVIMA, páginas de verificación de Optimum Nutrition y MuscleTech, páginas de autenticidad de BSN e Isopure, y la página de la agencia estadounidense sobre suplementos dietarios («Dietary Supplements»). Este artículo es informativo y no reemplaza la consulta oficial del registro.*
