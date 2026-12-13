@@ -49,6 +49,8 @@ export function blogPosting(a: {
   autor: string;
   seccion?: string;
   etiquetas?: string[];
+  /** Fuentes visibles al final del artículo (frontmatter `fuentes`). */
+  fuentes?: { titulo: string; url: string }[];
 }): Nodo {
   return {
     '@type': 'BlogPosting',
@@ -66,6 +68,9 @@ export function blogPosting(a: {
     isPartOf: { '@id': `${SITE_URL}/#blog` },
     ...(a.seccion ? { articleSection: a.seccion } : {}),
     ...(a.etiquetas?.length ? { keywords: a.etiquetas.join(', ') } : {}),
+    ...(a.fuentes?.length
+      ? { citation: a.fuentes.map((f) => ({ '@type': 'CreativeWork', name: f.titulo, url: f.url })) }
+      : {}),
   };
 }
 

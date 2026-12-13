@@ -14,9 +14,9 @@ export async function getStaticPaths() {
 }
 
 const { post, relacionados: rel } = Astro.props as { post: Post; relacionados: Post[] };
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
 ---
 
-<BlogPost post={post} relacionados={rel}>
+<BlogPost post={post} relacionados={rel} encabezados={headings}>
   <Content />
 </BlogPost>

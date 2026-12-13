@@ -162,6 +162,12 @@ for (const f of paginas) {
     if (u.origin === SITE && !existeEnDist(u.pathname)) err(rel, `imagen interna rota ${m[1]}`);
   }
   if (/\{rel=/.test(doc.replace(/<script[\s\S]*?<\/script>/g, ''))) err(rel, 'texto «{rel=…}» visible');
+  // Índice del artículo: cada enlace apunta a un id que existe en la página.
+  const indice = doc.match(/<nav class="indice"[\s\S]*?<\/nav>/)?.[0] ?? '';
+  for (const [, ancla] of indice.matchAll(/href="#([^"]+)"/g)) {
+    const id = ancla.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
+    if (!doc.includes(`id="${ancla}"`) && !doc.includes(`id="${id}"`)) err(rel, `índice: no existe el ancla #${id}`);
+  }
 }
 
 // Sitemap

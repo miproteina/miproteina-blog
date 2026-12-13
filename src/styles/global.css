@@ -1,4 +1,4 @@
-/* Inter se carga sin bloquear el render desde src/components/Fuentes.astro (antes era un @import en cadena). */
+/* Inter se carga sin bloquear el render desde src/components/CargaTipografia.astro (antes era un @import en cadena). */
 @import "tailwindcss";
 
 @theme {

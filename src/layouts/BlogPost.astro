@@ -4,7 +4,12 @@ import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
 import PostCard from '../components/PostCard.astro';
-import { SITE_URL, STORE_URL } from '../consts';
+import EnCorto from '../components/articulo/EnCorto.astro';
+import FuentesConsultadas from '../components/articulo/FuentesConsultadas.astro';
+import Indice from '../components/articulo/Indice.astro';
+import ProductosRelacionados from '../components/articulo/ProductosRelacionados.astro';
+import type { MarkdownHeading } from 'astro';
+import { SITE_URL } from '../consts';
 import enlacesTienda from '../data/enlaces-tienda.json';
 import { blogPosting, breadcrumbList, grafo } from '../lib/schema';
 import { descripcionArticulo, slugCategoria, urlImagen, type Post } from '../lib/taxonomia';
@@ -13,10 +18,12 @@ import { tituloPagina } from '../lib/titulos';
 interface Props {
   post: Post;
   relacionados: Post[];
+  encabezados?: MarkdownHeading[];
 }
 
-const { post, relacionados } = Astro.props;
-const { title, pubDate, updatedDate, heroImage, category, tags, author, wpSlug, noindex } = post.data;
+const { post, relacionados, encabezados = [] } = Astro.props;
+const { title, pubDate, updatedDate, heroImage, category, tags, author, wpSlug, noindex, enCorto, indice, productos, fuentes } =
+  post.data;
 
 const url = `${SITE_URL}/${wpSlug}/`;
 const categoriaUrl = `/category/${slugCategoria(category)}/`;
@@ -26,6 +33,11 @@ const descripcion = descripcionArticulo(post);
 const modificado = updatedDate && updatedDate > pubDate ? updatedDate : undefined;
 const tienda = (enlacesTienda as Record<string, { ruta: string; nombre: string } | string>)[wpSlug];
 const enlaceTienda = typeof tienda === 'object' ? tienda : undefined;
+// Bloque de tienda: los productos del frontmatter o, si no hay, la categoría de enlaces-tienda.json (como antes).
+const productosTienda = productos ?? (enlaceTienda ? [{ nombre: `Categoría ${enlaceTienda.nombre}`, ruta: enlaceTienda.ruta }] : []);
+// Índice: por defecto con 4 o más H2 en Markdown; `indice: false` lo oculta y `indice: true` lo fuerza.
+const h2 = encabezados.filter((h) => h.depth === 2).length;
+const mostrarIndice = indice ?? h2 >= 4;
 
 const jsonLd = grafo([
   blogPosting({
@@ -38,6 +50,7 @@ const jsonLd = grafo([
     autor: author,
     seccion: category,
     etiquetas: tags,
+    fuentes,
   }),
   breadcrumbList([
     { nombre: 'Inicio', url: `${SITE_URL}/` },
@@ -98,10 +111,11 @@ const jsonLd = grafo([
         margin-bottom: 1em;
         padding: 1em 0;
         text-align: center;
-        line-height: 1;
+        line-height: 1.4;
       }
       .title-section h1 {
-        margin: 0 0 0.5em 0;
+        margin: 0.4em 0 0.4em 0;
+        font-weight: 800;
         font-size: 2rem;
         line-height: 1.2;
         color: var(--color-brand-black);
@@ -110,8 +124,8 @@ const jsonLd = grafo([
         display: flex;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 0.5em 1.5em;
-        margin-bottom: 0.5em;
+        gap: 0.25em 1.25em;
+        margin: 0 0 1em;
         color: var(--color-brand-gray-500);
         font-size: 0.875rem;
       }
@@ -144,13 +158,6 @@ const jsonLd = grafo([
         color: white;
         text-decoration: none;
       }
-      .store-link {
-        margin-top: 2.5em;
-        padding: 1em 1.25em;
-        border: 1px solid var(--color-brand-gray-200);
-        border-radius: 12px;
-        font-weight: 600;
-      }
       .related {
         width: 1020px;
         max-width: calc(100% - 2em);
@@ -161,9 +168,6 @@ const jsonLd = grafo([
         font-weight: 700;
         margin-bottom: 1em;
         color: var(--color-brand-black);
-      }
-      .last-updated-on {
-        font-style: italic;
       }
     </style>
   </head>
@@ -190,30 +194,25 @@ const jsonLd = grafo([
             <a href={categoriaUrl}>{category}</a>
           </nav>
           <div class="title-section">
-            <div class="meta">
-              <a class="category-badge" href={categoriaUrl}>{category}</a>
-              <FormattedDate date={pubDate} />
-              {author && <span>Por {author}</span>}
-            </div>
-            {modificado && (
-              <div class="meta">
-                <span class="last-updated-on">
-                  Actualizado el <FormattedDate date={modificado} />
-                </span>
-              </div>
-            )}
+            <a class="category-badge" href={categoriaUrl}>{category}</a>
             <h1>{title}</h1>
+            <p class="meta">
+              {author && <span>Por {author}</span>}
+              <span>Publicado el <FormattedDate date={pubDate} /></span>
+              {modificado && (
+                <span>Actualizado el <FormattedDate date={modificado} /></span>
+              )}
+            </p>
             <hr />
           </div>
           {/* Marcas del cuerpo para validar-build: separa los enlaces del texto de los de la plantilla. */}
+          {enCorto && <EnCorto puntos={enCorto} />}
+          {mostrarIndice && <Indice encabezados={encabezados} />}
           <span hidden data-cuerpo="inicio"></span>
           <slot />
           <span hidden data-cuerpo="fin"></span>
-          {enlaceTienda && (
-            <aside class="store-link" aria-label="En la tienda">
-              <a href={`${STORE_URL}${enlaceTienda.ruta}`}>Ver la categoría {enlaceTienda.nombre} en la tienda Miproteina</a>
-            </aside>
-          )}
+          {productosTienda.length > 0 && <ProductosRelacionados productos={productosTienda} />}
+          {fuentes && <FuentesConsultadas fuentes={fuentes} />}
         </div>
       </article>
       {relacionados.length > 0 && (
