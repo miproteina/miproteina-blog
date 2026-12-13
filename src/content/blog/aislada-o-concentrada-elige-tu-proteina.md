@@ -2,7 +2,7 @@
 title: "Proteína aislada, concentrada e hidrolizada: diferencias en la etiqueta"
 description: "Qué significan «isolate», «concentrate» y «hydrolyzed» en una proteína de suero, cómo se fabrican y cómo leerlo en la etiqueta antes de comprar."
 pubDate: 2024-08-09
-updatedDate: 2026-12-12
+updatedDate: 2026-12-13
 heroImage: "/blog/2024/08/plantillabanner3.jpg"
 category: "Proteínas Limpias"
 tags: []
@@ -59,10 +59,9 @@ Para cada producto tomamos un sabor y un tamaño concretos y copiamos los datos 
 |---|---|---|---|---|
 | [ISO 100, Dymatize](https://miproteina.com.co/dymatize/iso-100/) (Gourmet Vanilla, 5 lb) | Hydrolyzed whey protein isolate y whey protein isolate | 25 g | 30 g | [DSLD 302414](https://api.ods.od.nih.gov/dsld/s3/pdf/302414.pdf) |
 | [Isolate Gold Standard, Optimum Nutrition](https://miproteina.com.co/optimun-nutrition/isolate-gold-standard/) (Rich Vanilla, 2,91 lb) | Hydrolyzed whey protein isolate y whey protein isolate | 25 g | 30 g | [optimumnutrition.com](https://www.optimumnutrition.com/en-us/products/gold-standard-100-isolate-whey-protein-powder) y [DSLD 331940](https://api.ods.od.nih.gov/dsld/s3/pdf/331940.pdf) |
-| [Isopure Zero Carb, Nature's Best](https://miproteina.com.co/nature-best/isopure-zero-carb/) (Creamy Vanilla, 3 lb) | Whey protein isolate | 25 g | 31 g | [DSLD 173841](https://api.ods.od.nih.gov/dsld/s3/pdf/173841.pdf) |
 | [Elite Whey Protein, Dymatize](https://miproteina.com.co/dymatize/elite-whey-protein/) (Gourmet Vanilla, 5 lb) | Whey protein concentrate, whey protein isolate y hydrolyzed whey protein concentrate | 25 g | 34 g | [dymatize.com](https://dymatize.com/products/elite-100-whey-gourmet-vanilla) y [DSLD 302365](https://api.ods.od.nih.gov/dsld/s3/pdf/302365.pdf) |
 
-ISO 100 e Isolate Gold Standard declaran aislado y aislado hidrolizado; Isopure Zero Carb, solo aislado. Elite Whey es una mezcla de concentrado, aislado y concentrado hidrolizado. Las cuatro declaran 25 g de proteína, pero en porciones de distinto tamaño: por eso conviene mirar los dos datos juntos.
+ISO 100 e Isolate Gold Standard declaran aislado y aislado hidrolizado. Elite Whey es una mezcla de concentrado, aislado y concentrado hidrolizado. Las tres declaran 25 g de proteína, pero en porciones de distinto tamaño: por eso conviene mirar los dos datos juntos.
 
 ## Entonces, ¿cuál elegir?
 

@@ -2,7 +2,7 @@
 title: "Creatina monohidratada o micronizada: qué cambia realmente"
 description: "La creatina micronizada es creatina monohidratada con partículas más finas. Qué cambia, qué no y cómo verlo en la etiqueta antes de comprar."
 pubDate: 2021-08-21
-updatedDate: 2026-12-12
+updatedDate: 2026-12-13
 heroImage: "/blog/2021/08/19.jpg"
 category: "Creatina"
 tags:
@@ -55,14 +55,11 @@ Estos datos salen de la etiqueta oficial de cada presentación, con el mismo có
 | Producto (presentación) | Forma declarada en la etiqueta | Creatina por servicio | Servicios declarados | Etiqueta oficial consultada el 12-dic-2026 |
 |---|---|---|---|---|
 | [Creatine Monohydrate, Nutrex](https://miproteina.com.co/nutrex/creatine-monohydrate-nutrex/) (400 g) | Creatine monohydrate, sin otros ingredientes | 5 g (1 scoop de 5 g) | 80 | [nutrex.com](https://nutrex.com/products/creatine-monohydrate) |
-| [Creatine Powder, Optimum Nutrition](https://miproteina.com.co/optimun-nutrition/creatine-powder/) (300 g) | «Micronized Creatine Powder»; ingrediente: creatine monohydrate, sin otros ingredientes | 5 g (porción de 5 g) | 60 | [optimumnutrition.com](https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-powder?variant=52106231349515) y [DSLD 319465](https://api.ods.od.nih.gov/dsld/s3/pdf/319465.pdf) |
 | [Platinum Creatine, MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) (100 cápsulas) | Creatine monohydrate, en cápsula vegetal | 2,5 g (2 cápsulas) | 50 | [Vitacost](https://www.vitacost.com/products/muscletech-platinum-100-creatine-monohydrate-100-veggie-capsules-1-25-g-per-capsule-123248) |
 | [Platinum Creatine, MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) (polvo sin sabor) | Micronized creatine monohydrate | 5 g (1 scoop de 5 g) | Depende del tamaño (ver nota) | [MuscleTech](https://international.muscletech.com/products/all/creatine/platinum-100-creatine/) y [Vitacost, 400 g](https://www.vitacost.com/products/muscletech-platinum-100-creatine-monohydrate-unflavored-14-11-oz-400-g-74271) |
-| [Platinum Creatine con sabor, MuscleTech](https://miproteina.com.co/muscletech/platinum-sabor/) (Orange Splash, Grape Freeze y Red Berry) | Micronized creatine monohydrate, con saborizantes, endulzantes y colorantes | 5 g | Aprox. 60 | [MuscleTech](https://international.muscletech.com/products/all/creatine/platinum-100-creatine/) |
 
 Nota sobre Platinum Creatine en polvo: la etiqueta oficial que encontramos con el mismo código de barras es la de 400 g. El dato por servicio no depende del tamaño y es el que ponemos; el número de servicios sí cambia con el tamaño, así que míralo en tu envase.
 
-En la versión con sabor, el servicio pesa más de 5 g porque lleva los saborizantes y los demás ingredientes, pero la creatina por servicio es la misma.
 
 ## Entonces, ¿cuál elegir?
 
