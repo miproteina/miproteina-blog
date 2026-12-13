@@ -1,0 +1,133 @@
+---
+title: "Glosario de la etiqueta de suplementos: isolate, servings, scoop, blend, BCAA y más"
+description: "Qué significan en español los términos en inglés de la etiqueta de un suplemento importado: porción, scoop, isolate, hydrolyzed, micronized, blend, BCAA, EAA, lote y advertencias."
+pubDate: 2027-03-08T05:00:00Z
+heroImage: "/blog/2024/06/Miproeina-proteinas-3.jpg"
+category: "Suplementos"
+tags: []
+author: "Equipo Miproteina"
+wpSlug: "glosario-etiqueta-suplementos"
+---
+
+La mayoría de las proteínas, creatinas y aminoácidos importados traen la etiqueta original en inglés, con un rótulo en español pegado encima o al lado. Este glosario traduce los términos que más se repiten y explica qué significan, con ejemplos de etiquetas reales de productos de la tienda.
+
+Si quieres ver cómo se lee el recuadro completo, paso a paso, empieza por [cómo leer la tabla nutricional de un suplemento](/como-leer-la-tabla-nutricional-de-un-suplemento/). Aquí va la referencia rápida.
+
+## El recuadro y la porción
+
+| Término | Qué significa |
+|---|---|
+| Supplement Facts | Recuadro de los productos que en Estados Unidos se etiquetan como suplemento dietario. Amino X, Amino Energy y Serious Mass lo usan. |
+| Nutrition Facts | Recuadro de los alimentos en Estados Unidos. Muchas proteínas en polvo, como 100% Whey Gold Standard, lo traen. |
+| Serving Size | Tamaño de la porción. Todas las cantidades del recuadro son por esa porción. |
+| Servings Per Container | Porciones (servicios) que trae el envase. |
+| Scoop | La medida o cuchara que viene dentro del envase. Una porción puede ser un scoop, medio o dos: en Amino Energy son «About 2 Scoops» y en Bipro Classic «1/2 medida». |
+| About, Approx. | Aproximadamente. Lo verás junto al número de scoops («About 1 Scoop») o de porciones («Approx. 70»). |
+| Amount Per Serving | Cantidad por porción. |
+| % Daily Value (%DV) | Qué parte de la referencia diaria de un nutriente aporta una porción. |
+| Daily Value not established | Ese ingrediente no tiene referencia diaria. En el recuadro se marca con un símbolo (casi siempre ** o †). |
+| Not a significant source of… | La porción no aporta una cantidad importante de los nutrientes que siguen. |
+
+Dos detalles de la porción que confunden. En un recuadro «Supplement Facts», la porción es la cantidad máxima que la etiqueta recomienda por toma; si no recomienda nada, es una unidad, como una cápsula o una cucharadita ([guía de etiquetado de la agencia estadounidense de alimentos, cap. IV](https://www.fda.gov/food/dietary-supplements-guidance-documents-regulatory-information/dietary-supplement-labeling-guide-chapter-iv-nutrition-labeling)). En un recuadro «Nutrition Facts», la misma agencia explica que la porción refleja lo que la gente suele consumir y que no es una recomendación de cuánto comer ([cómo usar la etiqueta «Nutrition Facts»](https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label)).
+
+Sobre el %DV, la agencia da una guía general: un 5 % o menos por porción se considera bajo y un 20 % o más, alto ([valor diario en las etiquetas](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)).
+
+## Nutrientes del recuadro
+
+| Término | Qué significa |
+|---|---|
+| Calories | Calorías (kcal) por porción. |
+| Total Fat, Saturated Fat | Grasa total y, dentro de ella, grasa saturada. |
+| Total Carbohydrate | Carbohidratos totales. |
+| Dietary Fiber | Fibra dietaria, parte de los carbohidratos. |
+| Total Sugars | Azúcares totales, también parte de los carbohidratos. |
+| Includes Xg Added Sugars | De los azúcares totales, cuántos gramos se añadieron. Serious Mass Vanilla declara 30 g de azúcares totales, de los cuales 8 g son añadidos. |
+| Protein | Proteína por porción. |
+| Sodium | Sodio, en miligramos. |
+
+## Ingredientes y mezclas
+
+| Término | Qué significa |
+|---|---|
+| Ingredients | Lista de ingredientes, de mayor a menor cantidad. |
+| Other Ingredients | En un «Supplement Facts», los ingredientes que van fuera del recuadro: saborizantes, endulzantes, espesantes, colorantes. |
+| Proprietary Blend | Mezcla patentada. Declara el peso total de la mezcla y sus ingredientes en orden de mayor a menor, pero no cuánto hay de cada uno. |
+| Blend, Matrix, Complex, Interfusion | Nombres comerciales para una mezcla. Amino X la llama «Amino Acid Interfusion» (10 g) y Syntha-6, «Protein Matrix». |
+| Natural and Artificial Flavor | Saborizantes naturales y artificiales. |
+| Artificially Flavored | Con sabor artificial. Suele ir junto al nombre del sabor. |
+| Contains: | Alérgenos que contiene el producto. Gold Standard dice «Contains: milk, soy» (leche y soya). |
+| Processed in a facility that also processes… | Se fabrica en una planta donde también se manejan los alérgenos de la lista. Amino Build trae esta frase. |
+
+La regla de la mezcla patentada sale de la misma guía de etiquetado (cap. IV): el nombre de la mezcla va con su peso total en la misma línea, y debajo los ingredientes «en orden descendente de predominio por peso».
+
+## Tipos de proteína
+
+| Término | Qué significa |
+|---|---|
+| Whey Protein Concentrate (WPC) | Concentrado de proteína de suero de leche. |
+| Whey Protein Isolate (WPI) | Aislado de proteína de suero. |
+| Hydrolyzed Whey Protein, Whey Peptides | Proteína de suero hidrolizada: partida en fragmentos más pequeños. |
+| Micellar Casein, Calcium Caseinate | Caseína micelar y caseinato de calcio, dos formas de caseína de la leche. |
+| Milk Protein Isolate | Aislado de proteína de leche. |
+| Protein Blend | Mezcla de proteínas. En Gold Standard: aislado, concentrado y suero hidrolizado. |
+
+Las diferencias entre concentrado, aislado e hidrolizado, con fuente, están en [proteína aislada, concentrada e hidrolizada](/aislada-o-concentrada-elige-tu-proteina/). Para comparar proteínas por porción y por porcentaje de proteína, mira [cómo comparar proteínas de suero por etiqueta](/comparar-proteinas-de-suero-por-etiqueta/).
+
+## Creatina y aminoácidos
+
+| Término | Qué significa |
+|---|---|
+| Creatine Monohydrate | Creatina monohidratada. |
+| Micronized | Micronizada: en polvo de partícula más fina. Aplica a creatinas y aminoácidos («Micronized L-Leucine»). |
+| BCAA | Aminoácidos de cadena ramificada: leucina, isoleucina y valina. |
+| EAA | Aminoácidos esenciales. Según [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002222.htm) son nueve: histidina, isoleucina, leucina, lisina, metionina, fenilalanina, treonina, triptófano y valina. |
+| L-Leucine, L-Valine… | Nombre del aminoácido en inglés. En español: L-leucina, L-valina. |
+
+Qué cambia entre creatina monohidratada y micronizada lo explicamos en [creatina monohidratada o micronizada](/creatina-monohidratada-y-micronizada-diferencias/). Cómo leer una etiqueta de BCAA o EAA, con tres ejemplos, en [BCAA y EAA: cómo leer la etiqueta de un aminoácido](/bcaa-y-eaa-como-leer-la-etiqueta/).
+
+## Endulzantes y aditivos
+
+Las etiquetas colombianas suelen poner la función entre paréntesis. La de Bipro Classic, por ejemplo, dice «acesulfame de potasio (edulcorante artificial)» y «goma xantán (espesante)». Con eso puedes traducir las importadas:
+
+| Término | En español y función declarada |
+|---|---|
+| Sucralose | Sucralosa, endulzante. |
+| Acesulfame Potassium | Acesulfame de potasio, edulcorante artificial. |
+| Sunflower and/or Soy Lecithin | Lecitina de girasol o de soya, emulsificante. |
+| Xanthan Gum | Goma xantán, espesante. |
+| Cellulose Gum | Goma de celulosa (carboximetilcelulosa), espesante. |
+| Maltodextrin | Maltodextrina, un carbohidrato. En Serious Mass es el primer ingrediente. |
+
+## Lote, fechas y contenido
+
+| Término | Qué significa |
+|---|---|
+| Lot, Lot No. | Número de lote. |
+| EXP, Exp. Date | Fecha de vencimiento. |
+| Best By, Best Before | «Consumir preferiblemente antes de». |
+| Net Wt. | Peso neto del contenido. |
+| lb, oz | Libras y onzas. Una libra son 453,59 g. |
+
+En Colombia, el rótulo de un suplemento dietario debe indicar el lote y la fecha de vencimiento, y en los importados esa información puede ir en una etiqueta adicional en español ([Decreto 3249 de 2006, art. 21 y 22](https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm)). Cómo revisar esos datos y el registro sanitario está en [cómo saber si un suplemento es original](/como-saber-si-mi-producto-importado-es-autentico/).
+
+## Advertencias que verás en inglés
+
+| Frase | Qué dice |
+|---|---|
+| Not intended for use by persons under 18 | No está destinado a menores de 18 años. |
+| Do not use if you are pregnant or nursing | No usar en embarazo ni lactancia. |
+| Keep out of reach of children | Mantener fuera del alcance de los niños. |
+| Do not use if packaging has been tampered with | No usar si el empaque fue abierto o alterado. |
+| Phenylketonurics: Contains Phenylalanine | Aviso para quienes deben controlar la fenilalanina: el producto la contiene. |
+| Store in a cool, dry place | Guardar en un lugar fresco y seco. |
+
+Estas frases salen de las etiquetas de Amino Build y Amino Energy registradas en la base DSLD. Si una advertencia aplica a tu caso, o tienes dudas sobre un ingrediente, consulta con un profesional antes de usar el producto.
+
+## Sigue leyendo
+
+- [Qué significa «servicios» en un suplemento y cuánto te dura cada presentación](/servicios-y-presentaciones-de-suplementos/)
+- [Ganadores de masa: cómo leer su etiqueta](/comparacion-ganadores-de-masa/)
+
+En la tienda puedes [ver las proteínas](https://miproteina.com.co/proteinas/), [ver los aminoácidos](https://miproteina.com.co/aminoacidos/) o [ver las creatinas](https://miproteina.com.co/creatinas/).
+
+*Fuentes: guía de etiquetado de suplementos dietarios de la agencia estadounidense de alimentos, capítulo IV; páginas de la misma agencia sobre el valor diario y sobre cómo usar la etiqueta «Nutrition Facts»; MedlinePlus, «Aminoácidos»; Decreto 3249 de 2006 (compilación del INVIMA); etiquetas oficiales de 100% Whey Gold Standard, Syntha-6, Amino X, Amino Energy, Serious Mass y Bipro Classic en los sitios de sus fabricantes, y de Amino Build (DSLD 255936) y Amino Energy (DSLD 240083) en la base de etiquetas de los Institutos Nacionales de Salud de Estados Unidos. Todo consultado el 13-dic-2026.*
