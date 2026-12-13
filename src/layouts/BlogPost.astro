@@ -82,17 +82,10 @@ const jsonLd = grafo([
         padding: 1em 0 3em;
         color: var(--color-brand-gray-900);
       }
-      .prose :global(img) {
-        max-width: 100%;
-        height: auto;
-        border-radius: 8px;
-      }
       .prose :global(h2),
       .prose :global(h3),
       .prose :global(h4) {
         color: var(--color-brand-black);
-        margin-top: 1.5em;
-        margin-bottom: 0.5em;
       }
       .prose :global(a) {
         color: var(--color-primary);
@@ -177,7 +170,7 @@ const jsonLd = grafo([
 
   <body>
     <Header />
-    <main>
+    <main id="contenido">
       <article>
         <div class="hero-image">
           {imagen && (
@@ -186,6 +179,7 @@ const jsonLd = grafo([
               alt={title}
               width="1020"
               height="510"
+              fetchpriority="high"
             />
           )}
         </div>

@@ -3,6 +3,7 @@
 // all pages through the use of the <BaseHead /> component.
 import '../styles/global.css';
 import { OG_IMAGEN_DEFECTO, SITE_TITLE } from '../consts';
+import Fuentes from './Fuentes.astro';
 
 interface Props {
 	/** Contenido final de <title>. */
@@ -45,6 +46,7 @@ const robots = noindex ? 'noindex, follow' : 'index, follow, max-image-preview:l
 <link rel="sitemap" href="/sitemap-index.xml" />
 <link rel="alternate" type="application/rss+xml" title={SITE_TITLE} href={new URL('rss.xml', Astro.site)} />
 <meta name="generator" content={Astro.generator} />
+<Fuentes />
 
 <!-- Canonical URL -->
 <link rel="canonical" href={canonicalURL} />

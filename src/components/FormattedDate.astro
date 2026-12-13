@@ -12,6 +12,8 @@ const { date } = Astro.props;
 			year: 'numeric',
 			month: 'short',
 			day: 'numeric',
+			// Las fechas del frontmatter son días (00:00Z o 05:00Z): en UTC se ven igual en CI y en local.
+			timeZone: 'UTC',
 		})
 	}
 </time>
