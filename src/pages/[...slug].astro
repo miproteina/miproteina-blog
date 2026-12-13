@@ -1,13 +1,15 @@
 ---
 import { render } from 'astro:content';
 import BlogPost from '../layouts/BlogPost.astro';
-import { articulosPublicados, relacionados, type Post } from '../lib/taxonomia';
+import { articulosPublicados, articulosVisibles, relacionados, type Post } from '../lib/taxonomia';
 
 export async function getStaticPaths() {
   const posts = await articulosPublicados();
+  // Los relacionados salen solo de los visibles: ningún artículo enlaza desde la plantilla a uno noindex (E3).
+  const visibles = articulosVisibles(posts);
   return posts.map((post) => ({
     params: { slug: post.data.wpSlug },
-    props: { post, relacionados: relacionados(post, posts) },
+    props: { post, relacionados: relacionados(post, visibles) },
   }));
 }
 

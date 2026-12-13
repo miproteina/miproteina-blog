@@ -1,5 +1,12 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { ESTADOS } from './lib/contenido.mjs';
+
+/**
+ * Estado editorial obligatorio (ver ESTADOS en src/lib/contenido.mjs). Solo «aprobado» y «publicado» se publican,
+ * y solo cuando pubDate <= hora del build. Un borrador con fecha pasada no llega a dist/.
+ */
+const estado = z.enum(ESTADOS as [string, ...string[]]);
 
 const blog = defineCollection({
   loader: glob({ base: './src/content/blog', pattern: '**/*.md' }),
@@ -7,6 +14,7 @@ const blog = defineCollection({
     title: z.string(),
     description: z.string(),
     pubDate: z.coerce.date(),
+    estado,
     updatedDate: z.coerce.date().optional(),
     heroImage: z.string().optional(),
     category: z.string(),

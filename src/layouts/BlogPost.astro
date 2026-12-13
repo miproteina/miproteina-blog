@@ -211,7 +211,10 @@ const jsonLd = grafo([
             <h1>{title}</h1>
             <hr />
           </div>
+          {/* Marcas del cuerpo para validar-build: separa los enlaces del texto de los de la plantilla. */}
+          <span hidden data-cuerpo="inicio"></span>
           <slot />
+          <span hidden data-cuerpo="fin"></span>
           {enlaceTienda && (
             <aside class="store-link" aria-label="En la tienda">
               <a href={`${STORE_URL}${enlaceTienda.ruta}`}>Ver la categoría {enlaceTienda.nombre} en la tienda Miproteina</a>

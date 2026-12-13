@@ -2,7 +2,7 @@ import { type CollectionEntry, getCollection } from 'astro:content';
 import categoriesData from '../data/categories.json';
 import tagsData from '../data/tags.json';
 import { CDN_URL, SITE_URL } from '../consts';
-import { ETIQUETA_MIN_ARTICULOS, ETIQUETAS_INDEXABLES } from './contenido.mjs';
+import { ETIQUETA_MIN_ARTICULOS, ETIQUETAS_INDEXABLES, esPublicable } from './contenido.mjs';
 import { recortar } from './titulos';
 
 export type Post = CollectionEntry<'blog'>;
@@ -22,19 +22,30 @@ export const slugEtiqueta = (nombre: string) =>
  */
 export const MARCA_PENDIENTE = 'POR CONFIRMAR';
 
-/** Artículos publicados (pubDate <= ahora), del más reciente al más antiguo. */
+/**
+ * Artículos que publica este build, del más reciente al más antiguo: estado «aprobado» o «publicado» y
+ * pubDate <= ahora (esPublicable, la misma regla que usan el sitemap y validar-build). Incluye los noindex,
+ * que conservan su URL con noindex,follow; para listados, relacionados y feeds usar articulosVisibles().
+ */
 export async function articulosPublicados(): Promise<Post[]> {
   const ahora = new Date();
-  const publicados = (await getCollection('blog')).filter((p) => p.data.pubDate <= ahora);
+  const publicados = (await getCollection('blog')).filter((p) => esPublicable(p.data.estado, p.data.pubDate, ahora));
   const pendientes = publicados.filter((p) => p.body?.includes(MARCA_PENDIENTE)).map((p) => p.data.wpSlug);
   // PERMITIR_PENDIENTES=1 solo para revisar borradores en local; el build de CI y de despliegue no lo define.
   const permitir = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process?.env
     ?.PERMITIR_PENDIENTES === '1';
   if (pendientes.length && !permitir) {
-    throw new Error(`Artículos publicados con «${MARCA_PENDIENTE}»: ${pendientes.join(', ')}. Completa los datos o mueve pubDate al futuro.`);
+    throw new Error(`Artículos publicados con «${MARCA_PENDIENTE}»: ${pendientes.join(', ')}. Completa los datos, mueve pubDate al futuro o pasa el estado a «en-revision».`);
   }
   return publicados.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 }
+
+/**
+ * Artículos que se muestran y se enlazan desde las plantillas (portada, categorías, etiquetas, relacionados,
+ * RSS y posts.json): los publicados sin noindex. Un artículo noindex conserva su URL pero ninguna página lo enlaza
+ * (E3, 13-dic: los 11 noindex salían en la portada, en 8 categorías y en los relacionados de 14 artículos).
+ */
+export const articulosVisibles = (posts: Post[]): Post[] => posts.filter((p) => !p.data.noindex);
 
 export interface Grupo {
   slug: string;
@@ -72,8 +83,13 @@ export const agruparCategorias = (posts: Post[]) =>
 export const agruparEtiquetas = (posts: Post[]) =>
   agrupar(posts, (p) => p.data.tags, slugEtiqueta, tagsData);
 
-/** Etiquetas: noindex,follow si no se indexan etiquetas (Fase IX) o si tienen pocos artículos (SEO-BLOG-06). El sitemap usa la misma regla. */
-export const etiquetaIndexable = (g: Grupo) => ETIQUETAS_INDEXABLES && g.posts.length >= ETIQUETA_MIN_ARTICULOS;
+/**
+ * Etiquetas: noindex,follow si no se indexan etiquetas (Fase IX) o si tienen pocos artículos visibles (SEO-BLOG-06).
+ * Categorías: noindex,follow si no tienen ningún artículo visible (E3). El sitemap usa la misma regla (contenido.mjs).
+ */
+export const etiquetaIndexable = (g: Grupo) =>
+  ETIQUETAS_INDEXABLES && articulosVisibles(g.posts).length >= ETIQUETA_MIN_ARTICULOS;
+export const categoriaIndexable = (g: Grupo) => articulosVisibles(g.posts).length > 0;
 
 /**
  * Artículos relacionados con la taxonomía real: +3 por compartir categoría, +1 por cada etiqueta

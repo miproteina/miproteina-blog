@@ -2,7 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
 import { SITE_URL } from '../../consts';
-import { agruparCategorias, articulosPublicados, type Grupo } from '../../lib/taxonomia';
+import { agruparCategorias, articulosPublicados, articulosVisibles, categoriaIndexable, type Grupo } from '../../lib/taxonomia';
 import { breadcrumbList, grafo } from '../../lib/schema';
 import { recortar, tituloPagina } from '../../lib/titulos';
 
@@ -12,11 +12,16 @@ export async function getStaticPaths() {
 }
 
 const { grupo } = Astro.props as { grupo: Grupo };
-const { nombre, posts } = grupo;
+const { nombre } = grupo;
+// La página existe mientras la categoría tenga algún artículo publicado (conserva la URL), pero solo lista los visibles.
+// Sin ninguno (p. ej. /category/precursores/, solo con noindex): noindex,follow, fuera del sitemap y sin enlaces a ellos.
+const posts = articulosVisibles(grupo.posts);
 const n = posts.length;
 const url = `${SITE_URL}/category/${grupo.slug}/`;
 const descripcion = recortar(
-  `${n} artículo${n !== 1 ? 's' : ''} sobre ${nombre.toLowerCase()} en el blog de Miproteina. El más reciente: ${posts[0].data.title}`,
+  n
+    ? `${n} artículo${n !== 1 ? 's' : ''} sobre ${nombre.toLowerCase()} en el blog de Miproteina. El más reciente: ${posts[0].data.title}`
+    : `Categoría ${nombre} del blog de Miproteina. Por ahora no tiene artículos vigentes.`,
 );
 const jsonLd = grafo([
   breadcrumbList([
@@ -26,7 +31,7 @@ const jsonLd = grafo([
 ]);
 ---
 
-<BaseLayout title={tituloPagina(nombre)} description={descripcion} jsonLd={jsonLd}>
+<BaseLayout title={tituloPagina(nombre)} description={descripcion} noindex={!categoriaIndexable(grupo)} jsonLd={jsonLd}>
   <section class="max-w-5xl mx-auto px-4 py-12">
     <header class="mb-10">
       <nav class="text-sm text-[var(--color-brand-gray-500)] mb-2" aria-label="Ruta de navegación">
@@ -38,8 +43,13 @@ const jsonLd = grafo([
       </nav>
       <h1 class="text-3xl md:text-4xl font-bold text-[var(--color-brand-black)]">{nombre}</h1>
       <p class="mt-2 text-[var(--color-brand-gray-500)]">
-        {n} artículo{n !== 1 ? 's' : ''} en esta categoría
+        {n ? `${n} artículo${n !== 1 ? 's' : ''} en esta categoría` : 'Por ahora no hay artículos vigentes en esta categoría.'}
       </p>
+      {!n && (
+        <p class="mt-3">
+          <a href="/" class="font-semibold text-[var(--color-primary)] hover:underline">Ver todos los artículos del blog</a>
+        </p>
+      )}
     </header>
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
