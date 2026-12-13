@@ -2,6 +2,7 @@
 title: "Proteína de soya vs. proteína de suero (whey): diferencias y cuál elegir"
 description: "Proteína de soya o whey: las dos son completas. La de suero tiene ventaja en la síntesis de proteína después de entrenar; la de soya no lleva leche. Cuál elegir según tu caso."
 pubDate: 2021-05-29
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/05/331.jpg"
 category: "Proteínas Limpias"

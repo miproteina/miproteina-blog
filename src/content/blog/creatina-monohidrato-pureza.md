@@ -2,6 +2,7 @@
 title: "Creatina monohidratada: qué es, de dónde sale y cómo elegirla"
 description: "Qué es la creatina monohidratada, de dónde la obtiene el cuerpo, en qué se diferencia de otras formas de creatina y qué revisar en la etiqueta para elegir una."
 pubDate: 2025-11-20
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2025/11/Proyecto-nuevo-19.jpg"
 category: "Aminoácidos"

@@ -2,6 +2,7 @@
 title: "Caso de Éxito: Red Bull Bebida Energética"
 description: "Red Bull u otras bebidas energéticas usado por atletas profesionales es un tema que genera debates y opiniones en el deporte y salud"
 pubDate: 2024-02-01
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2023/10/ktm-renueva-motogp-2026-red-bull-abandona-tech-3-202174453-1610609768_1.jpg"
 category: "Productos originales"

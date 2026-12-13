@@ -2,6 +2,7 @@
 title: "Miproteina ¡Conoce nuestra historia!"
 description: "Cómo nació Miproteina: de un proyecto universitario en Armenia a una tienda multimarca de suplementos en línea y con tiendas físicas. Te contamos la historia."
 pubDate: 2022-12-07
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2022/12/Proyecto-nuevo-31.jpg"
 category: "Suplementos"

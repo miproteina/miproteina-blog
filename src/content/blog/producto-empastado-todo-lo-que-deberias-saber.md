@@ -2,6 +2,7 @@
 title: "Producto empastado: por qué se compacta un suplemento y qué hacer"
 description: "Tu pre-entreno o tus aminoácidos se volvieron piedra: por qué pasa, cómo evitarlo, cuándo no consumirlo y cómo comunicarte con la tienda."
 pubDate: 2021-07-15
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/07/WhatsApp-Image-2021-07-15-at-1.35.33-PM.jpeg"
 category: "Tips"

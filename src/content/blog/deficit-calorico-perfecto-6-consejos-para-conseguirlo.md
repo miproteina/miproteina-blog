@@ -2,6 +2,7 @@
 title: "Déficit calórico: qué es y cómo hacerlo paso a paso"
 description: "Qué es un déficit calórico, cómo calcularlo y cómo sostenerlo con la comida y el ejercicio. Sin dietas milagro y con las fuentes enlazadas."
 pubDate: 2023-08-18
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2023/08/Proyecto-nuevo-29.jpg"
 category: "Dietas y Recetas"

@@ -2,6 +2,7 @@
 title: "Desayuno alto en proteína en 10 minutos: 3 recetas fáciles"
 description: "Tres desayunos altos en proteína que preparas en menos de 10 minutos con ingredientes de Colombia: huevos con arepa, bowl de yogur griego y batido. Con una plantilla para no improvisar."
 pubDate: 2026-05-26T00:00:04Z
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=1200&h=630&fit=crop&q=80"
 category: "Dietas y Recetas"

@@ -2,6 +2,7 @@
 title: "Dymatize: a qué empresa pertenece y qué productos tiene"
 description: "Dymatize: a qué empresa pertenece, quién la distribuye en Estados Unidos, qué productos tiene y cómo leer su etiqueta, con fuentes oficiales."
 pubDate: 2024-04-01
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2024/03/Proyecto-nuevo-16.jpg"
 category: "Alto Rendimiento"

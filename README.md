@@ -1,3 +1,28 @@
+# Blog Miproteina
+
+## Estado editorial (obligatorio)
+
+Cada archivo de `src/content/blog/` y `src/content/paginas/` lleva `estado:` en el frontmatter:
+
+| estado | ¿Se publica? |
+|---|---|
+| `borrador` | No, aunque `pubDate` haya pasado |
+| `en-revision` | No |
+| `aprobado` | Sí, cuando `pubDate` <= hora del build (con fecha futura queda programado) |
+| `publicado` | Sí, cuando `pubDate` <= hora del build |
+| `retirado` | No. Añadir un 301 en `public/_redirects` o la URL dará 404 |
+
+La regla está en `src/lib/contenido.mjs` (`esPublicable`) y la usan las páginas, el sitemap, el RSS,
+`api/posts.json`, las categorías y las etiquetas. `scripts/validar-build.mjs` (también en CI) falla si un
+contenido no publicable llega a `dist/` o si falta el estado. Los artículos con `noindex: true` conservan
+su URL pero no se enlazan desde la portada, los listados, los relacionados ni los feeds.
+
+Campos opcionales del artículo: `enCorto` (2 a 5 puntos), `indice` (por defecto con 4 o más H2),
+`productos` (fichas o categorías de la tienda, sin precios) y `fuentes` (con fecha de consulta).
+El repo es público: un borrador aquí no se publica, pero su texto queda a la vista en GitHub.
+
+---
+
 # Astro Starter Kit: Blog
 
 ```sh

@@ -2,6 +2,7 @@
 title: "Glutamina ¡El suplemento que no puedes olvidar!"
 description: "La glutamina es producida por el cuerpo, pero no en las cantidades necesarias para un aporte optimo por eso la importancia de su consumo."
 pubDate: 2021-05-20
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/05/38.jpg"
 category: "Glutamina"

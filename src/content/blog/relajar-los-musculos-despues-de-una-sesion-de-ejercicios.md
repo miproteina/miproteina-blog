@@ -2,6 +2,7 @@
 title: "Relaja los músculos después de una sesión de ejercicios"
 description: "Este malestar muscular puede durar días, dependiendo de la dureza de la actividad, por eso es importante conocer cómo relajar los músculos"
 pubDate: 2021-06-29
+estado: publicado
 updatedDate: 2022-04-11
 heroImage: "/blog/2021/06/25.jpg"
 category: "Rutinas y Ejercicios"

@@ -2,6 +2,7 @@
 title: "Proteína whey: cuándo y cómo tomarla"
 description: "Cuándo tomar la proteína whey: antes o después de entrenar, en el desayuno o en la tarde. Lo que más cuenta es la proteína total del día y repartirla cada 3 a 4 horas."
 pubDate: 2026-05-26T00:00:00Z
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "https://images.unsplash.com/photo-1594381898411-846e7d193883?w=1200&h=630&fit=crop&q=80"
 category: "Proteinas"

@@ -7,12 +7,16 @@
  * artículos, BreadcrumbList) y que no hay tipos inventados (FAQPage, Review, AggregateRating).
  * Comprueba el sitemap (índice, lastmod, URLs existentes e indexables) y que los enlaces internos
  * y los enlaces a la tienda existen. Con --tienda-dist valida también los destinos de la tienda.
+ * Estado editorial: todo artículo tiene un `estado` válido y ninguno que no sea publicable (estado distinto de
+ * aprobado/publicado o pubDate futura) aparece en dist/: ni su página, ni en el sitemap, el RSS, posts.json o un enlace.
+ * Noindex: ninguna página indexable enlaza (fuera del cuerpo del artículo) a una página noindex.
  *
  * Uso: node scripts/validar-build.mjs [--tienda-dist ../tienda/dist] [--json salida.json]
  */
 import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { ESTADOS, leerTodos } from '../src/lib/contenido.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = join(ROOT, 'dist');
@@ -21,6 +25,8 @@ const STORE = 'https://miproteina.com.co';
 const args = process.argv.slice(2);
 const opt = (n) => (args.includes(n) ? args[args.indexOf(n) + 1] : undefined);
 const tiendaDist = opt('--tienda-dist');
+// La hora del build: los programados se comprueban contra ella (FECHA_BUILD=ISO para validar un dist simulado).
+const ahoraBuild = process.env.FECHA_BUILD ? new Date(process.env.FECHA_BUILD) : new Date();
 
 const errores = [];
 const avisos = [];
@@ -58,6 +64,7 @@ const descripciones = new Map();
 const noindex = new Set();
 const enlacesTienda = new Map();
 const tipos = {};
+const enlacesInternos = [];
 let articulos = 0;
 
 for (const f of paginas) {
@@ -126,7 +133,12 @@ for (const f of paginas) {
     if (!org?.logo?.url) err(rel, 'Organization sin logo');
   }
 
-  // Enlaces
+  // Enlaces. El cuerpo del artículo va entre las marcas data-cuerpo de BlogPost.astro: lo que enlaza el texto
+  // es contenido (aviso); lo que enlaza la plantilla (portada, listados, relacionados) es error si apunta a un noindex.
+  const ini = doc.indexOf('data-cuerpo="inicio"');
+  const fin = doc.indexOf('data-cuerpo="fin"');
+  const internos = { pagina: rel, indexable: !/noindex/.test(robots), plantilla: new Set(), cuerpo: new Set() };
+  enlacesInternos.push(internos);
   for (const m of doc.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)) {
     const href = m[1].replace(/&amp;/g, '&');
     if (href.startsWith('#') || href.startsWith('mailto:') || href.startsWith('tel:')) continue;
@@ -139,6 +151,8 @@ for (const f of paginas) {
     }
     if (u.origin === SITE) {
       if (!existeEnDist(u.pathname)) err(rel, `enlace interno roto ${href}`);
+      const enCuerpo = ini >= 0 && fin > ini && m.index > ini && m.index < fin;
+      (enCuerpo ? internos.cuerpo : internos.plantilla).add(decodeURIComponent(u.pathname));
     } else if (u.hostname.replace(/^www\./, '') === 'miproteina.com.co') {
       enlacesTienda.set(u.href, [...(enlacesTienda.get(u.href) || []), rel]);
     }
@@ -148,6 +162,12 @@ for (const f of paginas) {
     if (u.origin === SITE && !existeEnDist(u.pathname)) err(rel, `imagen interna rota ${m[1]}`);
   }
   if (/\{rel=/.test(doc.replace(/<script[\s\S]*?<\/script>/g, ''))) err(rel, 'texto «{rel=…}» visible');
+  // Índice del artículo: cada enlace apunta a un id que existe en la página.
+  const indice = doc.match(/<nav class="indice"[\s\S]*?<\/nav>/)?.[0] ?? '';
+  for (const [, ancla] of indice.matchAll(/href="#([^"]+)"/g)) {
+    const id = ancla.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
+    if (!doc.includes(`id="${ancla}"`) && !doc.includes(`id="${id}"`)) err(rel, `índice: no existe el ancla #${id}`);
+  }
 }
 
 // Sitemap
@@ -155,6 +175,7 @@ const indice = readFileSync(join(DIST, 'sitemap-index.xml'), 'utf8');
 const sitemaps = [...indice.matchAll(/<sitemap><loc>([^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?/g)];
 if (!sitemaps.length) err('sitemap-index.xml', 'vacío');
 let urlsSitemap = 0;
+const enSitemap = new Set();
 for (const [, loc, lm] of sitemaps) {
   if (!lm || Number.isNaN(Date.parse(lm))) err('sitemap-index.xml', `sin lastmod válido para ${loc}`);
   const archivo = join(DIST, new URL(loc).pathname);
@@ -164,6 +185,7 @@ for (const [, loc, lm] of sitemaps) {
   }
   for (const [, u, l] of readFileSync(archivo, 'utf8').matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?/g)) {
     urlsSitemap++;
+    enSitemap.add(u);
     const p = new URL(u).pathname;
     if (!existeEnDist(p)) err('sitemap', `${u} no existe en dist`);
     if (noindex.has(u)) err('sitemap', `${u} es noindex`);
@@ -173,6 +195,47 @@ for (const [, loc, lm] of sitemaps) {
 const robots = readFileSync(join(DIST, 'robots.txt'), 'utf8');
 if (!robots.includes(`Sitemap: ${SITE}/sitemap-index.xml`)) err('robots.txt', 'no declara sitemap-index.xml');
 if (existsSync(join(DIST, 'sitemap.xml'))) err('dist', 'sitemap.xml existe como archivo (debe ser 301 en _redirects)');
+
+// Noindex: ninguna página indexable lo enlaza desde la plantilla (E3, 13-dic).
+const rutasNoindex = new Set([...noindex].map((u) => new URL(u).pathname));
+let enlacesANoindex = 0;
+for (const { pagina, indexable, plantilla, cuerpo } of enlacesInternos) {
+  if (!indexable) continue;
+  for (const p of plantilla) if (rutasNoindex.has(p)) (enlacesANoindex++, err(pagina, `enlaza a la página noindex ${p} desde la plantilla`));
+  for (const p of cuerpo) if (rutasNoindex.has(p)) avisos.push(`${pagina}: el texto del artículo enlaza a la página noindex ${p}`);
+}
+
+// Estado editorial: solo los artículos publicables (estado aprobado/publicado y pubDate <= hora del build) llegan a dist/.
+const rss = existsSync(join(DIST, 'rss.xml')) ? readFileSync(join(DIST, 'rss.xml'), 'utf8') : '';
+const postsJson = existsSync(join(DIST, 'api/posts.json')) ? readFileSync(join(DIST, 'api/posts.json'), 'utf8') : '';
+const enlazadas = new Set(enlacesInternos.flatMap((e) => [...e.plantilla, ...e.cuerpo]));
+const estados = {};
+let noPublicables = 0;
+for (const a of leerTodos(ROOT, ahoraBuild)) {
+  const donde = `src/content/blog/${a.archivo}`;
+  estados[a.estado ?? '(sin estado)'] = (estados[a.estado ?? '(sin estado)'] || 0) + 1;
+  if (!ESTADOS.includes(a.estado)) err(donde, `estado «${a.estado ?? ''}» no válido (${ESTADOS.join(' | ')})`);
+  if (!a.slug) {
+    err(donde, 'sin wpSlug');
+    continue;
+  }
+  const ruta = `/${a.slug}/`;
+  const url = SITE + ruta;
+  const pagina = join(DIST, a.slug, 'index.html');
+  if (a.publicable) {
+    if (!existsSync(pagina)) err(donde, `es publicable (${a.estado}) y no está en dist (${ruta})`);
+    continue;
+  }
+  noPublicables++;
+  if (a.estado === 'publicado' && a.pubDate > ahoraBuild) avisos.push(`${donde}: estado «publicado» con pubDate futura (usar «aprobado» para programar)`);
+  if (a.estado === 'retirado' && !redirects.has(ruta)) avisos.push(`${donde}: retirado sin 301 en public/_redirects (${ruta} dará 404)`);
+  const motivo = `no publicable (estado ${a.estado}, pubDate ${a.pubDate.toISOString()})`;
+  if (existsSync(pagina)) err(donde, `${motivo} y su página está en dist (${ruta})`);
+  if (enSitemap.has(url)) err(donde, `${motivo} y está en el sitemap`);
+  if (rss.includes(url)) err(donde, `${motivo} y está en rss.xml`);
+  if (postsJson.includes(url)) err(donde, `${motivo} y está en api/posts.json`);
+  if (enlazadas.has(ruta) && !redirects.has(ruta)) err(donde, `${motivo} y alguna página de dist lo enlaza`);
+}
 
 // Tienda
 const tiendaNoExiste = [];
@@ -195,6 +258,9 @@ const resumen = {
   urlsSitemap,
   tiposJsonLd: tipos,
   enlacesTiendaUnicos: enlacesTienda.size,
+  estados,
+  articulosNoPublicables: noPublicables,
+  enlacesPlantillaANoindex: enlacesANoindex,
   errores: errores.length,
   avisos: avisos.length,
 };

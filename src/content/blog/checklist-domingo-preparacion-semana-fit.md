@@ -2,6 +2,7 @@
 title: "Checklist de Domingo para una Semana Fit — Paso a Paso"
 description: "Organiza tus comidas, entrenos y horarios en unos 30 minutos cada domingo. Un sistema práctico para dejar de improvisar entre semana."
 pubDate: 2026-05-26T00:00:10Z
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=1200&h=630&fit=crop&q=80"
 category: "Tips"

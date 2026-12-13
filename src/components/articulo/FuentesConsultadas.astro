@@ -1,0 +1,53 @@
+---
+// Fuentes al final del artículo (principio 6 de E1): fuente primaria u oficial con su fecha de consulta.
+// Los mismos datos salen como `citation` en el BlogPosting (src/lib/schema.ts).
+
+interface Fuente {
+  titulo: string;
+  url: string;
+  editor?: string;
+  consultado?: Date;
+}
+interface Props {
+  fuentes: Fuente[];
+}
+const { fuentes } = Astro.props;
+const fecha = (d: Date) => d.toLocaleDateString('es-CO', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+const detalle = (f: Fuente) =>
+  [f.editor, f.consultado && `consultado el ${fecha(f.consultado)}`].filter(Boolean).join(', ');
+---
+
+<section class="fuentes" aria-labelledby="fuentes-titulo">
+  <h2 id="fuentes-titulo">Fuentes</h2>
+  <ol>
+    {fuentes.map((f) => (
+      <li>
+        <a href={f.url} rel="noopener">{f.titulo}</a>{detalle(f) && <span>. {detalle(f)}</span>}.
+      </li>
+    ))}
+  </ol>
+</section>
+
+<style>
+  .fuentes {
+    margin: 2.5rem 0 0;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--color-brand-gray-200);
+    font-size: 0.9rem;
+    color: var(--color-brand-gray-900);
+  }
+  .fuentes h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+  .fuentes ol {
+    margin: 0;
+    padding-left: 1.4em;
+    list-style: decimal;
+  }
+  .fuentes li {
+    margin: 0.35em 0;
+    overflow-wrap: anywhere;
+  }
+</style>

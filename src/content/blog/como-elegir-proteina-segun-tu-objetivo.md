@@ -2,6 +2,7 @@
 title: "Cómo elegir proteína según tu objetivo: guía paso a paso"
 description: "Cómo escoger una buena proteína en polvo: define tu objetivo, revisa si toleras la lactosa, compara concentrada, aislada y vegetal, y aprende a leer la etiqueta."
 pubDate: 2026-05-26T00:00:07Z
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1200&h=630&fit=crop&q=80"
 category: "Proteinas"

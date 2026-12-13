@@ -2,6 +2,7 @@
 title: "Picolinato de cromo ¡Excelente para reducir la ansiedad!"
 description: "El Picolinato de cromo se utiliza para tratar la diabetes tipo II, siendo el ojo del huracán de los doctores y entrenadores."
 pubDate: 2021-06-01
+estado: publicado
 updatedDate: 2023-10-12
 heroImage: "/blog/2021/06/30.jpg"
 category: "Perdida de grasa"

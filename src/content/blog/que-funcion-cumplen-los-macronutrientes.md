@@ -2,6 +2,7 @@
 title: "¿Qué son los macronutrientes y qué función cumplen?"
 description: "Los macronutrientes son las proteínas, los carbohidratos y las grasas. Qué aporta cada uno, cuántas calorías tiene por gramo y en qué alimentos están."
 pubDate: 2021-04-14
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/04/funciones-de-los-macro-nutrientes-1.jpg"
 category: "Alimentos Saludables"

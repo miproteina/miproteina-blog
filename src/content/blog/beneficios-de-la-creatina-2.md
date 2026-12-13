@@ -2,6 +2,7 @@
 title: "Creatina ¡Conoces hoy sus Beneficios!"
 description: "La creatina es un suplemento fundamental cuando se inicia el entrenamiento, sobre todo cuando de resistencia se trata."
 pubDate: 2021-04-19
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/04/miproteona-batido-9.jpg"
 category: "Creatina"

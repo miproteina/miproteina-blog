@@ -2,6 +2,7 @@
 title: "Optimum Nutrition (ON): de dónde es la marca y cuál es su historia"
 description: "De dónde es Optimum Nutrition: marca de Estados Unidos fundada en 1986 por los hermanos Costello y hoy parte de Glanbia. Datos con fuente oficial."
 pubDate: 2024-03-26
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2024/03/Proyecto-nuevo-5.jpg"
 category: "Alto Rendimiento"

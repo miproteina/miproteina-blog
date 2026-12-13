@@ -2,6 +2,7 @@
 title: "Ejercicio en ayunas ¡Beneficioso para tu salud!"
 description: "El ejercicio en ayunas: un método  eficaz si queremos adelgazar o qué alimentos es mejor incluir en la dieta para acelerar la quema de grasas."
 pubDate: 2021-03-22
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/03/ebeneficios-de-ejercicio-1.jpg"
 category: "Ayunos"

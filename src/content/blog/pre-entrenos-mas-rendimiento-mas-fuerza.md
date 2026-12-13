@@ -2,6 +2,7 @@
 title: "Pre-entreno: qué es, qué contiene y si se puede tomar todos los días"
 description: "Qué es un pre-entreno, qué ingredientes lleva, cuánta cafeína se considera segura según la autoridad europea y quién no debería tomarlo."
 pubDate: 2021-04-10
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/04/Proyecto-nuevo-7.jpg"
 category: "Pre entreno"

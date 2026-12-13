@@ -2,6 +2,7 @@
 title: "Superávit calórico: qué es y cómo hacerlo"
 description: "Qué es un superávit calórico, cuánto subir las calorías según una revisión publicada y cómo hacerlo con comida real, entrenamiento y descanso."
 pubDate: 2023-03-03
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2023/03/Proyecto-nuevo-1.jpg"
 category: "Alto Rendimiento"

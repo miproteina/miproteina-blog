@@ -1,6 +1,6 @@
-import { getCollection } from 'astro:content';
 import type { APIRoute } from 'astro';
 import { CDN_URL, SITE_URL } from '../../consts';
+import { articulosPublicados, articulosVisibles } from '../../lib/taxonomia';
 
 function resolveHeroImage(image: string): string {
   if (image.startsWith('http')) return image;
@@ -9,10 +9,8 @@ function resolveHeroImage(image: string): string {
 }
 
 export const GET: APIRoute = async () => {
-  const now = new Date();
-  const posts = (await getCollection('blog'))
-    .filter((post) => post.data.pubDate <= now && !post.data.noindex)
-    .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  // Los 4 más recientes de la portada (publicables y sin noindex). Lo consume la tienda.
+  const posts = articulosVisibles(await articulosPublicados())
     .slice(0, 4)
     .map((post) => {
       const heroImage = post.data.heroImage || '';

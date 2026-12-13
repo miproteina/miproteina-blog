@@ -2,6 +2,7 @@
 title: "¡El Ayuno saludable si existe!"
 description: "El ayuno es un método muy utilizado desde hace mucho, sin embargo eso no lo convierte en el mas eficaz ¡Hazlo saludable con Miproteina!"
 pubDate: 2021-11-06
+estado: publicado
 updatedDate: 2022-04-11
 heroImage: "/blog/2021/11/article-ayuno-intermintente-beneficios-peligros-ayuda-mejoras-59f702ac6e107.jpeg"
 category: "Perdida de grasa"

@@ -2,6 +2,7 @@
 title: "Tom Hardy, actor de Venom gana torneo de artes marciales"
 description: "El actor de &quot;Venom&quot; Tom Hardy gano 2 medallas de oro el fin de semana pasado al participar en un combate de jiu-jitsu benefico."
 pubDate: 2022-08-24
+estado: publicado
 updatedDate: 2022-08-24
 heroImage: "/blog/2022/08/Capa-0.jpg"
 category: "Alto Rendimiento"

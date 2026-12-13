@@ -2,6 +2,7 @@
 title: "L-arginina: qué es y en qué alimentos está"
 description: "Qué es la L-arginina, por qué se relaciona con el óxido nítrico, en qué alimentos la encuentras y qué revisar en la etiqueta de un suplemento que la contiene."
 pubDate: 2021-09-04
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/09/131.jpg"
 category: "Alto Rendimiento"

@@ -2,6 +2,7 @@
 title: "¿Qué Alimentos comer en fase de definición?"
 description: "Fase de definición es uno de los objetivos mas perseguidos en el  mundo del fitness, por eso en Miproteina te guiamos para que lo logres"
 pubDate: 2022-02-08
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2022/02/666.jpg"
 category: "Perdida de grasa"

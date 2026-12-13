@@ -2,6 +2,7 @@
 title: "Proteína vegana: qué es, para qué sirve y cómo elegirla"
 description: "Para qué sirve la proteína vegana, de qué está hecha (guisante, arroz, soya), en qué se diferencia de la de suero y qué revisar en la etiqueta antes de comprarla."
 pubDate: 2021-05-18
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/05/iStock-855098134-2-1.jpg"
 category: "Suplementos"

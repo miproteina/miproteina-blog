@@ -2,6 +2,7 @@
 title: "Cafeína en suplementos deportivos: cómo identificarla y cuánta es segura"
 description: "Qué suplementos traen cafeína, con qué nombres aparece en la etiqueta y cuánta cafeína al día considera segura la autoridad europea de alimentos."
 pubDate: 2021-08-21
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/08/18-scaled.jpg"
 category: "Alto Rendimiento"

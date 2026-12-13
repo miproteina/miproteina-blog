@@ -2,6 +2,7 @@
 title: "Qué significa «servicios» en un suplemento y cuánto te dura cada presentación"
 description: "Qué es un servicio o porción, cómo pasar de libras a servicios y cómo calcular cuánto te dura el envase, con ejemplos de etiquetas reales."
 pubDate: 2027-01-18T05:00:00Z
+estado: aprobado
 heroImage: "/blog/2024/06/Miproteina-proteinas-1.jpg"
 category: "Suplementos"
 tags: []

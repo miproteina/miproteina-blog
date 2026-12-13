@@ -2,6 +2,7 @@
 title: "Aminoácidos ¿Por qué son tan impresionantes?"
 description: "aminoácidos juegan un papel muy importante en nuestro día a día, estos se encuentran en casi todo lo que comemos, ¿por qué serán importantes?"
 pubDate: 2021-04-14
+estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/04/la-importancia-de-los-aminoacidos-1.jpg"
 category: "Aminoácidos"

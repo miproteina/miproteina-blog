@@ -2,6 +2,7 @@
 title: "La salud mental se traduce en ejercicio"
 description: "La salud mental es fundamental para el desarrollo sano dentro de la vida, pero las emociones suelen incidir en cada uno de los momentos."
 pubDate: 2021-05-06
+estado: publicado
 updatedDate: 2021-08-19
 heroImage: "/blog/2021/05/e681269fa74b5d40.jpeg"
 category: "Actividad Fisica"

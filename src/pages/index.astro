@@ -2,10 +2,11 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
 import { SITE_DESCRIPTION, SITE_TITLE, SITE_URL } from '../consts';
-import { agruparCategorias, articulosPublicados, urlImagen } from '../lib/taxonomia';
+import { agruparCategorias, articulosPublicados, articulosVisibles, urlImagen } from '../lib/taxonomia';
 import { blog, breadcrumbList, grafo } from '../lib/schema';
 
-const posts = await articulosPublicados();
+// Solo los visibles: los noindex conservan su URL pero no se enlazan (E3).
+const posts = articulosVisibles(await articulosPublicados());
 
 // Categorías del menú: las que tienen más artículos.
 const categorias = agruparCategorias(posts)
@@ -37,6 +38,7 @@ const jsonLd = grafo([blog(), breadcrumbList([{ nombre: 'Inicio', url: `${SITE_U
               alt={featured.data.title}
               class="w-full h-64 md:h-96 object-cover transition-transform duration-300 group-hover:scale-105"
               loading="eager"
+              fetchpriority="high"
             />
           )}
           <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />

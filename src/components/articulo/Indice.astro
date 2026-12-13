@@ -1,0 +1,58 @@
+---
+// Índice navegable del artículo: enlaces a los H2 del cuerpo (los ids los pone Astro en los encabezados Markdown;
+// los encabezados en HTML crudo de WordPress no tienen id y no entran). Plegado por defecto para no empujar el texto
+// en móvil. Sin JavaScript.
+import type { MarkdownHeading } from 'astro';
+
+interface Props {
+  encabezados: MarkdownHeading[];
+}
+const { encabezados } = Astro.props;
+const h2 = encabezados.filter((h) => h.depth === 2 && h.slug && h.text.trim());
+---
+
+{h2.length > 0 && (
+  <nav class="indice" aria-label="Índice del artículo">
+    <details>
+      <summary>En este artículo <span>({h2.length} secciones)</span></summary>
+      <ol>
+        {h2.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+      </ol>
+    </details>
+  </nav>
+)}
+
+<style>
+  .indice {
+    margin: 0 0 1.75rem;
+    border: 1px solid var(--color-brand-gray-200);
+    border-radius: 12px;
+  }
+  .indice summary {
+    cursor: pointer;
+    padding: 0.75rem 1rem;
+    font-weight: 700;
+    min-height: 2.75rem;
+  }
+  .indice summary span {
+    font-weight: 400;
+    color: var(--color-brand-gray-500);
+  }
+  .indice ol {
+    margin: 0;
+    padding: 0 1rem 0.9rem 2.4rem;
+    list-style: decimal;
+  }
+  .indice li {
+    margin: 0.35em 0;
+  }
+  .indice a {
+    color: var(--color-brand-gray-900);
+    text-decoration: none;
+  }
+  .indice a:hover,
+  .indice a:focus-visible {
+    color: var(--color-primary);
+    text-decoration: underline;
+  }
+</style>

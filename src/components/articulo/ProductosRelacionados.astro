@@ -1,0 +1,96 @@
+---
+// Bloque «En la tienda Miproteina» al final del artículo (principios 5 y 14 de E1, skill cro):
+// enlaces contextuales a fichas o categorías de la tienda, SIN precios escritos (PR #5). El precio y la disponibilidad
+// de hoy están en la ficha. Si algún día se quiere mostrar el precio aquí, leerlo en vivo de /api/precios de la tienda
+// (ver E8-astro/RESULTADO.md, propuesta P-PRECIO); nunca escribirlo en el frontmatter.
+// Una línea de transparencia comercial y nada de urgencia, ventanas emergentes ni «compra ya».
+import { STORE_URL } from '../../consts';
+
+interface Producto {
+  nombre: string;
+  ruta: string;
+  nota?: string;
+}
+interface Props {
+  productos: Producto[];
+}
+const { productos } = Astro.props;
+---
+
+<aside class="tienda" aria-labelledby="tienda-titulo">
+  <h2 id="tienda-titulo">En la tienda Miproteina</h2>
+  <p class="transparencia">Miproteina vende estos productos. El precio y la disponibilidad de hoy están en cada ficha.</p>
+  <ul>
+    {productos.map((p) => (
+      <li>
+        <a href={`${STORE_URL}${p.ruta}`} data-bloque="productos-relacionados">
+          <span class="nombre">{p.nombre}</span>
+          {p.nota && <span class="nota">{p.nota}</span>}
+          <span class="ir" aria-hidden="true">Ver en la tienda →</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</aside>
+
+<style>
+  .tienda {
+    margin: 2.5rem 0 0;
+    padding: 1.1rem 1.25rem 1.25rem;
+    border: 1px solid var(--color-brand-gray-200);
+    border-radius: 12px;
+    background: #fafafa;
+  }
+  .tienda h2 {
+    margin: 0 0 0.25rem;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--color-brand-black);
+  }
+  .transparencia {
+    margin: 0 0 0.9rem;
+    font-size: 0.875rem;
+    color: var(--color-brand-gray-500);
+  }
+  .tienda ul {
+    display: grid;
+    gap: 0.6rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  @media (min-width: 640px) {
+    .tienda ul {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .tienda a {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    height: 100%;
+    padding: 0.75rem 0.9rem;
+    border: 1px solid var(--color-brand-gray-200);
+    border-radius: 10px;
+    background: #fff;
+    color: var(--color-brand-black);
+    text-decoration: none;
+  }
+  .tienda a:hover,
+  .tienda a:focus-visible {
+    border-color: var(--color-primary);
+  }
+  .nombre {
+    font-weight: 700;
+  }
+  .nota {
+    font-size: 0.875rem;
+    color: var(--color-brand-gray-500);
+  }
+  .ir {
+    margin-top: auto;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--color-primary-dark);
+  }
+</style>
