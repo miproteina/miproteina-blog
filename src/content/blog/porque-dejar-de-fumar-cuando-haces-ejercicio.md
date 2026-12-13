@@ -2,7 +2,7 @@
 title: "¿Porque dejar de fumar cuando haces ejercicio?"
 description: "Los fumadores y vaper lovers enfrentan numerosas consecuencias asociadas al tabaco que afectan su rendimiento físico y su capacidad de..."
 pubDate: 2023-05-29
-updatedDate: 2023-05-29
+updatedDate: 2026-12-13
 heroImage: "/blog/2023/05/Proyecto-nuevo-21.jpg"
 category: "Actividad Fisica"
 tags: []
@@ -19,25 +19,15 @@ wpId: 1049
 <h2>Comprender los riesgos asociados con el consumo de tabaco son vital para evitarlos:</h2>
 <ol>
 <li><em>Disminución de la capacidad pulmonar:</em> El tabaco afecta los pulmones y disminuye la capacidad de transporte de oxígeno, lo que reduce la resistencia y el rendimiento aeróbico.</li>
-<li><em>Menor rendimiento cardiovascular:</em> El consumo de tabaco puede dañar las arterias y afectar la <a href="https://miproteina.com.co/aminoacidos/"><strong>función cardiovascular</strong></a>, lo que limita la capacidad del cuerpo para suministrar oxígeno y <a href="https://miproteina.com.co/proteinas/"><strong>nutrientes a los músculos</strong></a> durante el ejercicio.</li>
 <li><em>Mayor fatiga y recuperación más lenta:</em> Fumar puede provocar fatiga muscular prematura y retrasar la recuperación después del ejercicio, lo que dificulta el entrenamiento y el progreso deportivo.</li>
 </ol>
-<h4>Si a pesar de estas consecuencias sigues dudando, un estudio en atletas muestra los efectos negativos durante la actividad física:</h4>
-<p>Los investigadores reclutaron a 100 atletas de élite, divididos en dos grupos: fumadores y no fumadores. Los participantes realizaron pruebas de rendimiento físico que incluyeron mediciones de resistencia, fuerza y capacidad pulmonar.</p>
-<p>Los resultados revelaron que los atletas fumadores mostraron un menor rendimiento en comparación con los no fumadores en todas las pruebas realizadas. La capacidad pulmonar de los fumadores fue significativamente reducida, lo que limitó su capacidad para transportar oxígeno y nutrientes a los músculos durante el ejercicio.</p>
-<p>Además, los fumadores experimentaron una fatiga más rápida y una recuperación más lenta después del esfuerzo físico, lo que impactó negativamente su rendimiento general.</p>
-<p>El estudio también destacó los efectos a largo plazo del consumo de tabaco en el rendimiento deportivo. Los participantes que habían fumado durante un período largo de tiempo mostraron un mayor deterioro en su capacidad física en comparación con aquellos que habían fumado menos tiempo</p>
-<p>Estos hallazgos para aquellos que desean mejorar su rendimiento deportivo y su calidad de vida en general son importantes.</p>
-<blockquote>
-<p style="text-align: right;">Estudio publicado en la revista &#8220;Sports Medicine&#8221; en 2018</p>
-</blockquote>
 <h2><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1056" src="https://cdn.miproteina.com.co/blog/2023/05/hombre-brutal-barbudo-gafas-sol-fumando-cigarrillo-vapor-como-alternativa-al-tabaco-negro-1.jpg" alt="fumar-vaper-es-malo-miproteina" width="1500" height="1000" /></h2>
 <h2>¿Que pasa con los Vapers? ¿No son más sanos?</h2>
 <p>Aunque los vapers se promocionan como una alternativa más segura al tabaco convencional, existen riesgos y efectos negativos que pueden afectar el desempeño deportivo:</p>
 <ol>
 <li>Efectos respiratorios: Aunque los vapers no contienen tabaco, pueden emitir sustancias químicas y partículas finas que pueden irritar los pulmones y las vías respiratorias. Al inhalar, se pueden experimentar tos, dificultad para respirar y reducción de la capacidad pulmonar, lo cual afecta la resistencia y el rendimiento deportivo.</li>
 <li>Nicotina: Muchos vapers contienen nicotina, que es una sustancia adictiva. La nicotina puede afectar el sistema cardiovascular, la frecuencia cardíaca y la presión arterial, lo que puede ser negativo en el rendimiento durante la actividad física.</li>
-<li>Deshidratación: El vapor de los vapers puede tener un efecto deshidratante en el organismo. La falta de <a href="https://blog.miproteina.com.co/hidratacion-vital-en-una-vida-deportiva/"><strong>hidratacion</strong></a> puede provocar fatiga, disminución de la resistencia y dificultad para regular la temperatura corporal durante el ejercicio.</li>
+<li>Deshidratación: El vapor de los vapers puede tener un efecto deshidratante en el organismo. La falta de <a href="https://blog.miproteina.com.co/cuanta-agua-tomar-si-entrenas/"><strong>hidratacion</strong></a> puede provocar fatiga, disminución de la resistencia y dificultad para regular la temperatura corporal durante el ejercicio.</li>
 <li>Riesgos a largo plazo: Aunque la investigación sobre el uso de vapers está en desarrollo, algunos estudios han sugerido problemas pulmonares y cardiovasculares. Estos problemas pueden impactar negativamente el rendimiento deportivo.</li>
 </ol>
 <h2>Sabemos que de dejar de fumar es difícil, así que te compartimos prácticas para personas que han fumado y desean tener una vida fitness:</h2>

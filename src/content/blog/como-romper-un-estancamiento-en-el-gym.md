@@ -2,6 +2,7 @@
 title: "Cómo Romper un Estancamiento en el Gym — Guía de 5 Pasos"
 description: "¿Llevas semanas sin progresar en el gym? Aprende a diagnosticar el problema y ajusta las 5 variables clave para volver a ver resultados reales."
 pubDate: 2026-05-26T00:00:09Z
+updatedDate: 2026-12-13
 heroImage: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=1200&h=630&fit=crop&q=80"
 category: "Tips"
 tags:
@@ -24,7 +25,7 @@ Sentir que "ya no avanzas" es una fase normal en cualquier proceso fitness. La s
 
 **REALIDAD:** Estás estancado porque dejaste de sobrecargar progresivamente, porque no estás comiendo suficiente, o porque tu recuperación es mala. En ese orden. Cambiar ejercicios cada semana es la razón por la que no progresas — la especificidad importa. Tu cuerpo necesita repetir los mismos estímulos bajo carga creciente para adaptarse.
 
-La mayoría de personas confunde "estancamiento" con "no estar comiendo suficiente proteína" o "no dormir suficiente". Un estudio publicado en el *Journal of Strength and Conditioning Research* encontró que el factor predictivo #1 de estancamiento en entrenamiento de fuerza no era el programa — era la ingesta calórica y proteica inadecuada.
+Antes de cambiar de rutina, revisa lo básico: si estás comiendo suficiente, si llegas a tu proteína del día y si duermes lo suficiente.
 
 ## Señales reales de estancamiento (y señales falsas)
 
@@ -47,24 +48,21 @@ La mayoría de personas confunde "estancamiento" con "no estar comiendo suficien
 Antes de tocar un solo ejercicio, revisa estas variables en orden:
 
 1. **Progresión de cargas** — ¿Estás registrando cuánto levantas? Si no tienes números, no sabes si progresas o no. Registra pesos y repeticiones en cada sesión.
-2. **Proteína diaria** — ¿Estás consumiendo 1.6-2.2 g/kg? Si pesas 75 kg y comes 80 g de proteína al día, ahí está tu problema. Revisa [qué función cumplen los macronutrientes](/que-funcion-cumplen-los-macronutrientes/) para entender las bases.
+2. **Proteína diaria** — ¿Llegas a tu proteína del día? Para la mayoría de personas que entrenan, entre 1,4 y 2,0 g por kilo de peso al día es suficiente; si pesas 75 kg y comes 80 g al día, estás por debajo. Revisa [qué función cumplen los macronutrientes](/que-funcion-cumplen-los-macronutrientes/) para entender las bases.
 3. **Volumen semanal** — ¿Cuántas series por grupo muscular haces? El rango efectivo es 10-20 series por grupo por semana. Menos de eso puede ser insuficiente; más puede ser excesivo si no te recuperas.
 4. **Sueño** — ¿Duermes 7+ horas? La hormona del crecimiento se libera en las fases profundas del sueño. Sin sueño, no hay recuperación.
 5. **Hidratación y estrés** — El estrés crónico eleva el cortisol, que interfiere directamente con la síntesis proteica y la recuperación.
 
 ![Entrenamiento intenso con pesas pesadas para superar estancamiento muscular](https://images.pexels.com/photos/17770534/pexels-photo-17770534.jpeg?auto=compress&cs=tinysrgb&w=800)
 
-## Qué dice la ciencia: el sobreentrenamiento es un mito para el 95%
+## ¿Sobreentrenamiento o poca recuperación?
 
-Vas a odiar esto: el sobreentrenamiento es un mito para el 95% de personas que entrenan. Lo que tienes es **sub-recuperación**. El sobreentrenamiento real es un síndrome clínico que toma meses en desarrollarse y requiere volúmenes de entrenamiento élite. Lo que la mayoría experimenta es simple insuficiencia de recuperación: no duermes suficiente, no comes suficiente, o ambas.
+Lo que muchas personas llaman sobreentrenamiento suele ser **poca recuperación**: no duermes suficiente, no comes suficiente, o ambas.
 
-Un estudio de la *Australian Strength and Conditioning Association* mostró que atletas de fuerza que aumentaban su ingesta calórica en un 15% sin cambiar nada más rompían mesetas en un 80% de los casos dentro de las primeras 2 semanas. La comida no es solo combustible — es la materia prima de la que tu cuerpo construye músculo.
+### Revisa tu proteína
 
-### Los números del estancamiento por proteína insuficiente
-
-- Si pesas 70 kg y comes menos de 112 g de proteína diaria, estás por debajo del mínimo para alguien que entrena.
-- Un déficit de proteína de solo 20 g/día durante 8 semanas puede significar la diferencia entre ganar 1.5 kg de masa magra y ganar 0.3 kg.
-- El 60% de personas que dicen estar estancadas no están cumpliendo su meta de proteína consistentemente — no los 7 días de la semana, sino quizás 3-4 días. Esa inconsistencia es suficiente para frenar el progreso.
+- La posición de la Sociedad Internacional de Nutrición Deportiva considera suficiente, para la mayoría de personas que entrenan, entre 1,4 y 2,0 g de proteína por kilo de peso al día ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Para 70 kg son entre 98 y 140 g.
+- Revisa si llegas a tu meta de proteína todos los días, no solo 3 o 4 días de la semana.
 
 ## Método de ajuste: una variable por semana
 
@@ -107,6 +105,6 @@ Puedes reforzar tu base con [errores comunes al empezar en el gimnasio](/errores
 
 ## Conclusión
 
-Romper un estancamiento no depende de una rutina "secreta" ni de un suplemento mágico. Depende de diagnosticar bien y ajustar con criterio. El 80% de las veces, la solución es comer un poco más, dormir un poco mejor y ser más consistente con la sobrecarga progresiva. Lo otro es ruido.
+Romper un estancamiento no depende de una rutina "secreta" ni de un suplemento mágico. Depende de diagnosticar bien y ajustar con criterio. Muchas veces, la solución es comer un poco más, dormir un poco mejor y ser más constante con la sobrecarga progresiva.
 
 Para evitar volver a estancarte, planifica tu semana con este sistema: [checklist de domingo para una semana fit](/checklist-domingo-preparacion-semana-fit/). Y si necesitas una base de entrenamiento sólida, arranca con este [plan básico de 4 días para principiantes](/plan-basico-4-dias-para-principiantes/).

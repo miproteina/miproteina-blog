@@ -1,8 +1,8 @@
 ---
-title: "Curiosidades de la L-arginina"
-description: "L-arginina potencia sus rendimiento deportivo, es preferible tomarla antes del entrenamiento por sus precursores de óxido nítrico"
+title: "L-arginina: qué es y en qué alimentos está"
+description: "Qué es la L-arginina, por qué se relaciona con el óxido nítrico, en qué alimentos la encuentras y qué revisar en la etiqueta de un suplemento que la contiene."
 pubDate: 2021-09-04
-updatedDate: 2022-04-11
+updatedDate: 2026-12-13
 heroImage: "/blog/2021/09/131.jpg"
 category: "Alto Rendimiento"
 tags:
@@ -16,27 +16,41 @@ author: "jhosmery"
 wpSlug: "curiosidades-de-la-l-arginina"
 wpId: 546
 ---
-<blockquote>
-<p style="text-align: center;">L-arginina perfecta para entrenamientos en gimnasios</p>
-</blockquote>
-<p>Entre la gran variedad de suplementos que podemos encontrar en las tiendas especializadas, la l-arginina es uno de los más efectivos.</p>
-<p>Una de sus grandes propiedades es la de ser un precursor del óxido nítrico, un producto muy utilizado como pre-entrenamiento entre los atletas y demás en el gimnasio, por considerarse uno de los pilares de la suplementación de culturistas y otros deportistas</p>
-<h2>Función de la L-arginina</h2>
-<p>Su función principal es la de ser un <a href="https://miproteina.com.co/aminoacidos/"><strong>precursor del óxido nítrico</strong></a>, y por ello muchos suplementos pre entrenamiento llevan este ingrediente.</p>
-<p>Pero, ¿Qué es el oxido nítrico? En esencia, permite que se transporte mayor cantidad de nutrientes y oxígeno a través de la sangre gracias a la vasodilatación que provoca.</p>
-<p>&nbsp;</p>
-<ul>
-<li>Estimula la liberación de hormona de crecimiento</li>
-<li>También ayuda a reducir los niveles de grasa corporal</li>
-<li>Facilita la recuperación de los deportistas debido a los efectos que tiene en el organismo</li>
-</ul>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-723" src="https://cdn.miproteina.com.co/blog/2021/09/13.jpg" alt="" width="1498" height="999" /></p>
-<h2>¿Cómo consumir L-arginina?</h2>
-<p>Puede ser ingerida durante el día, pero para potenciar sus efectos sobre el rendimiento deportivo, es preferible tomarla antes del entrenamiento por sus efectos precursores de óxido nítrico, y durante la noche por su capacidad de estimulación de la hormona de crecimiento.</p>
-<p>Como suplemento deportivo, basta con la administración de entre 3 y 5 gramos diarios.</p>
-<h2>¿En que alimentos se puede encontrar la L-arginina?</h2>
-<p>Podemos encontrarla sobre todo en pescados como el atún o mariscos, como langosta, cangrejos o moluscos, en la carne roja, en los frutos secos como almendras, pistachos, nueces, en el chocolate o en la levadura de cerveza.</p>
-<h2>Crecimiento Muscular</h2>
-<p>Esta tiene un efecto directo sobre la producción de la hormona del crecimiento, uno de los mejores anti envejecimiento que existe, ya que es la encargada de hacer que nuestro cuerpo se regenere.</p>
-<p>En el caso de los deportistas, es esencial para conseguir un perfecto desarrollo de la musculatura y así notar los efectos de tantos entrenamientos.</p>
-<p>&nbsp;</p>
+
+La L-arginina es un aminoácido, uno de los componentes de las proteínas. En adultos no se considera esencial: el cuerpo la obtiene de las proteínas de la comida y también la fabrica en el intestino delgado a partir de otros aminoácidos (prolina, glutamato y glutamina). Es conocida en el mundo deportivo porque participa en la producción de óxido nítrico, una molécula que interviene en la dilatación de los vasos sanguíneos ([Viribay et al., 2020](https://doi.org/10.3390/nu12051300)). Por eso aparece en la fórmula de muchos pre-entrenos.
+
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-723" src="https://cdn.miproteina.com.co/blog/2021/09/13.jpg" alt="" width="1498" height="999" />
+
+## ¿Para qué se usa la L-arginina en el gimnasio?
+
+Se usa como ingrediente de pre-entrenos y de productos con «óxido nítrico» en el nombre. Ten en cuenta que la investigación sobre sus resultados en el deporte no es concluyente: la misma revisión de 2020 describe los resultados de los estudios como controvertidos y con diferencias según el tipo de deporte. No esperes de ella un cambio por sí sola: la base sigue siendo el entrenamiento, la comida y el descanso.
+
+## ¿En qué alimentos está la L-arginina?
+
+Como forma parte de las proteínas, está en los alimentos ricos en proteína:
+
+- Carnes rojas, pollo y pavo.
+- Pescados y mariscos.
+- Huevos y lácteos.
+- Frutos secos y semillas (maní, almendras, nueces, pistachos, semillas de calabaza).
+- Legumbres (fríjol, lenteja, garbanzo, soya).
+
+Si tu alimentación ya incluye suficiente proteína, ya recibes arginina todos los días.
+
+## Qué revisar en la etiqueta de un suplemento con arginina
+
+- **Forma:** «L-arginine», «arginine AKG» (alfa-cetoglutarato) o «arginine HCl» son formas distintas; la etiqueta indica cuál lleva.
+- **Cantidad por porción** en gramos o miligramos. Si va dentro de una mezcla patentada («proprietary blend»), puede que no diga cuánta hay.
+- **Otros ingredientes**, en especial cafeína u otros estimulantes, si es un pre-entreno.
+- **Modo de uso y advertencias**: sigue los de la etiqueta.
+
+Si tienes una condición de salud, tomas medicamentos para la presión o el corazón, o estás en embarazo, consulta con un profesional antes de tomar suplementos con arginina.
+
+## Sigue leyendo
+
+- [Pre-entreno: qué es, qué contiene y si se puede tomar todos los días](/pre-entrenos-mas-rendimiento-mas-fuerza/).
+- [Qué son los macronutrientes y qué función cumplen](/que-funcion-cumplen-los-macronutrientes/).
+
+En la tienda puedes ver los [aminoácidos](https://miproteina.com.co/aminoacidos/) y los [pre-entrenos](https://miproteina.com.co/pre-entrenos/), con la etiqueta de cada producto en su ficha.
+
+*Fuente: Viribay A et al. Effects of Arginine Supplementation on Athletic Performance Based on Energy Metabolism: A Systematic Review and Meta-Analysis. Nutrients. 2020;12(5):1300. Se usa para la definición y el estado de la evidencia, no para atribuir efectos. Consultada el 13-dic-2026. Se quitaron de la versión anterior los efectos sobre la hormona del crecimiento, la grasa corporal y el envejecimiento, y la dosis diaria, porque no tenían fuente.*

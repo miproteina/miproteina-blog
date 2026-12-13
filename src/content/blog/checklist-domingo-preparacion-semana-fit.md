@@ -1,7 +1,8 @@
 ---
 title: "Checklist de Domingo para una Semana Fit — Paso a Paso"
-description: "Organiza tus comidas, entrenos y horarios en solo 30 minutos cada domingo. Sistema práctico para dejar de improvisar, con datos reales sobre por qué el 80% de personas que no planifican fracasan antes del miércoles."
+description: "Organiza tus comidas, entrenos y horarios en unos 30 minutos cada domingo. Un sistema práctico para dejar de improvisar entre semana."
 pubDate: 2026-05-26T00:00:10Z
+updatedDate: 2026-12-13
 heroImage: "https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=1200&h=630&fit=crop&q=80"
 category: "Tips"
 tags:
@@ -14,9 +15,9 @@ wpSlug: "checklist-domingo-preparacion-semana-fit"
 
 La disciplina no es motivación. No es despertar a las 5am con una sonrisa y ganas de conquistar el mundo. La disciplina es tener un **sistema que no requiere decisión**. Y el mejor momento para construir ese sistema es el domingo, no el lunes a las 6am cuando la alarma suena y no tienes idea de qué vas a desayunar, cuándo vas a entrenar ni qué vas a comer al almuerzo.
 
-Un estudio de la Universidad de Scranton publicado en *Journal of Clinical Psychology* encontró que el **92% de las personas** que establecen metas de salud no las cumplen. No porque sean débiles o flojas — es porque confían en la motivación y la fuerza de voluntad en lugar de en un sistema. La gente que planifica su comida los domingos tiene **2.5 veces más probabilidades** de mantener una dieta consistente durante la semana, según datos del *International Journal of Behavioral Nutrition and Physical Activity*.
+Muchas personas abandonan sus metas de salud porque dependen solo de la motivación y la fuerza de voluntad, en lugar de un sistema. Planificar tu comida el domingo te quita decisiones durante la semana.
 
-El 80% de personas que no planifican su comida el domingo terminan pidiendo domicilio el martes. No es exageración — es el resultado predecible de dejar decisiones importantes para cuando estás cansado, estresado y con hambre.
+Si no planificas tu comida el domingo, es fácil terminar pidiendo domicilio el martes: dejas decisiones importantes para cuando estás cansado, estresado y con hambre.
 
 Esta checklist toma 30 minutos. No 2 horas. 30 minutos. Y puede cambiar completamente tu semana.
 
@@ -68,11 +69,11 @@ No necesitas cocinar todo. Necesitas **saber qué vas a comer** y tener los ingr
 
 ## Qué dice la ciencia sobre planificación y adherencia
 
-La planificación no es solo un "truco de productividad" — tiene base neurobiológica. Cada decisión que tomas consume energía del córtex prefrontal, la parte del cerebro responsable del autocontrol. Un estudio en *Journal of Personality and Social Psychology* mostró que después de tomar múltiples decisiones consecutivas, la capacidad de autocontrol se reduce en un **15-20%**. Esto se llama "fatiga de decisión".
+La planificación también te ahorra decisiones. Cuando estás cansado al final del día, es más fácil elegir lo más cómodo que lo que habías planeado.
 
 ¿Qué significa? Que si a las 7pm del martes, después de un día completo de trabajo, tienes que decidir qué cenar — tu cerebro va a elegir la opción más fácil, no la más saludable. Pero si el domingo ya decidiste que el martes cenarías pechuga a la plancha con ensalada y los ingredientes están en la nevera, no hay decisión que tomar. Solo ejecutar.
 
-Otro dato clave: un estudio en *Health Psychology* encontró que las personas que planificaban específicamente **cuándo, dónde y cómo** harían ejercicio tenían una tasa de adherencia **3 veces mayor** que quienes solo tenían la intención general de "entrenar esta semana". La especificidad mata la procrastinación.
+También ayuda concretar **cuándo, dónde y cómo** vas a entrenar, en lugar de quedarte con la intención general de "entrenar esta semana".
 
 ## Mini sistema para semanas ocupadas
 

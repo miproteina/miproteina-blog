@@ -1,7 +1,8 @@
 ---
-title: "3 Snacks Altos en Proteína para la Tarde — Recetas Fáciles"
-description: "Tres opciones prácticas y ricas en proteína para controlar el hambre de la tarde, mejorar la saciedad y mantener tu meta nutricional cada día."
+title: "3 snacks altos en proteína para la tarde: recetas fáciles"
+description: "Tres snacks con proteína para la tarde, fáciles y con ingredientes de Colombia: yogur griego con fruta, arepa con pollo y batido de proteína. Cómo prepararlos y cuándo elegir cada uno."
 pubDate: 2026-05-26T00:00:01Z
+updatedDate: 2026-12-13
 heroImage: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&h=630&fit=crop&q=80"
 category: "Dietas y Recetas"
 tags:
@@ -12,127 +13,86 @@ author: "Equipo Miproteina"
 wpSlug: "3-snacks-altos-en-proteina-para-la-tarde"
 ---
 
-Las barras de proteína "fit" del supermercado tienen más azúcar que una Coca-Cola. Literalmente. Una Coca-Cola de 330 ml tiene 35 g de azúcar. Muchas barras "proteicas" de marca blanca tienen 20-25 g de azúcar añadido y apenas 10-12 g de proteína. Te las venden como saludables y en realidad son un dulce con marketing deportivo.
+Tres snacks altos en proteína que puedes preparar en pocos minutos: **yogur griego con fruta y semillas**, **arepa delgada con pollo desmechado** y **batido de proteína**. Los tres te ayudan a sumar proteína entre el almuerzo y la comida, que es justo cuando más cuesta llegar a la meta del día. Cuánta proteína aporta cada uno depende de la marca y la porción: revisa la etiqueta de lo que compras.
 
-La tarde es el momento donde muchas personas se salen del plan por hambre, ansiedad o falta de opciones listas. La solución no es aguantarse hambre ni comprar barras caras. Es tener snacks altos en proteína que realmente cumplan su función: darte saciedad, ayudarte a llegar a tu meta diaria y no ser una bomba de azúcar disfrazada de saludable.
+![Infografía de snacks altos en proteína para la tarde](/blog/infographics/snacks-proteina-tarde.svg)
 
-![Infografia de snacks altos en proteina para la tarde con gramos aproximados por opcion y nivel de practicidad](/blog/infographics/snacks-proteina-tarde.svg)
+## Los 3 snacks en una tabla
 
-## Mito vs Realidad: snacks "saludables"
+| Snack | Tiempo | Cuándo elegirlo |
+|---|---|---|
+| Yogur griego + fruta + semillas | 2 minutos | Días de descanso o si tu siguiente comida está lejos |
+| Arepa delgada + pollo desmechado | 5 minutos, con el pollo ya cocido | Días de entrenamiento, antes o después |
+| Batido de proteína | 1 minuto | Cuando no tienes nada preparado o después de entrenar |
 
-**MITO:** "Un puño de almendras es un buen snack proteico."
-
-**REALIDAD:** Un puño de almendras (30 g) tiene 6 g de proteína y 15 g de grasa. Es un snack alto en grasa, no en proteína. Las almendras son saludables, pero si tu objetivo es llegar a 30-40 g de proteína en la tarde, vas a necesitar comer medio kilo de almendras — y con eso te metes 150 g de grasa. No es lo que necesitas.
-
-El snack que deberías comer a las 4 pm depende de si vas a entrenar o no. La mayoría come lo incorrecto en el momento incorrecto: carbohidratos simples sin proteína cuando debería ser al revés, o un snack hiperproteico cuando lo que necesitan es energía para entrenar dentro de una hora.
-
-## ¿Por qué elegir snacks con proteína?
-
-Los datos son claros: la proteína es el macronutriente más saciante. Un estudio de la *American Journal of Clinical Nutrition* demostró que las comidas con mayor contenido de proteína reducen la ghrelina (hormona del hambre) hasta un 30% más que las comidas altas en carbohidratos o grasa. Esto significa:
-
-- **Mejoran saciedad entre comidas** — no llegas a la cena con hambre de lobo.
-- **Ayudan a llegar a la meta diaria de proteína** — cada snack cuenta. Si necesitas 130 g/día y el snack te suma 25 g, eso es casi el 20% de tu meta en una sola comida.
-- **Reducen antojos de ultraprocesados** — el antojo de dulce a las 4 pm muchas veces es tu cuerpo pidiendo proteína, no azúcar.
-
-## Snack 1: Yogur griego + fruta + semillas
-
-Esta es probablemente la opción más fácil y con mejor perfil nutricional que puedes preparar en 2 minutos. Pero ojo: el yogur griego "light" muchas veces tiene proteína reducida también. Lee la etiqueta. Quieres un yogur griego natural que tenga al menos 10 g de proteína por cada 100 g — no el que dice "0% grasa" pero también le quitaron la proteína.
+## Snack 1: yogur griego con fruta y semillas
 
 **Ingredientes**
 
-- 1 taza (200 g) de yogur griego natural — busca uno con mínimo 10 g de proteína por 100 g
-- 1 porción pequeña de fruta (media taza de fresas, medio plátano o 1/4 de mango)
-- 1 cucharada de chía o linaza
+- 1 taza de yogur griego natural.
+- 1 porción pequeña de fruta: fresas, medio banano o un poco de mango.
+- 1 cucharada de chía o linaza.
 
-**Aporte aproximado**: 18-25 g de proteína (según marca y porción).
+**Consejo:** compara la proteína por cada 100 g en la etiqueta de varios yogures. Algunos «light» o con sabor traen menos proteína o más azúcar.
 
-**Cuándo elegirlo:** Ideal para días de descanso o si tu siguiente comida es en 2-3 horas. La combinación de proteína láctea (de absorción media) con la fibra de la chía te mantiene satisfecho por 2-3 horas.
+![Tazón de yogur griego con frutas frescas y semillas de chía](https://images.pexels.com/photos/566564/pexels-photo-566564.jpeg?auto=compress&cs=tinysrgb&w=800)
 
-![Tazon de yogur griego con frutas frescas y semillas de chia](https://images.pexels.com/photos/566564/pexels-photo-566564.jpeg?auto=compress&cs=tinysrgb&w=800)
-
-## Snack 2: Arepa delgada + pechuga desmechada
-
-Este es el snack de la tarde colombiano por excelencia, solo que hecho bien. La clave está en la proporción: demasiada arepa y poco pollo = snack alto en carbohidratos. La solución es usar una arepa pequeña y delgada y cargarla con suficiente pechuga.
+## Snack 2: arepa delgada con pollo desmechado
 
 **Ingredientes**
 
-- 1 arepa pequeña y delgada (prefiere las de maíz blanco, no las precocidas gruesas)
-- 80-100 g de pechuga desmechada (pésala cocida)
-- Verduras frescas (tomate, lechuga, pepino)
+- 1 arepa pequeña y delgada.
+- Una porción de pechuga desmechada (cocida de antemano).
+- Verduras frescas: tomate, lechuga, pepino.
 
-**Aporte aproximado**: 22-30 g de proteína.
+**Consejo:** que el pollo sea el protagonista y la arepa el acompañante. Si es día de descanso, puedes usar media arepa.
 
-**Cuándo elegirlo:** Excelente para días de entreno. La combinación de carbohidratos de la arepa con la proteína del pollo te da energía y aminoácidos. Si vas a entrenar en 1-2 horas, este snack es perfecto. Si es día de descanso, usa una arepa más pequeña o quítala y come solo el pollo con verduras.
+### Cómo dejar el pollo listo para la semana
 
-### Protocolo de meal prep para pechuga
-
-No vas a cocinar pechuga todos los días. Haz esto:
-
-1. Cocina 500-600 g de pechuga el domingo (a la plancha o al horno, sin aceite excesivo).
-2. Desmecha y guarda en recipientes herméticos en la nevera.
-3. Te rinde para 5-6 porciones de snack (3-4 días).
-4. Condimenta con sal, limón y especias al momento de comer, no antes — dura más fresca.
+1. Cocina varias pechugas el domingo, a la plancha, al horno o cocidas.
+2. Desmecha y guarda en recipientes cerrados en la nevera.
+3. Condimenta con sal, limón y especias al momento de servir.
+4. Consume el pollo cocido dentro de los días que tu nevera lo mantenga en buen estado, y no lo dejes a temperatura ambiente.
 
 ![Arepa colombiana rellena con pechuga de pollo y vegetales frescos](https://images.pexels.com/photos/29465172/pexels-photo-29465172.jpeg?auto=compress&cs=tinysrgb&w=800)
 
-## Snack 3: Batido rápido de whey
-
-El más práctico de los tres. No requiere preparación previa, se hace en 30 segundos y puedes llevarlo a cualquier parte. Pero hay un error muy común: tomar el batido solo con agua y sentir hambre 45 minutos después. La whey se digiere rápido, especialmente la concentrada. Si quieres que te dure más, combínala con algo de grasa o fibra. Puedes [encontrar whey para tu batido en Miproteina](https://miproteina.com.co/proteina-concentrada/) — tienen opciones desde $280.000 con envío gratis.
+## Snack 3: batido de proteína
 
 **Ingredientes**
 
-- 1 scoop de whey (20-27 g de proteína según marca)
-- Agua o leche descremada (250-350 ml)
-- Hielo
-- Opcional: 1 cucharada de crema de maní (agrega ~4 g de proteína y grasas saludables que extienden la saciedad)
+- 1 porción de proteína en polvo (la que indique la etiqueta).
+- Agua o leche.
+- Hielo.
+- Opcional: 1 cucharada de crema de maní o una fruta, si quieres que te dure más la sensación de llenura.
 
-**Aporte aproximado**: 20-27 g de proteína (24-31 g con crema de maní).
+**Consejo:** la proteína por porción cambia mucho entre marcas. Mírala en la tabla nutricional del envase. Si no sabes en qué momento del día tomarla, lee [proteína whey: cuándo tomarla](/proteina-whey-cuando-tomarla/).
 
-**Cuándo elegirlo:** Perfecto post-entreno o cuando no tienes absolutamente nada preparado. Si no sabes en qué momento del día priorizar whey, revisa [proteína whey: cuándo tomarla](/proteina-whey-cuando-tomarla/).
+![Batido de proteína preparado en shaker después de entrenar](https://images.pexels.com/photos/4378601/pexels-photo-4378601.jpeg?auto=compress&cs=tinysrgb&w=800)
 
-![Batido de proteina whey preparado en shaker despues de entrenar](https://images.pexels.com/photos/4378601/pexels-photo-4378601.jpeg?auto=compress&cs=tinysrgb&w=800)
+## ¿Cuánta proteína necesitas en el día?
+
+La posición de la Sociedad Internacional de Nutrición Deportiva considera suficiente, para la mayoría de personas que entrenan, entre 1,4 y 2,0 g de proteína por kilo de peso al día, y recomienda repartirla en comidas cada 3 a 4 horas ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Un snack con proteína en la tarde encaja justo en ese reparto si almuerzas al mediodía y comes en la noche.
 
 ## Cómo prepararlos sin perder tiempo
 
-Checklist de meal prep rápido para que nunca tengas excusa:
+- Deja porciones de yogur con la fruta ya cortada en la nevera.
+- Cocina el pollo para varios días.
+- Lleva la proteína en polvo y el shaker en la maleta.
+- Ten arepas delgadas en el congelador.
 
-- [ ] Deja 2 porciones de yogur listas en la nevera con la fruta ya cortada (prep del domingo).
-- [ ] Cocina pechuga para 2-3 días y guárdala desmechada en recipientes.
-- [ ] Ten whey y shaker en tu mochila del gym o en tu escritorio del trabajo.
-- [ ] Compra arepas delgadas congeladas — se hacen en 5 minutos en sartén.
+## Errores comunes
 
-Tiempo total de preparación semanal: 30-40 minutos el domingo. Tiempo de preparación diario por snack: 2-5 minutos.
+- **Elegir solo por calorías y olvidar la proteína.** Mira las dos cosas en la etiqueta.
+- **Comprar barras «fit» sin leer la etiqueta.** Compara gramos de proteína y de azúcar por porción.
+- **Comer solo fruta.** Es saludable, pero tiene muy poca proteína; acompáñala con yogur, queso o huevo.
 
-## Qué dice la ciencia: proteína en cada comida importa
+Si tienes una condición de salud, pide a tu médico o nutricionista que te ayude a ajustar tus snacks.
 
-Un estudio publicado en el *American Journal of Clinical Nutrition* (Mamerow et al., 2014) demostró algo que la mayoría ignora: **la distribución de proteína a lo largo del día importa**. Los participantes que consumieron ~30 g de proteína en cada comida (desayuno, almuerzo, cena) tuvieron una síntesis proteica muscular un 25% mayor que aquellos que concentraron la misma cantidad total de proteína en una sola comida (cena) y comieron poco en el resto del día.
+## Sigue leyendo
 
-Esto significa que tu snack de la tarde no es solo para "no tener hambre" — es una oportunidad para mantener la síntesis proteica activa. Si tu almuerzo fue a las 12:30 y tu cena es a las 8:00 pm, tienes 7.5 horas sin proteína significativa. Un snack con 20-25 g de proteína a las 4:00 pm mantiene los aminoácidos circulando y la síntesis muscular activa.
+- [Desayuno alto en proteína en 10 minutos](/desayuno-alto-en-proteina-en-10-minutos/)
+- [Qué son los macronutrientes y qué función cumplen](/que-funcion-cumplen-los-macronutrientes/)
 
-## Errores comunes al elegir snacks "fit"
+En la tienda puedes ver las [proteínas concentradas](https://miproteina.com.co/proteina-concentrada/) y las [proteínas vegetales](https://miproteina.com.co/proteina-vegetal/), con la tabla nutricional de cada producto en su ficha.
 
-- **Elegir solo por calorías y olvidar proteína.** Un snack de 150 kcal con 3 g de proteína y 20 g de carbohidratos te va a dar hambre en 45 minutos. Un snack de 200 kcal con 25 g de proteína te mantiene satisfecho por 2-3 horas.
-- **Confiar en barras con mucho azúcar y poca proteína.** Lee la etiqueta: si tiene más de 10 g de azúcar añadido y menos de 15 g de proteína, no es un snack proteico — es un dulce con publicidad deportiva. Si prefieres la comodidad de una barra, revisa las barras de proteína en Miproteina para opciones con buen perfil nutricional.
-- **No planificar y terminar comprando lo primero que encuentras.** El 80% de las decisiones alimentarias malas se toman por falta de preparación, no por falta de conocimiento.
-- **Comer fruta sola como snack.** Una manzana tiene ~0.5 g de proteína. Es saludable, pero no es un snack que te mantenga satisfecho. Combínala con una fuente de proteína.
-
-## Tabla comparativa rápida
-
-| Snack | Proteína | Prep | Mejor para |
-|-------|----------|------|-----------|
-| Yogur griego + fruta + chía | 18-25 g | 2 min | Días de descanso |
-| Arepa + pechuga | 22-30 g | 5 min | Pre-entreno o post-entreno |
-| Batido de whey | 20-31 g | 30 seg | Cualquier momento |
-
-## Productos Recomendados
-
-Para armar tus snacks proteicos de la tarde sin perder tiempo:
-
-- [Ver las proteínas concentradas disponibles en Miproteina](https://miproteina.com.co/proteina-concentrada/)
-- [Ver las proteínas vegetales disponibles en Miproteina](https://miproteina.com.co/proteina-vegetal/)
-
-## Conclusión
-
-Un snack bien armado puede cambiar toda tu tarde: menos hambre impulsiva, mejor energía y más adherencia al plan. La clave no es encontrar el snack más caro o más de moda — es tener opciones prácticas que te den 20+ g de proteína sin exigirte 30 minutos de preparación. Prepara el domingo, ejecuta de lunes a viernes.
-
-Si quieres completar el día con un inicio igual de práctico, mira este artículo: [desayuno alto en proteína en 10 minutos](/desayuno-alto-en-proteina-en-10-minutos/). Y para entender mejor cómo encajar los snacks en tu plan nutricional, revisa [qué función cumplen los macronutrientes](/que-funcion-cumplen-los-macronutrientes/).
+*Fuente: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultada el 13-dic-2026. Se quitaron de la versión anterior varias cifras nutricionales y estudios sin fuente verificable, entre ellos uno atribuido a una revista equivocada.*

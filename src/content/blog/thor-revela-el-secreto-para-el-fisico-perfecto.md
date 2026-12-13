@@ -2,7 +2,7 @@
 title: "Thor revela el secreto para el físico perfecto"
 description: "El entrenamiento de Thor se ha basado en el control del peso y aumento de masa muscular, destacando su definición ¡Miproteina te cuenta!"
 pubDate: 2022-05-16
-updatedDate: 2022-05-17
+updatedDate: 2026-12-13
 heroImage: "/blog/2022/05/portada.jpg"
 category: "Masa Magra"
 tags:
@@ -69,17 +69,7 @@ wpId: 812
 <p><img loading="lazy" decoding="async" class="aligncenter wp-image-858" src="https://cdn.miproteina.com.co/blog/2022/05/53.jpg" alt="" width="678" height="362" /></p>
 <p style="text-align: center;"><strong>Descanso 60 segundos x 4 Repeticiones</strong></p>
 </blockquote>
-<h3>Complementos para el desarrollo de masa muscular magra</h3>
 <p>En Miproteina sabemos lo importante que es para ti el desarrollo de masa muscular, sin embargo puede resultar largo el trayecto, mas si estas empezando.</p>
 <p>Es claro que Chris (Thor) se mantiene saludable por lo que este tipo de destrezas físicas son posibles de alcanzar, el tamaño muscular no se logra de un dia a otro.</p>
-<p>Sin embargo NO ES IMPOSIBLE, así que te recomendamos los <a href="https://blog.miproteina.com.co/construccion-de-masa-muscular-limpia/"><em><strong>6 productos para</strong> <strong>aumentar masa muscular magra y definir</strong></em></a>:</p>
-<ol>
-<li><a href="https://miproteina.com.co/proteina-aislada-isolate/">Proteínas Limpias </a></li>
-<li><a href="https://miproteina.com.co/pre-entrenos/">Pre-entrenos</a></li>
-<li><a href="https://miproteina.com.co/oxidacion-de-grasa/">Movilizador de ácidos grasos</a></li>
-<li><a href="https://miproteina.com.co/aminoacidos/">Aminoácidos</a></li>
-<li><a href="https://pure-bulk.com/creatina/">Creatina Monohidratada</a></li>
-<li><a href="https://miproteina.com.co/multivitaminicos/">Multivitamínicos</a></li>
-</ol>
 <p>Hay que destacar que no es lo mismo aumentar masa muscular y volumen, que masa muscular limpia; son objetivos físicos totalmente diferentes, por lo tanto la guía de especialistas o entrenadores asegurará resultados óptimos y el uso de productos adecuados.</p>
 <p>El exceso o uso inadecuado de suplementos no acelerará el proceso, así que se paciente, constante y disciplinado para que los resultados no sean únicamente visibles, sino perdurables en el tiempo.</p>

@@ -2,7 +2,7 @@
 title: "Tips de motivación para hacer ejercicio"
 description: "Tips de motivación, para que no te juzgues si el cansancio te vence, pero tampoco consideres abandonar tu meta física (4 tips prácticos)"
 pubDate: 2022-11-09
-updatedDate: 2022-11-09
+updatedDate: 2026-12-13
 heroImage: "/blog/2022/11/motivation1.jpg"
 category: "Actividad Fisica"
 tags:
@@ -40,7 +40,7 @@ La vida de un ser humano pasa por muchas situaciones difíciles superar pero no 
 <p>Proyección a una meta clara:</p>
 <ol>
 <li>Mejorar tu estado de salud</li>
-<li><a href="https://blog.miproteina.com.co/perdida-de-grasa-a-la-mejor-hora/">Llegar a tu peso ideal</a></li>
+<li><a href="https://blog.miproteina.com.co/deficit-calorico-perfecto-6-consejos-para-conseguirlo/">Llegar a tu peso ideal</a></li>
 <li>Visualízate cumpliendo tu meta</li>
 <li>Imagina el estado físico que deseas alcanzar</li>
 <li>Comprando la ropa que has deseado usar durante mucho tiempo</li>

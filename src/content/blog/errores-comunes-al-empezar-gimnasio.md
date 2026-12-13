@@ -2,6 +2,7 @@
 title: "5 Errores Comunes al Empezar Gimnasio — Para Principiantes"
 description: "Evita los 5 errores más comunes que todo principiante comete en el gym. Mejora tu técnica, organiza tu rutina y acelera resultados desde la semana uno."
 pubDate: 2026-05-26T00:00:02Z
+updatedDate: 2026-12-13
 heroImage: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&h=630&fit=crop&q=80"
 category: "Actividad Fisica"
 tags:
@@ -22,9 +23,9 @@ Empezar en el gym motiva, pero también puede frustrar si no tienes una ruta cla
 
 **Lo que te venden:** "Entrena 6 días, haz 20 ejercicios por sesión, toma 5 suplementos y sigue la rutina de [inserte influencer]."
 
-**Lo que funciona:** 3-4 días de entrenamiento estructurado, 5-7 ejercicios por sesión, comida real y un solo suplemento (proteína si no llegas a tu meta diaria). Esa es la fórmula que construye el 90% de los físicos naturales que ves. No es sexy, pero funciona.
+**Lo que funciona:** 3-4 días de entrenamiento estructurado, 5-7 ejercicios por sesión, comida real y un solo suplemento (proteína si no llegas a tu meta diaria). No es sexy, pero funciona.
 
-El 90% de principiantes usa mal el 90% de las máquinas del gym. No es exageración: un estudio de la *National Strength and Conditioning Association* encontró que la tasa de lesiones en los primeros 6 meses de entrenamiento es significativamente mayor en personas sin orientación, especialmente en ejercicios de tren superior (press de hombro, jalones al pecho, remos).
+Muchos principiantes usan mal las máquinas del gimnasio. Pide orientación al empezar, sobre todo en ejercicios de tren superior (press de hombro, jalones al pecho, remos).
 
 ## 1) Entrenar sin un plan semanal
 
@@ -64,15 +65,9 @@ Tu primer mes en el gym no debería incluir peso libre si no sabes activar los m
 
 Este es el error más silencioso y el más destructivo. El progreso no pasa solo entrenando — pasa recuperándote. Y la recuperación ocurre principalmente mientras duermes.
 
-Un estudio publicado en *Sports Medicine* encontró que la privación de sueño (menos de 6 horas) reduce la síntesis de proteína muscular hasta un 18% y aumenta la tasa de lesiones en un 70%. Esto significa que puedes entrenar perfecto, comer perfecto y tomar todos los suplementos del mundo, pero si duermes 5 horas vas a progresar menos que alguien que entrena mediocre pero duerme 8.
+Puedes entrenar bien y comer bien, pero si duermes 5 horas vas a notar que te recuperas peor entre sesiones.
 
-El sueño impacta directamente:
-
-- **Recuperación muscular:** la hormona del crecimiento se libera principalmente en las fases profundas del sueño.
-- **Energía diaria:** la depleción de glucógeno se recupera peor con sueño insuficiente.
-- **Regulación del apetito:** la ghrelina (hormona del hambre) aumenta un 28% con sueño deficiente, según un estudio de la *University of Chicago*.
-
-**Protocolo mínimo:** 7-8 horas de sueño, habitación oscura, sin pantalla 30 minutos antes de dormir. Es gratis y es más efectivo que cualquier suplemento.
+**Protocolo mínimo:** 7-8 horas de sueño, habitación oscura, sin pantalla 30 minutos antes de dormir. Es gratis.
 
 ## 4) Comer "a ojo"
 
@@ -80,7 +75,7 @@ Si buscas cambiar composición corporal, necesitas al menos una referencia numé
 
 Los números que importan para un principiante:
 
-- **Meta de proteína diaria:** 1.6-2.2 g por kg de peso corporal. Para una persona de 70 kg, eso es 112-154 g de proteína al día.
+- **Meta de proteína diaria:** entre 1,4 y 2,0 g por kilo de peso al día es suficiente para la mayoría de personas que entrenan ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Para una persona de 70 kg, son entre 98 y 140 g al día.
 - **Orden básico de comidas:** proteína en cada comida principal, carbohidratos alrededor del entrenamiento, grasas saludables distribuidas.
 - **Hidratación adecuada:** mínimo 2-3 litros de agua al día, más si sudas en el gym.
 
@@ -100,13 +95,9 @@ Da **3-4 semanas** antes de ajustar en serio. Y cuando ajustes, cambia 1-2 ejerc
 
 ## Qué dice la ciencia sobre principiantes
 
-Un metaanálisis publicado en *Sports Medicine* (Schoenfeld et al., 2016) encontró que:
+Un metaanálisis de Schoenfeld y colaboradores publicado en *Sports Medicine* en 2016 encontró que, con el mismo volumen, entrenar cada grupo muscular **dos veces por semana** dio mejores resultados de hipertrofia que hacerlo una vez ([Schoenfeld et al., 2016](https://doi.org/10.1007/s40279-016-0543-8)). Para un principiante, eso se logra con 3 o 4 días de entrenamiento por semana y días de descanso entre medio.
 
-- Los principiantes obtienen resultados con un volumen significativamente menor que los avanzados. **10-12 series por grupo muscular por semana** es suficiente para alguien en sus primeros 6 meses.
-- Entrenar un grupo muscular **2 veces por semana** produce mejores resultados que 1 vez por semana, incluso con el mismo volumen total.
-- La frecuencia óptima para principiantes es **3-4 días de entrenamiento por semana**, no 5-6. El descanso es parte del programa.
-
-Si entrenas 6 días a la semana como principiante, estás haciendo la forma más eficiente de estancarte en 3 meses. Tu sistema nervioso central no está adaptado a ese volumen, tu recuperación es más lenta que la de un intermedio, y la probabilidad de lesión por sobreuso se dispara.
+Entrenar 6 días a la semana desde el principio no es necesario y te deja menos tiempo para recuperarte.
 
 ## Señales de que vas por buen camino
 
