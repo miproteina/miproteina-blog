@@ -5,7 +5,7 @@ pubDate: 2021-04-14
 estado: publicado
 updatedDate: 2023-10-12
 heroImage: "/blog/2021/04/productos-tonificadores-del-cuerpo-1.jpg"
-category: "Perdida de grasa"
+category: "Pérdida de grasa"
 tags:
   - "Dietas"
   - "Ejercicio"

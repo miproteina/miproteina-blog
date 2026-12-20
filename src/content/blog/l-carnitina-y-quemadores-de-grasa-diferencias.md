@@ -5,7 +5,7 @@ pubDate: 2021-12-02
 estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/12/9999.jpg"
-category: "Perdida de grasa"
+category: "Pérdida de grasa"
 tags:
   - "fitness"
   - "perdida de grasa"

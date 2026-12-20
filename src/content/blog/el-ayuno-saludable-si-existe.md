@@ -5,7 +5,7 @@ pubDate: 2021-11-06
 estado: publicado
 updatedDate: 2022-04-11
 heroImage: "/blog/2021/11/article-ayuno-intermintente-beneficios-peligros-ayuda-mejoras-59f702ac6e107.jpeg"
-category: "Perdida de grasa"
+category: "Pérdida de grasa"
 tags:
   - "abdomen"
   - "ayuno"

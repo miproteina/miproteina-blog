@@ -5,7 +5,7 @@ pubDate: 2026-05-26T00:00:08Z
 estado: publicado
 updatedDate: 2026-12-20
 heroImage: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&h=630&fit=crop&q=80"
-category: "Ejercicios"
+category: "Rutinas y Ejercicios"
 tags:
   - "rutina"
   - "principiantes"

@@ -5,7 +5,7 @@ pubDate: 2021-06-01
 estado: publicado
 updatedDate: 2023-10-12
 heroImage: "/blog/2021/06/30.jpg"
-category: "Perdida de grasa"
+category: "Pérdida de grasa"
 tags:
   - "diabetes"
   - "Dietas"

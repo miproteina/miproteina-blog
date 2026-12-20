@@ -5,7 +5,7 @@ pubDate: 2022-08-09
 estado: publicado
 updatedDate: 2022-08-12
 heroImage: "/blog/2022/08/7894a34cd15311e6a55c0eb04a1bba78.jpg"
-category: "Actividad Fisica"
+category: "Actividad Física"
 tags:
   - "abdomen"
   - "reduccion de medidas"

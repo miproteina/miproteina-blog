@@ -5,7 +5,7 @@ pubDate: 2026-05-26T00:00:00Z
 estado: publicado
 updatedDate: 2026-12-20
 heroImage: "https://images.unsplash.com/photo-1594381898411-846e7d193883?w=1200&h=630&fit=crop&q=80"
-category: "Proteinas"
+category: "Suplementos"
 tags:
   - "whey protein"
   - "recuperacion muscular"

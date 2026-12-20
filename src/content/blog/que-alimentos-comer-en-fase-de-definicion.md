@@ -5,7 +5,7 @@ pubDate: 2022-02-08
 estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2022/02/666.jpg"
-category: "Perdida de grasa"
+category: "Pérdida de grasa"
 tags:
   - "abdomen"
   - "definición muscular"

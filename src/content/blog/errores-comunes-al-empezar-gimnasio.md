@@ -5,7 +5,7 @@ pubDate: 2026-05-26T00:00:02Z
 estado: publicado
 updatedDate: 2026-12-20
 heroImage: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&h=630&fit=crop&q=80"
-category: "Actividad Fisica"
+category: "Actividad Física"
 tags:
   - "principiantes"
   - "entrenamiento"

@@ -5,7 +5,7 @@ pubDate: 2023-05-29
 estado: publicado
 updatedDate: 2026-12-13
 heroImage: "/blog/2023/05/Proyecto-nuevo-21.jpg"
-category: "Actividad Fisica"
+category: "Actividad Física"
 tags: []
 author: "jhosmery"
 wpSlug: "porque-dejar-de-fumar-cuando-haces-ejercicio"

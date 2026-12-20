@@ -5,7 +5,7 @@ pubDate: 2022-01-31
 estado: publicado
 updatedDate: 2022-04-11
 heroImage: "/blog/2022/01/5f32d18d55428414a0059511.jpg"
-category: "Actividad Fisica"
+category: "Actividad Física"
 tags:
   - "abdomen"
   - "bajar de peso"

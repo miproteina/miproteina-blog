@@ -5,7 +5,7 @@ pubDate: 2022-11-09
 estado: publicado
 updatedDate: 2026-12-20
 heroImage: "/blog/2022/11/motivation1.jpg"
-category: "Actividad Fisica"
+category: "Actividad Física"
 tags:
   - "Cuida tu salud"
   - "Ejercicio"

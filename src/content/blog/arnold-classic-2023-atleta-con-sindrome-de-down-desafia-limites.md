@@ -5,7 +5,7 @@ pubDate: 2023-04-12
 estado: publicado
 updatedDate: 2023-04-12
 heroImage: "/blog/2023/04/Proyecto-nuevo-13-scaled.jpg"
-category: "Actividad Fisica"
+category: "Actividad Física"
 tags:
   - "Arnold Classic"
   - "Arnold schwarzenegger"

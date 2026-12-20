@@ -5,7 +5,7 @@ pubDate: 2022-02-16
 estado: publicado
 updatedDate: 2022-04-11
 heroImage: "/blog/2022/02/maxresdefault.jpg"
-category: "Actividad Fisica"
+category: "Actividad Física"
 tags:
   - "accidente deportivo"
   - "Cuida tu salud"

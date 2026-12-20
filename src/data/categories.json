@@ -1,7 +1,7 @@
 [
   {
     "id": 57,
-    "name": "Actividad Fisica",
+    "name": "Actividad Física",
     "slug": "actividad-fisica",
     "count": 10,
     "parent": 0
@@ -64,7 +64,7 @@
   },
   {
     "id": 22,
-    "name": "Diabeticos",
+    "name": "Diabéticos",
     "slug": "diabeticos",
     "count": 1,
     "parent": 0
@@ -113,7 +113,7 @@
   },
   {
     "id": 21,
-    "name": "Perdida de grasa",
+    "name": "Pérdida de grasa",
     "slug": "perdida-de-grasa",
     "count": 10,
     "parent": 0

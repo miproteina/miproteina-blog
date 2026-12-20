@@ -5,7 +5,7 @@ pubDate: 2021-04-09
 estado: publicado
 updatedDate: 2023-10-12
 heroImage: "/blog/2021/04/miproteona-batido-1.jpg"
-category: "Diabeticos"
+category: "Diabéticos"
 tags:
   - "diabetes"
   - "masa muscular"

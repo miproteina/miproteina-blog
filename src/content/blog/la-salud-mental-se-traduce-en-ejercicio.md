@@ -5,7 +5,7 @@ pubDate: 2021-05-06
 estado: publicado
 updatedDate: 2021-08-19
 heroImage: "/blog/2021/05/e681269fa74b5d40.jpeg"
-category: "Actividad Fisica"
+category: "Actividad Física"
 tags:
   - "Cuida tu salud"
   - "mejora tu salud"
