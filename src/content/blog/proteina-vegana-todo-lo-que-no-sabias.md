@@ -51,10 +51,6 @@ Si quieres comparar con la soya en particular, lee [proteína de soya vs. prote�
 - **Alérgenos**: algunas llevan soya; revisa también si se fabrica en plantas que procesan leche, si eso te importa.
 - **Sello o mención vegana**, si es lo que buscas.
 
-## ¿Dónde encontrar proteína vegana en Colombia?
-
-En la tienda puedes ver la categoría de [proteína vegetal](https://miproteina.com.co/proteina-vegetal/), por ejemplo [Nutra Vegan Protein](https://miproteina.com.co/nutramerican-pharma/nutra-vegan-protein/), con su tabla nutricional en la ficha. La disponibilidad de marcas cambia: la categoría muestra lo que hay en el momento.
-
 ## Sigue leyendo
 
 - [Cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/).
