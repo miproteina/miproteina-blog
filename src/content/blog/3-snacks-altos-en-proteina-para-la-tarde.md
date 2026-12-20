@@ -3,7 +3,7 @@ title: "3 snacks altos en proteína para la tarde: recetas fáciles"
 description: "Tres snacks con proteína para la tarde, fáciles y con ingredientes de Colombia: yogur griego con fruta, arepa con pollo y batido de proteína. Cómo prepararlos y cuándo elegir cada uno."
 pubDate: 2026-05-26T00:00:01Z
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&h=630&fit=crop&q=80"
 category: "Dietas y Recetas"
 tags:
@@ -72,7 +72,7 @@ Tres snacks altos en proteína que puedes preparar en pocos minutos: **yogur gri
 
 ## ¿Cuánta proteína necesitas en el día?
 
-La posición de la Sociedad Internacional de Nutrición Deportiva considera suficiente, para la mayoría de personas que entrenan, entre 1,4 y 2,0 g de proteína por kilo de peso al día, y recomienda repartirla en comidas cada 3 a 4 horas ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Un snack con proteína en la tarde encaja justo en ese reparto si almuerzas al mediodía y comes en la noche.
+La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio expresa la proteína del día como un rango que se calcula según el peso corporal, y recomienda repartirla en comidas cada 3 a 4 horas ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Un snack con proteína en la tarde encaja justo en ese reparto si almuerzas al mediodía y comes en la noche. Cuánta te corresponde a ti depende de tu peso, tu entrenamiento y tu salud: defínelo con un nutricionista o un profesional de la salud.
 
 ## Cómo prepararlos sin perder tiempo
 

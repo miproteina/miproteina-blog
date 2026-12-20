@@ -3,7 +3,7 @@ title: "5 Errores Comunes al Empezar Gimnasio — Para Principiantes"
 description: "Evita los 5 errores más comunes que todo principiante comete en el gym. Mejora tu técnica, organiza tu rutina y acelera resultados desde la semana uno."
 pubDate: 2026-05-26T00:00:02Z
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&h=630&fit=crop&q=80"
 category: "Actividad Fisica"
 tags:
@@ -76,7 +76,7 @@ Si buscas cambiar composición corporal, necesitas al menos una referencia numé
 
 Los números que importan para un principiante:
 
-- **Meta de proteína diaria:** entre 1,4 y 2,0 g por kilo de peso al día es suficiente para la mayoría de personas que entrenan ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Para una persona de 70 kg, son entre 98 y 140 g al día.
+- **Referencia de proteína diaria:** la posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio la expresa como un rango que se calcula según el peso corporal ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). La tuya depende de tu peso, tu entrenamiento y tu salud: pídela a un nutricionista o a un profesional de la salud.
 - **Orden básico de comidas:** proteína en cada comida principal, carbohidratos alrededor del entrenamiento, grasas saludables distribuidas.
 - **Hidratación adecuada:** mínimo 2-3 litros de agua al día, más si sudas en el gym.
 

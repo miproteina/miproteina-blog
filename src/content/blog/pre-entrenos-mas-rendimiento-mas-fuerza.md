@@ -3,7 +3,7 @@ title: "Pre-entreno: qué es, qué contiene y si se puede tomar todos los días"
 description: "Qué es un pre-entreno, qué ingredientes lleva, cuánta cafeína se considera segura según la autoridad europea y quién no debería tomarlo."
 pubDate: 2021-04-10
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2021/04/Proyecto-nuevo-7.jpg"
 category: "Pre entreno"
 tags:
@@ -45,7 +45,7 @@ Las conclusiones de la EFSA para adultos sanos son:
 
 | Situación | Conclusión de la EFSA |
 |---|---|
-| Una sola toma | Hasta 200 mg (unos 3 mg por kilo de peso) no genera problemas de seguridad, tampoco si se toma menos de dos horas antes de un ejercicio intenso en condiciones normales |
+| Una sola toma | Hasta 200 mg no genera problemas de seguridad, tampoco si se toma menos de dos horas antes de un ejercicio intenso en condiciones normales |
 | Total del día | Hasta 400 mg repartidos en el día no generan problemas de seguridad, excepto en el embarazo |
 | Embarazo y lactancia | Hasta 200 mg al día |
 | Sueño | Una toma de 100 mg cerca de la hora de dormir puede afectar el sueño en algunas personas |

@@ -3,7 +3,7 @@ title: "Creatina en ayunas: ¿se puede tomar y rompe el ayuno?"
 description: "Sí, puedes tomar creatina en ayunas si te cae bien. No tiene ventaja especial: lo que importa es tomarla todos los días. Qué pasa con el ayuno y cómo evitar molestias."
 pubDate: 2026-05-25T08:00:00-05:00
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?w=1200&h=630&fit=crop&q=80"
 category: "Creatina"
 tags:
@@ -16,7 +16,7 @@ wpSlug: "creatina-en-ayunas-mitos-realidad"
 
 **Sí, puedes tomar creatina en ayunas si te cae bien al estómago, pero no tiene ninguna ventaja especial.** La creatina actúa llenando poco a poco las reservas del músculo: con 3 a 5 g al día se llenan en unas 3 a 4 semanas, y lo que las mantiene llenas es tomarla todos los días ([Kreider et al., 2017](https://doi.org/10.1186/s12970-017-0173-z)). Por eso el mejor momento es el que no se te olvida. Si en ayunas te da molestias, tómala con una comida.
 
-![Infografía creatina en ayunas: tomarla antes o después de entrenar y dosis diaria](/blog/infographics/creatina-ayunas-guia.svg)
+![Infografía creatina en ayunas: tomarla en ayunas o con comida, todos los días](/blog/infographics/creatina-ayunas-guia.svg)
 
 ## ¿Es mejor tomar creatina en ayunas o con comida?
 
@@ -35,9 +35,9 @@ Con comida puede tener una pequeña ventaja. La posición de la Sociedad Interna
 
 Depende de con qué la mezcles. Una creatina monohidratada sin sabor es solo creatina: por ejemplo, en la etiqueta oficial de Micronized Creatine Powder sin sabor de Optimum Nutrition, la tabla lista 5 g de creatina monohidratada por porción y ningún otro ingrediente ([etiqueta en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/270346.pdf)). Pero si la mezclas con jugo, con un batido de proteína, o compras una creatina con sabor o con carbohidratos, sí estás tomando calorías. Revisa la etiqueta de la tuya.
 
-## Dosis práctica
+## Lo que describe la evidencia
 
-- **3 a 5 g al día** de creatina monohidratada, la forma más estudiada.
+- La posición de la Sociedad Internacional de Nutrición Deportiva describe tomas de **3 a 5 g al día** de creatina monohidratada, la forma más estudiada. La porción de tu producto está en su etiqueta.
 - **Todos los días**, también los de descanso.
 - **Espera 3 a 4 semanas** antes de sacar conclusiones si empezaste sin carga. Si te interesa ir más rápido, lee [fase de carga de creatina: ¿sí o no?](/creatina-carga-si-o-no/).
 
@@ -47,7 +47,7 @@ Depende de con qué la mezcles. Una creatina monohidratada sin sabor es solo cre
 
 1. **Tómala con una comida.** No pierdes nada.
 2. **Mézclala con suficiente líquido.** La etiqueta de Optimum Nutrition indica disolverla en un vaso de 8 a 12 onzas (unos 240 a 350 ml) de agua o jugo.
-3. **Si tomas más de 5 g, divídelos** en dos tomas.
+3. **Sigue la porción de la etiqueta.** Si haces fase de carga, repártela en varias tomas.
 4. **Mantén el mismo producto unas semanas** para saber si el problema es el horario o la creatina.
 
 ## Errores comunes

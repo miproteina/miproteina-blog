@@ -3,7 +3,7 @@ title: "Cafeína en suplementos deportivos: cómo identificarla y cuánta es seg
 description: "Qué suplementos traen cafeína, con qué nombres aparece en la etiqueta y cuánta cafeína al día considera segura la autoridad europea de alimentos."
 pubDate: 2021-08-21
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2021/08/18-scaled.jpg"
 category: "Alto Rendimiento"
 tags:
@@ -47,10 +47,10 @@ Las conclusiones de la EFSA para la población general son:
 
 | Grupo | Conclusión de la EFSA |
 |---|---|
-| Adultos sanos, una sola toma | Hasta 200 mg (unos 3 mg por kilo de peso), también si se toma menos de dos horas antes de un ejercicio intenso en condiciones normales |
+| Adultos sanos, una sola toma | Hasta 200 mg, también si se toma menos de dos horas antes de un ejercicio intenso en condiciones normales |
 | Adultos sanos, total del día | Hasta 400 mg repartidos en el día, excepto en el embarazo |
 | Embarazo y lactancia | Hasta 200 mg al día |
-| Niños y adolescentes | 3 mg por kilo de peso al día |
+| Niños y adolescentes | Un límite propio, más bajo, que depende del peso. Si se trata de un menor, consulta con el pediatra |
 | Sueño | Una toma de 100 mg cerca de la hora de dormir puede afectar el sueño en algunas personas |
 
 Son referencias de seguridad, no recomendaciones de consumo. El modo de uso de cada suplemento es el que indica su etiqueta.

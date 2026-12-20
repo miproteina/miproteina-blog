@@ -3,7 +3,7 @@ title: "Alimentos para aumentar glúteos: qué comer si entrenas pierna"
 description: "Qué comer para aumentar glúteos: proteína suficiente, energía para entrenar y alimentos de cada grupo. Ningún alimento hace crecer una zona concreta: el entrenamiento manda."
 pubDate: 2023-06-27
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2023/06/Proyecto-nuevo-25.jpg"
 category: "Alimentos Saludables"
 tags:
@@ -35,7 +35,7 @@ No existe un alimento que haga crecer los glúteos por sí solo ni que lleve mú
 
 ## ¿Cuánta proteína necesitas?
 
-La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio considera suficiente, para la mayoría de personas que entrenan, entre 1,4 y 2,0 g de proteína por kilo de peso al día, repartidos en varias comidas ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Para una persona de 60 kg son entre 84 y 120 g al día.
+La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio expresa la proteína del día como un rango que se calcula según el peso corporal, repartido en varias comidas ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Cuánta te corresponde a ti depende de tu peso, tu entrenamiento y tu salud: defínelo con un nutricionista o un profesional de la salud.
 
 Ejemplo de reparto en un día:
 

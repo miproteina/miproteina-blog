@@ -3,7 +3,7 @@ title: "Cómo aumentar el volumen muscular: consejos para la etapa de volumen"
 description: "Qué hacer en la etapa de volumen: cuántas calorías y cuánta proteína según revisiones publicadas, cómo entrenar y por qué el descanso cuenta."
 pubDate: 2024-03-21
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2024/03/Proyecto-nuevo.jpg"
 category: "Cuidado muscular"
 tags:
@@ -38,7 +38,7 @@ Prefiere comida real para cubrir ese excedente: arroz, papa, avena, plátano, fr
 
 ## 3. Cubre tu proteína del día
 
-La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio considera suficiente para la mayoría de personas que entrenan una ingesta diaria de 1,4 a 2,0 g de proteína por kilo de peso, repartida en varias comidas a lo largo del día ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Para una persona de 70 kg eso son entre 98 y 140 g al día.
+La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio expresa la proteína del día como un rango que se calcula según el peso corporal, repartido en varias comidas a lo largo del día ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Cuánta te corresponde a ti depende de tu peso, tu entrenamiento y tu salud: defínelo con un nutricionista o un profesional de la salud.
 
 Las fuentes de comida son la base: pollo, pescado, carne, huevos, lácteos, legumbres. Una [proteína en polvo](https://miproteina.com.co/proteinas/) es una forma práctica de completar la cifra cuando no llegas con la comida; no es obligatoria. Si tienes una condición de salud, consulta con un profesional antes de cambiar tu ingesta.
 

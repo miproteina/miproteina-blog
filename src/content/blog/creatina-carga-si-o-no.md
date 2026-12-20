@@ -1,9 +1,9 @@
 ---
 title: "Fase de carga de creatina: ¿sí o no? Cómo se hace y cuándo no hace falta"
-description: "La fase de carga de creatina no es obligatoria: con 3-5 g al día llegas al mismo punto en 3-4 semanas. Cómo se hace la carga, cuándo tiene sentido y qué dice la evidencia."
+description: "La fase de carga de creatina no es obligatoria: sin ella se llega al mismo punto en 3-4 semanas. Cómo se hace la carga, cuándo tiene sentido y qué dice la evidencia."
 pubDate: 2026-05-26T00:00:03Z
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=1200&h=630&fit=crop&q=80"
 category: "Creatina"
 tags:
@@ -14,20 +14,20 @@ author: "Equipo Miproteina"
 wpSlug: "creatina-carga-si-o-no"
 ---
 
-**La fase de carga de creatina no es obligatoria.** Sirve para llenar más rápido las reservas de creatina del músculo: con carga se llega en unos 5 a 7 días; sin carga, tomando 3 a 5 g al día, se llega en 3 a 4 semanas. Una vez llenas, las dos estrategias quedan en el mismo punto. Así lo resume la posición de la Sociedad Internacional de Nutrición Deportiva sobre la creatina ([Kreider et al., 2017](https://doi.org/10.1186/s12970-017-0173-z)). Si no tienes prisa, empezar directamente con la dosis diaria es lo más sencillo.
+**La fase de carga de creatina no es obligatoria.** Sirve para llenar más rápido las reservas de creatina del músculo: con carga se llega en unos 5 a 7 días; sin carga, tomando 3 a 5 g al día, se llega en 3 a 4 semanas. Una vez llenas, las dos estrategias quedan en el mismo punto. Así lo resume la posición de la Sociedad Internacional de Nutrición Deportiva sobre la creatina ([Kreider et al., 2017](https://doi.org/10.1186/s12970-017-0173-z)). Si no tienes prisa, empezar sin carga, con la porción diaria que indica la etiqueta, es lo más sencillo.
 
-![Infografía comparativa de creatina con carga y sin carga, tiempos y dosis](/blog/infographics/creatina-carga-si-o-no.svg)
+![Infografía comparativa de creatina con carga y sin carga, tiempos y cantidades descritas por la ISSN](/blog/infographics/creatina-carga-si-o-no.svg)
 
 ## Con carga o sin carga, en una tabla
 
 | | Con fase de carga | Sin fase de carga |
 |---|---|---|
-| Cómo se hace | Unos 0,3 g por kilo de peso al día (alrededor de 20 g, en 4 tomas de 5 g) durante 5 a 7 días; después 3 a 5 g al día | 3 a 5 g al día desde el primer día |
+| Cómo la describe la posición | Alrededor de 20 g al día, en 4 tomas de 5 g, durante 5 a 7 días; después, 3 a 5 g al día | 3 a 5 g al día desde el primer día |
 | Cuándo se llenan las reservas | En unos 5 a 7 días | En unas 3 a 4 semanas |
 | Resultado una vez llenas | El mismo | El mismo |
 | Creatina usada la primera semana | Unos 100 a 140 g | Unos 21 a 35 g |
 
-Las cifras de dosis y tiempos son las de la posición de la Sociedad Internacional de Nutrición Deportiva. La última fila es la cuenta con esas dosis.
+Las cantidades y los tiempos son los que describe la posición de la Sociedad Internacional de Nutrición Deportiva; no son una indicación personal. La última fila es la cuenta con esas cantidades. El modo de uso de tu producto está en su etiqueta.
 
 ## ¿Qué dice el estudio clásico de Hultman?
 

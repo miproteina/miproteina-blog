@@ -3,7 +3,7 @@ title: "Desayuno alto en proteína en 10 minutos: 3 recetas fáciles"
 description: "Tres desayunos altos en proteína que preparas en menos de 10 minutos con ingredientes de Colombia: huevos con arepa, bowl de yogur griego y batido. Con una plantilla para no improvisar."
 pubDate: 2026-05-26T00:00:04Z
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=1200&h=630&fit=crop&q=80"
 category: "Dietas y Recetas"
 tags:
@@ -64,7 +64,7 @@ Es la opción para los días sin tiempo: lo licúas y te lo llevas.
 
 ## ¿Por qué incluir proteína en el desayuno?
 
-Porque te ayuda a repartir la proteína del día. La posición de la Sociedad Internacional de Nutrición Deportiva recomienda repartir la proteína de forma pareja cada 3 a 4 horas, en tomas de unos 0,25 g por kilo de peso o de 20 a 40 g, y considera suficiente para la mayoría de personas que entrenan entre 1,4 y 2,0 g por kilo al día ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Si tu desayuno es solo café y pan, te cuesta mucho más llegar a esa cifra con el almuerzo y la comida.
+Porque te ayuda a repartir la proteína del día. La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio recomienda repartir la proteína de forma pareja cada 3 a 4 horas a lo largo del día ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Si tu desayuno es solo café y pan, te cuesta mucho más llegar a tu proteína del día con el almuerzo y la comida. Cuánta te corresponde a ti depende de tu peso, tu entrenamiento y tu salud: defínelo con un nutricionista o un profesional de la salud.
 
 ## Cómo ajustarlo según tu objetivo
 

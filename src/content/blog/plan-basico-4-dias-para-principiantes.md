@@ -3,7 +3,7 @@ title: "Plan Básico de 4 Días para Principiantes en el Gimnasio"
 description: "Rutina semanal de 4 días diseñada para principiantes: split upper/lower basado en evidencia, ejercicios base con progresión real, y por qué entrenar 6 días a la semana es el peor error que puedes cometer al empezar."
 pubDate: 2026-05-26T00:00:08Z
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&h=630&fit=crop&q=80"
 category: "Ejercicios"
 tags:
@@ -134,7 +134,7 @@ La mayoría de principiantes quieren subir peso desde la primera semana. Error. 
 
 Para aprovechar los primeros meses de entrenamiento, cumple tres condiciones:
 
-1. **Proteína adecuada**: entre 1,4 y 2,0 g por kilo de peso al día es suficiente para la mayoría de personas que entrenan ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Si pesas 70 kg, son entre 98 y 140 g diarios. Revisa [cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/).
+1. **Proteína adecuada**: la posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio la expresa como un rango diario que se calcula según el peso corporal ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)); la cantidad que te corresponde la define un nutricionista o un profesional de la salud. Revisa [cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/).
 2. **Sobrecarga progresiva**: cada semana debes hacer algo más — más peso, más repeticiones, o mejor técnica. Si haces lo mismo por 3 meses, tu cuerpo se adapta y deja de cambiar.
 3. **Recuperación real**: dormir 7-9 horas, hidratación adecuada ([calcula cuánta agua necesitas](/cuanta-agua-tomar-si-entrenas/)), y no entrenar el mismo grupo muscular dos días seguidos.
 

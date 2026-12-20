@@ -3,7 +3,7 @@ title: "Proteína whey: cuándo y cómo tomarla"
 description: "Cuándo tomar la proteína whey: antes o después de entrenar, en el desayuno o en la tarde. Lo que más cuenta es la proteína total del día y repartirla cada 3 a 4 horas."
 pubDate: 2026-05-26T00:00:00Z
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "https://images.unsplash.com/photo-1594381898411-846e7d193883?w=1200&h=630&fit=crop&q=80"
 category: "Proteinas"
 tags:
@@ -22,11 +22,11 @@ wpSlug: "proteina-whey-cuando-tomarla"
 
 | Pregunta | Qué dice la posición de la Sociedad Internacional de Nutrición Deportiva |
 |---|---|
-| ¿Cuánta proteína al día? | Entre 1,4 y 2,0 g por kilo de peso al día es suficiente para la mayoría de personas que entrenan |
-| ¿Cuánta por toma? | Unos 0,25 g por kilo de peso, o entre 20 y 40 g |
 | ¿Cada cuánto? | Repartida de forma pareja, cada 3 a 4 horas |
 | ¿Antes o después de entrenar? | Probablemente cuestión de tolerancia; hay beneficios en los dos casos |
 | ¿Y antes de dormir? | 30 a 40 g de caseína unos 30 minutos antes de dormir aumentaron la síntesis de proteína durante la noche en los estudios revisados |
+
+La posición también expresa la proteína del día y la de cada toma como rangos que se calculan según el peso corporal. Cuánta te corresponde a ti depende de tu peso, tu entrenamiento y tu salud: defínelo con un nutricionista o un profesional de la salud.
 
 ## ¿Cuál es el mejor momento para tomar whey?
 
@@ -52,14 +52,14 @@ Aquí los estudios usaron caseína, una proteína de digestión más lenta. En l
 
 ![Hombre sostiene un shaker con un batido](https://images.pexels.com/photos/4378523/pexels-photo-4378523.jpeg?auto=compress&cs=tinysrgb&w=800)
 
-## Cómo calcular cuánta whey necesitas
+## Cómo saber cuánta whey usar
 
-1. **Calcula tu meta diaria.** Para una persona de 70 kg, entre 1,4 y 2,0 g por kilo son entre 98 y 140 g al día.
+1. **Ten clara tu proteína del día.** La cifra que te corresponde la define un nutricionista o un profesional de la salud, según tu peso, tu entrenamiento y tu salud.
 2. **Suma la proteína de tu comida.** Huevos, pollo, carne, pescado, lácteos y legumbres; la etiqueta o una tabla de alimentos te da los gramos.
-3. **Usa la whey para lo que falte.** Si con la comida llegas a 90 g y tu meta es 120 g, te faltan 30 g: más o menos una porción de whey, según la etiqueta de tu producto.
-4. **Repártela.** Mejor varias tomas de 20 a 40 g en el día que una sola muy grande.
+3. **Usa la whey para lo que falte.** La etiqueta de tu producto dice cuánta proteína trae cada porción.
+4. **Repártela.** La misma posición recomienda repartir la proteína en varias tomas a lo largo del día, cada 3 a 4 horas.
 
-Si tienes una condición de salud, la meta de proteína la define un profesional.
+Si tienes una condición de salud, consulta con un profesional antes de usar proteína en polvo.
 
 ## Cómo tomarla
 

@@ -3,7 +3,7 @@ title: "Cómo Romper un Estancamiento en el Gym — Guía de 5 Pasos"
 description: "¿Llevas semanas sin progresar en el gym? Aprende a diagnosticar el problema y ajusta las 5 variables clave para volver a ver resultados reales."
 pubDate: 2026-05-26T00:00:09Z
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=1200&h=630&fit=crop&q=80"
 category: "Tips"
 tags:
@@ -49,7 +49,7 @@ Antes de cambiar de rutina, revisa lo básico: si estás comiendo suficiente, si
 Antes de tocar un solo ejercicio, revisa estas variables en orden:
 
 1. **Progresión de cargas** — ¿Estás registrando cuánto levantas? Si no tienes números, no sabes si progresas o no. Registra pesos y repeticiones en cada sesión.
-2. **Proteína diaria** — ¿Llegas a tu proteína del día? Para la mayoría de personas que entrenan, entre 1,4 y 2,0 g por kilo de peso al día es suficiente; si pesas 75 kg y comes 80 g al día, estás por debajo. Revisa [qué función cumplen los macronutrientes](/que-funcion-cumplen-los-macronutrientes/) para entender las bases.
+2. **Proteína diaria** — ¿Comes proteína en cada comida principal y llegas a tu referencia del día? La cantidad depende de tu peso, tu entrenamiento y tu salud; si no tienes una referencia, pídesela a un nutricionista o a un profesional de la salud. Revisa [qué función cumplen los macronutrientes](/que-funcion-cumplen-los-macronutrientes/) para entender las bases.
 3. **Volumen semanal** — ¿Cuántas series por grupo muscular haces? El rango efectivo es 10-20 series por grupo por semana. Menos de eso puede ser insuficiente; más puede ser excesivo si no te recuperas.
 4. **Sueño** — ¿Duermes 7+ horas? La hormona del crecimiento se libera en las fases profundas del sueño. Sin sueño, no hay recuperación.
 5. **Hidratación y estrés** — El estrés crónico eleva el cortisol, que interfiere directamente con la síntesis proteica y la recuperación.
@@ -62,7 +62,7 @@ Lo que muchas personas llaman sobreentrenamiento suele ser **poca recuperación*
 
 ### Revisa tu proteína
 
-- La posición de la Sociedad Internacional de Nutrición Deportiva considera suficiente, para la mayoría de personas que entrenan, entre 1,4 y 2,0 g de proteína por kilo de peso al día ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Para 70 kg son entre 98 y 140 g.
+- La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio expresa la proteína del día como un rango que se calcula según el peso corporal ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Cuánta te corresponde a ti lo define un nutricionista o un profesional de la salud.
 - Revisa si llegas a tu meta de proteína todos los días, no solo 3 o 4 días de la semana.
 
 ## Método de ajuste: una variable por semana

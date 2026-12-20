@@ -3,7 +3,7 @@ title: "Proteína de soya vs. proteína de suero (whey): diferencias y cuál ele
 description: "Proteína de soya o whey: las dos son completas. La de suero tiene ventaja en la síntesis de proteína después de entrenar; la de soya no lleva leche. Cuál elegir según tu caso."
 pubDate: 2021-05-29
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2021/05/331.jpg"
 category: "Proteínas Limpias"
 tags:
@@ -38,7 +38,7 @@ wpId: 356
 - **Si eres vegano o no tomas leche:** la soya es una proteína completa. También hay mezclas con guisante y arroz; lee [proteína vegana: qué es y para qué sirve](/proteina-vegana-todo-lo-que-no-sabias/).
 - **Si tienes alergia a la soya o a la proteína de la leche:** evita la que corresponda y revisa siempre los alérgenos de la etiqueta.
 
-En los dos casos, lo que más cuenta es llegar a tu proteína del día. Para la mayoría de personas que entrenan, la misma posición considera suficiente entre 1,4 y 2,0 g de proteína por kilo de peso al día.
+En los dos casos, lo que más cuenta es llegar a tu proteína del día. La misma posición la expresa como un rango que se calcula según el peso corporal; la cantidad que te corresponde la define un nutricionista o un profesional de la salud.
 
 ## Qué revisar en la etiqueta
 

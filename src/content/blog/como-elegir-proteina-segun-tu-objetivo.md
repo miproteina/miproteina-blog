@@ -3,7 +3,7 @@ title: "Cómo elegir proteína según tu objetivo: guía paso a paso"
 description: "Cómo escoger una buena proteína en polvo: define tu objetivo, revisa si toleras la lactosa, compara concentrada, aislada y vegetal, y aprende a leer la etiqueta."
 pubDate: 2026-05-26T00:00:07Z
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1200&h=630&fit=crop&q=80"
 category: "Proteinas"
 tags:
@@ -53,7 +53,7 @@ Las diferencias exactas de proteína, lactosa y grasa por porción las explicamo
 
 ## ¿Cuánta proteína necesitas?
 
-La posición de la Sociedad Internacional de Nutrición Deportiva considera suficiente, para la mayoría de personas que entrenan, entre **1,4 y 2,0 g de proteína por kilo de peso al día**, repartidos en varias comidas ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Para una persona de 70 kg son entre 98 y 140 g al día. La mayor parte debería venir de la comida (pollo, huevos, lácteos, pescado, carne, legumbres); la proteína en polvo completa lo que falte. Si tienes una condición de salud, la cifra la define un profesional.
+La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio expresa la proteína del día como un rango que se calcula según el peso corporal, repartido en varias comidas ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Cuánta te corresponde a ti depende de tu peso, tu entrenamiento y tu salud: defínelo con un nutricionista o un profesional de la salud. La mayor parte debería venir de la comida (pollo, huevos, lácteos, pescado, carne, legumbres); la proteína en polvo completa lo que falte.
 
 ## Paso 4: lee la etiqueta en 30 segundos
 

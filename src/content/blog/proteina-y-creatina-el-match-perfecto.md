@@ -3,7 +3,7 @@ title: "Proteína y creatina: ¿se pueden tomar juntas?"
 description: "Sí, la proteína y la creatina se pueden tomar juntas, incluso en el mismo batido. Qué hace cada una, cómo combinarlas y qué dice la evidencia."
 pubDate: 2025-01-14
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2025/01/101167-1.jpg"
 category: "Creatina"
 tags:
@@ -26,7 +26,7 @@ wpId: 1517
 |---|---|---|
 | Qué es | Proteína de suero, caseína, soya u otras fuentes | Un compuesto que el cuerpo fabrica y que está en la carne y el pescado |
 | Para qué se toma | Completar la proteína del día | Llenar las reservas de creatina del músculo, que se usan en esfuerzos cortos e intensos |
-| Cuánto | Lo que te falte para llegar a tu meta diaria; para la mayoría de personas que entrenan, entre 1,4 y 2,0 g por kilo de peso al día en total | 3 a 5 g al día |
+| Cuánto | Lo que te falte para llegar a tu proteína del día, que depende de tu peso, tu entrenamiento y tu salud | La porción de la etiqueta; la posición sobre la creatina describe tomas de 3 a 5 g al día |
 | Cuándo | Repartida en el día; el momento exacto importa poco | Todos los días, a la hora que no se te olvide |
 | Fuente | [Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8) | [Kreider et al., 2017](https://doi.org/10.1186/s12970-017-0173-z) |
 
@@ -38,14 +38,14 @@ La proteína aporta los aminoácidos con los que el cuerpo construye y repara su
 
 ## ¿Qué hace la creatina?
 
-En el músculo, la creatina se guarda en forma de fosfocreatina, que el cuerpo usa para regenerar rápidamente energía (ATP) en esfuerzos cortos e intensos, como una serie de pesas o un sprint. Con 3 a 5 g al día, las reservas se llenan en unas 3 a 4 semanas; con una fase de carga, en unos 5 a 7 días. Lo explicamos en [fase de carga de creatina: ¿sí o no?](/creatina-carga-si-o-no/).
+En el músculo, la creatina se guarda en forma de fosfocreatina, que el cuerpo usa para regenerar rápidamente energía (ATP) en esfuerzos cortos e intensos, como una serie de pesas o un sprint. Según la posición de la Sociedad Internacional de Nutrición Deportiva sobre la creatina, con 3 a 5 g al día las reservas se llenan en unas 3 a 4 semanas, y con una fase de carga, en unos 5 a 7 días ([Kreider et al., 2017](https://doi.org/10.1186/s12970-017-0173-z)). Lo explicamos en [fase de carga de creatina: ¿sí o no?](/creatina-carga-si-o-no/).
 
 <img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1520" src="https://cdn.miproteina.com.co/blog/2024/05/Miproteina-matccreatina-2.jpg" alt="Ilustración de un envase de creatina rodeado de polvo blanco" width="1500" height="847" />
 
 ## Cómo tomarlas juntas
 
 1. **Prepara tu batido de proteína** como indica la etiqueta.
-2. **Agrega la porción de creatina** (normalmente 3 a 5 g) y mezcla bien.
+2. **Agrega la porción de creatina** que indica su etiqueta y mezcla bien.
 3. **Tómalo cuando te quede fácil**: después de entrenar, con el desayuno o como merienda.
 4. **Los días que no tomes batido**, toma la creatina igual con agua o con una comida.
 
