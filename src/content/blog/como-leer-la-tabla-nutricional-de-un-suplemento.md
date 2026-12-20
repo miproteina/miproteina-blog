@@ -86,14 +86,14 @@ Por último, comprueba el registro sanitario, el lote y la fecha de vencimiento.
 
 ## Ejemplo con una etiqueta de la tienda
 
-Abre la [etiqueta oficial de ISO 100 Gourmet Vanilla de 5 lb, de Dymatize](https://api.ods.od.nih.gov/dsld/s3/pdf/302414.pdf), registrada en la base de etiquetas de suplementos de los Institutos Nacionales de Salud de Estados Unidos (DSLD) y consultada el 12-dic-2026. Es la versión de Estados Unidos, en inglés, con el mismo código de barras que esa presentación en la [ficha de la tienda](https://miproteina.com.co/dymatize/iso-100/). Recorre los pasos sobre ella:
+Abre la [etiqueta oficial de Syntha-6 Vanilla Ice Cream de 5 lb, de BSN](https://www.gobsn.com/cdn/shop/files/SYNTHA-6_48sv_VanillaIceCream.jpg), la imagen que publica el fabricante, consultada el 20-dic-2026. Es la versión de Estados Unidos, en inglés, con el mismo código de barras que esa presentación en la [ficha de la tienda](https://miproteina.com.co/bsn/syntha-6/). Recorre los pasos sobre ella:
 
 1. **El recuadro:** es «Nutrition Facts», el de los alimentos en Estados Unidos.
-2. **La porción:** justo debajo del título del recuadro dice «Serving size 1 Scoop (30g)» y, en la línea de encima, unos 76 servicios por envase («About 76 servings per container»).
-3. **La cantidad por porción:** 110 calorías y 25 g de proteína por cada 30 g de polvo. Con el cálculo del paso 2: 25 ÷ 30 × 100 = 83 % de proteína en el producto terminado.
-4. **El % del valor diario:** en la línea de la proteína dice 50 %. En este recuadro de alimentos sí aparece.
-5. **La lista de ingredientes:** debajo del recuadro. Los dos primeros son «hydrolyzed whey protein isolate» y «whey protein isolate»; luego vienen, en menos del 2 %, saborizantes, sal, lecitina de soya y endulzantes (sucralosa y glucósidos de esteviol).
-6. **Las advertencias de alérgenos:** «Contains: milk and soy».
+2. **La porción:** justo debajo del título del recuadro dice «48 servings per container» y, en la línea siguiente, «Serving size 47g (About 1 Scoop)»: 48 servicios de 47 g, más o menos un scoop cada uno.
+3. **La cantidad por porción:** 190 calorías y 22 g de proteína por cada 47 g de polvo. Con el cálculo del paso 2: 22 ÷ 47 × 100 = 47 % de proteína en el producto terminado. Es una cifra más baja que la del ejemplo del paso 2 porque esa porción también trae carbohidratos (15 g) y grasa (5 g).
+4. **El % del valor diario:** en la línea de la proteína dice 44 %. En este recuadro de alimentos sí aparece.
+5. **La lista de ingredientes:** a la derecha del recuadro. Empieza por una mezcla de proteínas de leche («Protein Matrix») que nombra seis: concentrado de suero, caseinato de calcio, concentrado de suero hidrolizado, aislado de suero, caseína micelar y aislado de proteína de leche. Después vienen, entre otros, polidextrosa, un «creamer» con aceite de girasol, saborizantes, maltodextrina y, al final, los endulzantes (sucralosa y acesulfame de potasio).
+6. **Las advertencias de alérgenos:** «Contains: Milk and Soy».
 
 Los datos de otro sabor o tamaño pueden ser distintos: por eso, revisa siempre la etiqueta del envase que compras.
 
@@ -101,6 +101,4 @@ Los datos de otro sabor o tamaño pueden ser distintos: por eso, revisa siempre 
 
 - [Creatina monohidratada o micronizada: qué cambia realmente](/creatina-monohidratada-y-micronizada-diferencias/)
 
-Puedes [ver las proteínas de la tienda](https://miproteina.com.co/proteinas/) y comparar sus etiquetas con estos pasos.
-
-*Fuentes: Decreto 3249 de 2006, art. 21 y 22 (compilación del INVIMA, con las modificaciones del Decreto 3863 de 2008); guía de etiquetado de suplementos dietarios de la agencia estadounidense de alimentos, capítulo IV, consultada el 12-dic-2026; etiqueta oficial de ISO 100 Gourmet Vanilla 5 lb en la base DSLD (registro 302414), consultada el 12-dic-2026.*
+*Fuentes: Decreto 3249 de 2006, art. 21 y 22 (compilación del INVIMA, con las modificaciones del Decreto 3863 de 2008); guía de etiquetado de suplementos dietarios de la agencia estadounidense de alimentos, capítulo IV, consultada el 12-dic-2026; etiqueta oficial de Syntha-6 Vanilla Ice Cream 5 lb publicada por BSN, consultada el 20-dic-2026.*

@@ -23,7 +23,7 @@ Con eso puedes saber cuánto te dura un envase y comparar presentaciones de 2, 5
 
 En los suplementos de Estados Unidos, el tamaño de la porción es la cantidad máxima que la etiqueta recomienda por toma. Si la etiqueta no recomienda nada, es una unidad: una cápsula, un sobre o una cucharadita ([guía de etiquetado de la agencia estadounidense de alimentos, cap. IV](https://www.fda.gov/food/dietary-supplements-guidance-documents-regulatory-information/dietary-supplement-labeling-guide-chapter-iv-nutrition-labeling)).
 
-Un ejemplo para ubicarlas: en la [etiqueta oficial de ISO 100 Gourmet Vanilla de 5 lb](https://api.ods.od.nih.gov/dsld/s3/pdf/302414.pdf) (registrada en la base DSLD de los Institutos Nacionales de Salud de Estados Unidos, consultada el 12-dic-2026), mira la parte de arriba del recuadro «Nutrition Facts», justo debajo del título. Ahí dice que trae unos 76 servicios por envase («About 76 servings per container») y que la porción es 1 scoop de 30 g («Serving size 1 Scoop (30g)»). Todas las cantidades de ese recuadro son por esos 30 g.
+Un ejemplo para ubicarlas: en la [etiqueta oficial de Syntha-6 Vanilla Ice Cream de 5 lb, de BSN](https://www.gobsn.com/cdn/shop/files/SYNTHA-6_48sv_VanillaIceCream.jpg) (imagen publicada por el fabricante, consultada el 20-dic-2026), mira la parte de arriba del recuadro «Nutrition Facts», justo debajo del título. Ahí dice que trae 48 servicios por envase («48 servings per container») y que la porción es de 47 g, más o menos un scoop («Serving size 47g (About 1 Scoop)»). Todas las cantidades de ese recuadro son por esos 47 g.
 
 ## De libras a gramos
 
@@ -74,21 +74,20 @@ Así puedes comparar una presentación de 2 lb con una de 5 lb, o dos marcas con
 
 ## Servicios de algunos productos de la tienda
 
-Estos datos salen de la etiqueta oficial de cada presentación, con el mismo código de barras que la de la tienda: la del fabricante, la registrada en la base DSLD o la etiqueta completa que publica Vitacost. Los servicios se copian tal como los declara la etiqueta; no los calculamos.
+Estos datos salen de la etiqueta oficial de cada presentación, con el mismo código de barras que la de la tienda: la imagen de la etiqueta que publica el fabricante o su ficha de producto. Los servicios se copian tal como los declara la etiqueta; no los calculamos.
 
-| Producto | Presentación y sabor | Porción | Servicios declarados | Etiqueta oficial consultada el 12-dic-2026 |
+| Producto | Presentación y sabor | Porción | Servicios declarados | Etiqueta oficial consultada |
 |---|---|---|---|---|
-| [ISO 100, Dymatize](https://miproteina.com.co/dymatize/iso-100/) | 3 lb, Gourmet Vanilla | 30 g | 45 | [DSLD 302413](https://api.ods.od.nih.gov/dsld/s3/pdf/302413.pdf) |
-| [ISO 100, Dymatize](https://miproteina.com.co/dymatize/iso-100/) | 5 lb, Gourmet Vanilla | 30 g | 76 | [DSLD 302414](https://api.ods.od.nih.gov/dsld/s3/pdf/302414.pdf) |
-| [ISO 100, Dymatize](https://miproteina.com.co/dymatize/iso-100/) | 5 lb, Fudge Brownie | 33 g | 70 | [DSLD 302404](https://api.ods.od.nih.gov/dsld/s3/pdf/302404.pdf) |
-| [Amino X, BSN](https://miproteina.com.co/bsn/amino-x/) | 70 servicios, Fruit Punch | 14,5 g (1 scoop, aprox.) | 70 | [gobsn.com](https://www.gobsn.com/products/amino-x-bcaa) |
-| [Amino Energy, Optimum Nutrition](https://miproteina.com.co/optimun-nutrition/amino-energy/) | 30 servicios, Fruit Fusion | 9 g (2 scoops, aprox.) | 30 | [optimumnutrition.com](https://www.optimumnutrition.com/en-us/products/essential-amino-energy-pre-workout-powder) y [DSLD 240083](https://api.ods.od.nih.gov/dsld/s3/pdf/240083.pdf) |
-| [Platinum Creatine, MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) | 100 cápsulas | 2 cápsulas | 50 | [Vitacost](https://www.vitacost.com/products/muscletech-platinum-100-creatine-monohydrate-100-veggie-capsules-1-25-g-per-capsule-123248) |
+| [Syntha-6, BSN](https://miproteina.com.co/bsn/syntha-6/) | 5 lb, Vanilla Ice Cream | 47 g (1 scoop, aprox.) | 48 | [gobsn.com](https://www.gobsn.com/cdn/shop/files/SYNTHA-6_48sv_VanillaIceCream.jpg), 20-dic-2026 |
+| [Cell-Tech Creactor, MuscleTech](https://miproteina.com.co/muscletech/celltech-creactor/) | 120 servicios, sin sabor | 2 g (1 scoop) | 120, aprox. | [muscletech.com](https://www.muscletech.com/products/cell-tech-creatine-hcl), 20-dic-2026 |
+| [Cell-Tech Creactor, MuscleTech](https://miproteina.com.co/muscletech/celltech-creactor/) | 120 servicios, Fruit Punch | 2,3 g (1 scoop) | 120, aprox. | [muscletech.com](https://www.muscletech.com/products/cell-tech-creatine-hcl), 20-dic-2026 |
+| [Creatine Chews, MuscleTech](https://miproteina.com.co/muscletech/creatine-chews/) | 90 tabletas, Citrus | 3 tabletas masticables | 30 | [muscletech.com](https://www.muscletech.com/products/creatine-chews), 20-dic-2026 |
+| [Platinum Creatine, MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) | 100 cápsulas | 2 cápsulas | 50 | [muscletech.com](https://www.muscletech.com/products/platinum-100-creatine-capsules), 20-dic-2026 |
 
 Dos cosas que muestra la tabla:
 
-- **El mismo producto y el mismo tamaño pueden traer servicios distintos según el sabor.** ISO 100 de 5 lb declara 76 servicios de 30 g en Gourmet Vanilla y 70 de 33 g en Fudge Brownie.
-- **Un servicio no siempre es un scoop.** En Amino Energy la porción son dos scoops, y en Platinum Creatine en cápsulas son dos cápsulas.
+- **El mismo producto y el mismo tamaño pueden traer porciones distintas según el sabor.** Cell-Tech Creactor declara un scoop de 2 g sin sabor y de 2,3 g en Fruit Punch, con unos 120 servicios en los dos casos.
+- **Un servicio no siempre es un scoop.** En Creatine Chews la porción son tres tabletas masticables, y en Platinum Creatine en cápsulas son dos cápsulas.
 
 ## Preguntas frecuentes
 
@@ -106,6 +105,4 @@ Sí. «Servicio» viene de la palabra inglesa «serving»; en las tablas en espa
 - [Cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/)
 - [Creatina monohidratada o micronizada: qué cambia realmente](/creatina-monohidratada-y-micronizada-diferencias/)
 
-En la tienda puedes [ver las proteínas](https://miproteina.com.co/proteinas/), [ver los aminoácidos](https://miproteina.com.co/aminoacidos/) o [ver los ganadores de masa](https://miproteina.com.co/ganadores-de-masa-gainers/).
-
-*Fuentes: Decreto 3249 de 2006 (compilación del INVIMA); guía de etiquetado de suplementos dietarios de la agencia estadounidense de alimentos, capítulo IV; definición internacional de la libra (453,59237 g); etiquetas oficiales de los productos (fabricantes, base DSLD de los Institutos Nacionales de Salud de Estados Unidos y Vitacost), consultadas el 12-dic-2026.*
+*Fuentes: Decreto 3249 de 2006 (compilación del INVIMA); guía de etiquetado de suplementos dietarios de la agencia estadounidense de alimentos, capítulo IV; definición internacional de la libra (453,59237 g); etiquetas oficiales de los productos publicadas por sus fabricantes (BSN y MuscleTech), consultadas el 20-dic-2026.*
