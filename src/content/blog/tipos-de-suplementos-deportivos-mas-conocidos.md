@@ -1,11 +1,11 @@
 ---
-title: "Suplementos deportivos: cuáles son los más conocidos y para qué se usan"
-description: "Los suplementos deportivos más conocidos para el gimnasio: proteína en polvo, creatina, aminoácidos, pre-entrenos, ganadores de peso y multivitamínicos. Qué es cada uno y qué revisar."
+title: "Tipos de suplementos deportivos: guía para empezar bien"
+description: "Proteína, creatina, aminoácidos, ganadores y pre-entrenos: qué es cada suplemento deportivo, para quién se usa y qué mirar en la etiqueta."
 pubDate: 2024-03-23
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2024/03/Proyecto-nuevo-3.jpg"
-category: "Cuidado muscular"
+category: "Suplementos"
 tags:
   - "Creatina Monohidratada"
   - "Pre workout"
@@ -14,51 +14,128 @@ tags:
 author: "jhosmery"
 wpSlug: "tipos-de-suplementos-deportivos-mas-conocidos"
 wpId: 1125
+enCorto:
+  - "Los principales tipos son la proteína en polvo, la creatina, los aminoácidos, los ganadores de masa y los pre-entrenos."
+  - "Cada uno cumple una función distinta y ninguno reemplaza la alimentación."
+  - "Si estás empezando, ordena primero tu comida y tu rutina; después elige uno solo, según tu objetivo."
+  - "En cualquier tienda o droguería, revisa el sticker en español con registro sanitario, lote y vencimiento."
+productos:
+  - nombre: "Syntha-6, BSN"
+    ruta: "/bsn/syntha-6/"
+    nota: "Proteína de suero y caseína, en polvo"
+  - nombre: "Platinum Creatine, MuscleTech"
+    ruta: "/muscletech/platinum-creatine/"
+    nota: "Creatina monohidratada micronizada, en polvo o en cápsulas"
+  - nombre: "Hidratos de carbono"
+    ruta: "/hidratos-de-carbono/"
+fuentes:
+  - titulo: "Decreto 3249 de 2006 (suplementos dietarios), artículos 2 y 21"
+    url: "https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm"
+    editor: "INVIMA, normograma"
+    consultado: 2026-12-20
+  - titulo: "Consulta de registros sanitarios"
+    url: "https://www.invima.gov.co/consulta-registros-sanitarios"
+    editor: "INVIMA"
+    consultado: 2026-12-20
+  - titulo: "International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine (Kreider et al., 2017)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/"
+    editor: "Journal of the International Society of Sports Nutrition 14:18"
+    consultado: 2026-12-20
+  - titulo: "Aminoácidos"
+    url: "https://medlineplus.gov/spanish/ency/article/002222.htm"
+    editor: "MedlinePlus, Biblioteca Nacional de Medicina de EE. UU."
+    consultado: 2026-12-20
 ---
 
-Los suplementos deportivos más conocidos en el gimnasio son la **proteína en polvo**, la **creatina**, los **aminoácidos** (como los BCAA), los **pre-entrenos**, los **ganadores de peso** y los **multivitamínicos**. Ninguno reemplaza la comida: sirven para completar lo que ya comes cuando te cuesta llegar a lo que necesitas. Si estás empezando, lo primero es tener una alimentación con suficiente proteína y un plan de entrenamiento; después decides si algún suplemento te facilita las cosas.
+Los principales tipos de suplementos deportivos son la proteína en polvo, la creatina, los aminoácidos, los ganadores de masa y los pre-entrenos; cada uno cumple una función distinta y ninguno reemplaza la alimentación. Si estás empezando, lo razonable es revisar primero tu alimentación y tu rutina, y luego elegir uno solo según tu objetivo, leyendo bien la etiqueta.
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1423" src="https://cdn.miproteina.com.co/blog/2024/03/Proyecto-nuevo-2.jpg" alt="" width="1280" height="720" />
+Quien empieza en el gimnasio suele preguntar qué suplementos debe tomar, y muchas veces sale con tres o cuatro a la vez. Así es difícil saber cuál te sirve y cuál te cae mal. Abajo tienes qué es cada tipo, qué mirar en su etiqueta y dónde leer más.
 
-## Los suplementos deportivos más conocidos, en una tabla
+## Los suplementos deportivos, en una tabla
 
-| Suplemento | Qué es | Para qué lo usa la gente | Más información |
-|---|---|---|---|
-| Proteína en polvo | Proteína de suero (whey), caseína, soya, guisante u otras fuentes, en polvo | Completar la proteína del día de forma práctica | [Cómo elegir proteína](/como-elegir-proteina-segun-tu-objetivo/) |
-| Creatina | Compuesto que el cuerpo fabrica y que está en la carne y el pescado; la forma más estudiada es la monohidratada | Entrenamientos de fuerza y de esfuerzos cortos e intensos | [Monohidratada o micronizada](/creatina-monohidratada-y-micronizada-diferencias/) |
-| Aminoácidos y BCAA | Componentes de las proteínas, sueltos o en mezclas | Tomar aminoácidos durante o alrededor del entrenamiento | [Qué son los aminoácidos](/por-que-son-tan-impresionantes-los-aminoacidos/) |
-| Pre-entreno | Mezcla con cafeína y otros ingredientes | Energía y concentración antes de entrenar | [Pre-entreno: qué es](/pre-entrenos-mas-rendimiento-mas-fuerza/) |
-| Ganador de peso (gainer) | Mezcla de carbohidratos y proteína con muchas calorías por porción | Sumar calorías a quien le cuesta comer más | [Superávit calórico](/superavit-calorico-todo-lo-que-debes-saber/) |
-| Multivitamínico | Vitaminas y minerales en una sola porción | Completar una alimentación poco variada | [Qué son los macronutrientes](/que-funcion-cumplen-los-macronutrientes/) |
+| Suplemento | Qué es | Para quién se usa con más frecuencia | Qué mirar en la etiqueta | Guía del blog |
+|---|---|---|---|---|
+| Proteína en polvo | Proteína de suero (whey), caseína, soya, guisante u otras fuentes, en polvo | Quien quiere completar la proteína del día de forma práctica | Proteína por porción, tamaño de la porción, azúcares | [Aislada o concentrada](/aislada-o-concentrada-elige-tu-proteina/) |
+| Creatina | Compuesto que el cuerpo fabrica y que está en la carne y el pescado; la forma más estudiada es la monohidratada | Quien entrena con regularidad | Forma de creatina, gramos por servicio, servicios del envase | [Creatina monohidratada](/creatina-monohidrato-pureza/) |
+| Aminoácidos (BCAA y EAA) | Las piezas que forman las proteínas, sueltas o en mezclas | Quien quiere tomar aminoácidos alrededor del entrenamiento | Cantidad de cada aminoácido o solo el total de la mezcla; cafeína | — |
+| Ganador de masa (gainer) | Mezcla de carbohidratos y proteína con muchas calorías por porción | Quien busca un batido con muchas más calorías por porción que una proteína en polvo | Calorías, carbohidratos y proteína por porción; tamaño de la porción | [Superávit calórico](/superavit-calorico-todo-lo-que-debes-saber/) |
+| Pre-entreno | Mezcla que muchas veces lleva cafeína y otros ingredientes | Quien entrena y quiere tomar algo antes de la sesión | Miligramos de cafeína por porción, advertencias | [Pre-entreno: qué es](/pre-entrenos-mas-rendimiento-mas-fuerza/) |
+| Multivitamínico | Vitaminas y minerales en una sola porción | Quien quiere un complemento; no reemplaza una alimentación variada | Cantidad de cada vitamina y mineral, y su porcentaje del valor diario | — |
 
 ## Proteína en polvo
 
-Es la forma más práctica de sumar proteína. La Sociedad Internacional de Nutrición Deportiva considera suficiente para la mayoría de personas que entrenan entre 1,4 y 2,0 g de proteína por kilo de peso al día ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)); si llegas a esa cantidad con comida, la proteína en polvo es opcional. Hay de suero (concentrada, aislada, hidrolizada), caseína y vegetal. Lee [proteína aislada, concentrada e hidrolizada](/aislada-o-concentrada-elige-tu-proteina/) para entender la etiqueta. En la tienda: [proteínas](https://miproteina.com.co/proteinas/) y [proteína vegetal](https://miproteina.com.co/proteina-vegetal/).
+Es una forma práctica de sumar proteína en un batido. Si con la comida ya llegas a la proteína que necesitas, la proteína en polvo es opcional.
+
+Hay de suero (concentrada, aislada e hidrolizada), caseína, vegetal e hipercalórica. Las diferencias entre los tipos de proteína de suero, y cómo leerlas en la etiqueta, están en [proteína aislada, concentrada e hidrolizada](/aislada-o-concentrada-elige-tu-proteina/).
 
 ## Creatina
 
-La creatina monohidratada es la forma más estudiada, según la posición de la Sociedad Internacional de Nutrición Deportiva ([Kreider et al., 2017](https://doi.org/10.1186/s12970-017-0173-z)). Se toma a diario, siguiendo el modo de uso de la etiqueta. Si dudas sobre cómo empezar, lee [fase de carga de creatina: ¿sí o no?](/creatina-carga-si-o-no/). En la tienda: [creatinas](https://miproteina.com.co/creatinas/).
+Es un compuesto que el cuerpo fabrica y que también llega con la carne y el pescado. La forma más estudiada es la monohidratada, según la posición de la Sociedad Internacional de Nutrición Deportiva (ISSN) ([Kreider et al., 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/)). Se vende en polvo, en cápsulas y en tabletas masticables, con o sin sabor, y lo que más cambia entre presentaciones es cuántos gramos de creatina trae cada servicio.
 
-## Aminoácidos y BCAA
+Cómo compararlas por etiqueta está en [creatina monohidratada: qué es, de dónde sale y cómo compararla](/creatina-monohidrato-pureza/).
 
-Los BCAA son tres aminoácidos: leucina, isoleucina y valina. Si ya comes suficiente proteína, también los estás recibiendo de la comida. En la tienda: [aminoácidos](https://miproteina.com.co/aminoacidos/) y [BCAA](https://miproteina.com.co/bcaas/).
+## Aminoácidos (BCAA y EAA)
 
-## Pre-entrenos
+Los aminoácidos son las piezas que forman las proteínas. Nueve son esenciales: el cuerpo no los produce y tienen que llegar con la comida ([MedlinePlus](https://medlineplus.gov/spanish/ency/article/002222.htm)). Los BCAA son tres de esos nueve: leucina, isoleucina y valina. Los EAA son los nueve esenciales.
 
-Casi todos llevan cafeína. Antes de tomar uno, revisa cuántos miligramos trae la porción y súmalos al café y a otras bebidas del día; lo explicamos en [cafeína en suplementos deportivos](/cafeina-en-suplementos-deportivos/). En la tienda: [pre-entrenos](https://miproteina.com.co/pre-entrenos/).
+Si comes suficiente proteína, también estás recibiendo esos aminoácidos con la comida. En la etiqueta, fíjate si el producto declara la cantidad de cada aminoácido o solo el peso total de una mezcla, y si trae cafeína.
 
-## Ganadores de peso
+## Ganadores de masa
 
-Son útiles para quien no logra comer lo suficiente para subir de peso. Si ya comes de más, no los necesitas. En la tienda: [ganadores de masa (gainers)](https://miproteina.com.co/ganadores-de-masa-gainers/).
+Son mezclas de carbohidratos y proteína con muchas calorías por porción. No reemplazan la comida. Las porciones suelen ser grandes, así que en la etiqueta compara las calorías, los carbohidratos y la proteína por porción, cuánto pesa la porción y cuántas porciones trae el envase. Si tienes dudas sobre cuántas calorías necesitas, consúltalo con un nutricionista.
 
-## Multivitamínicos
+El contexto de calorías está en [superávit calórico](/superavit-calorico-todo-lo-que-debes-saber/).
 
-Las vitaminas y los minerales vienen primero de frutas, verduras, granos, lácteos, carnes y legumbres. Un multivitamínico puede completar una alimentación poco variada; no compensa una mala alimentación. En la tienda: [multivitamínicos](https://miproteina.com.co/multivitaminicos/).
+## Pre-entrenos y cafeína
 
-## Antes de comprar cualquier suplemento
+Son mezclas que se toman antes de entrenar y que muchas veces llevan cafeína. Antes de tomar uno, revisa cuántos miligramos de cafeína trae la porción y súmalos al café, el té y las bebidas energéticas del día; lo explicamos en [cafeína en suplementos deportivos](/cafeina-en-suplementos-deportivos/). La guía completa está en [pre-entreno: qué es y qué contiene](/pre-entrenos-mas-rendimiento-mas-fuerza/).
 
-- Revisa la etiqueta: porción, número de porciones, ingredientes, alérgenos y modo de uso.
-- Comprueba el registro sanitario, el lote y la fecha de vencimiento. Más en [cómo saber si un suplemento es original](/como-saber-si-mi-producto-importado-es-autentico/).
-- Si tienes una condición de salud, estás en embarazo o tomas medicamentos, consulta con un profesional antes.
+## Multivitamínicos e hidratos de carbono
 
-*Fuentes: Jäger R et al. ISSN Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Kreider RB et al. ISSN position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18. Consultadas el 13-dic-2026. Se quitó de la versión anterior el omega-3 con afirmaciones de salud sin fuente.*
+Las vitaminas y los minerales vienen primero de frutas, verduras, granos, lácteos, carnes y legumbres; un multivitamínico no reemplaza una alimentación variada. Si te interesa uno, compara en la etiqueta la cantidad de cada vitamina y mineral y su porcentaje del valor diario. Los hidratos de carbono en polvo aportan carbohidratos en una porción medida, que se lee en su etiqueta; en la tienda puedes [ver hidratos de carbono](https://miproteina.com.co/hidratos-de-carbono/).
+
+## Si estás empezando: ¿qué mirar antes de comprar tu primer suplemento?
+
+1. Primero tu alimentación y tu rutina. Si todavía no tienes una rutina fija, empieza por ahí; una opción es el [plan básico de 4 días para principiantes](/plan-basico-4-dias-para-principiantes/).
+2. Un objetivo concreto. Completar la proteína del día y tomar creatina son objetivos distintos, y cada uno lleva a un tipo de suplemento.
+3. Uno a la vez. Si empiezas con uno, sabes cómo te cae y si lo estás usando de verdad.
+4. La etiqueta completa: porción, porciones por envase, ingredientes, alérgenos, modo de uso y advertencias.
+5. Tu salud. Si tienes una condición médica, tomas medicamentos o estás en embarazo o lactancia, consulta con un profesional antes de tomar cualquier suplemento.
+
+Los tropiezos más frecuentes del primer mes están en [errores comunes al empezar el gimnasio](/errores-comunes-al-empezar-gimnasio/), y si lo que falta son las ganas, en [tips de motivación para hacer ejercicio](/tips-de-motivacion-para-hacer-ejercicio/).
+
+## ¿Cómo saber si un suplemento tiene registro y es original?
+
+En Colombia, el Decreto 3249 de 2006 define el suplemento dietario como el producto «cuyo propósito es adicionar la dieta normal y que es fuente concentrada de nutrientes y otras sustancias con efecto fisiológico o nutricional». La misma norma exige que la etiqueta declare, entre otras cosas, la porción y las porciones por envase.
+
+Para comprobar un producto:
+
+1. Busca en el envase el sticker en español con el número de registro sanitario, el lote y la fecha de vencimiento.
+2. Entra a la [consulta de registros sanitarios del INVIMA](https://www.invima.gov.co/consulta-registros-sanitarios) y busca ese número.
+3. Revisa que el registro esté vigente y que el nombre del producto coincida con el de tu envase.
+
+El paso a paso, con lo que debes revisar en el sello y la factura, está en [cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/).
+
+## ¿Los suplementos deportivos se consiguen en droguerías?
+
+Sí, algunos se venden en droguerías, además de tiendas especializadas y tiendas en línea. El canal no cambia lo que debes revisar: el registro sanitario es del producto y no de la tienda, así que la comprobación es la misma en cualquier lugar. Pide factura y revisa el sticker, el sello, el lote y la fecha de vencimiento.
+
+## Preguntas frecuentes
+
+### ¿Qué suplementos debo tomar si voy al gym?
+
+Ninguno es obligatorio. Si tu alimentación cubre la proteína que necesitas, puedes entrenar sin suplementos. Si quieres usar uno, elige según tu objetivo; por ejemplo, proteína en polvo para completar la proteína del día. Empieza con uno y lee su etiqueta.
+
+### ¿Cuáles suplementos deportivos se consiguen en droguerías en Colombia?
+
+Depende de cada droguería, y la oferta cambia. Donde los compres, revisa que tengan el registro sanitario en el sticker en español y consúltalo en la página del INVIMA.
+
+### ¿Cuáles son las marcas de suplementos deportivos?
+
+Hay muchas, nacionales e importadas, y no hacemos un ranking. Para comparar dos productos, compara sus etiquetas: porción, contenido por porción, servicios e ingredientes.
+
+## Sigue leyendo
+
+- [Proteína aislada, concentrada e hidrolizada](/aislada-o-concentrada-elige-tu-proteina/)
+- [Creatina monohidratada: qué es y cómo compararla](/creatina-monohidrato-pureza/)
+- [Cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/)
