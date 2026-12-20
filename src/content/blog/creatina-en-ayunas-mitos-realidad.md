@@ -33,7 +33,7 @@ Con comida puede tener una pequeña ventaja. La posición de la Sociedad Interna
 
 ## ¿La creatina rompe el ayuno?
 
-Depende de con qué la mezcles. Una creatina monohidratada sin sabor es solo creatina: por ejemplo, en la etiqueta oficial de Micronized Creatine Powder sin sabor de Optimum Nutrition, la tabla lista 5 g de creatina monohidratada por porción y ningún otro ingrediente ([etiqueta en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/270346.pdf)). Pero si la mezclas con jugo, con un batido de proteína, o compras una creatina con sabor o con carbohidratos, sí estás tomando calorías. Revisa la etiqueta de la tuya.
+Depende de con qué la mezcles. Una creatina monohidratada sin sabor es solo creatina: por ejemplo, en la etiqueta oficial de [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) sin sabor, la tabla lista 5 g de creatina monohidratada micronizada por porción y ningún otro ingrediente ([etiqueta en muscletech.com](https://www.muscletech.com/products/platinum-100-creatine)). Pero si la mezclas con jugo, con un batido de proteína, o compras una creatina con sabor o con carbohidratos, sí estás tomando calorías. Revisa la etiqueta de la tuya.
 
 ## Lo que describe la evidencia
 
@@ -46,7 +46,7 @@ Depende de con qué la mezcles. Una creatina monohidratada sin sabor es solo cre
 ## ¿Qué hago si la creatina me cae mal en ayunas?
 
 1. **Tómala con una comida.** No pierdes nada.
-2. **Mézclala con suficiente líquido.** La etiqueta de Optimum Nutrition indica disolverla en un vaso de 8 a 12 onzas (unos 240 a 350 ml) de agua o jugo.
+2. **Mézclala con suficiente líquido.** La etiqueta de Platinum Creatine indica mezclar cada porción con 8 onzas (unos 240 ml) de agua.
 3. **Sigue la porción de la etiqueta.** Si haces fase de carga, repártela en varias tomas.
 4. **Mantén el mismo producto unas semanas** para saber si el problema es el horario o la creatina.
 
@@ -57,7 +57,7 @@ Depende de con qué la mezcles. Una creatina monohidratada sin sabor es solo cre
 3. **Esperar cambios en pocos días** si no hiciste carga.
 4. **No mirar la etiqueta** de una creatina con sabor: puede traer azúcar.
 
-Si tienes problemas de riñón o cualquier otra condición de salud, tomas medicamentos, eres menor de 18 años o estás en embarazo o lactancia, consulta con un profesional antes de tomar creatina; la propia etiqueta de Optimum Nutrition lo advierte.
+Si tienes problemas de riñón o cualquier otra condición de salud, tomas medicamentos, eres menor de 18 años o estás en embarazo o lactancia, consulta con un profesional antes de tomar creatina.
 
 ## ¿Qué creatina elegir?
 
@@ -69,4 +69,4 @@ Lee [creatina monohidratada y micronizada: diferencias](/creatina-monohidratada-
 - [Cuánta agua tomar si entrenas](/cuanta-agua-tomar-si-entrenas/)
 - [Qué es la creatina monohidratada](/creatina-monohidrato-pureza/)
 
-*Fuentes: Kreider RB et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18. Etiqueta de Optimum Nutrition Micronized Creatine Powder Unflavored, Dietary Supplement Label Database (DSLD), ID 270346. Consultadas el 13-dic-2026. Se quitaron de la versión anterior varios estudios sin referencia verificable, una tabla de porcentajes de saturación sin fuente y una línea de producto con afirmaciones sin fuente.*
+*Fuentes: Kreider RB et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18. Consultada el 13-dic-2026. Etiqueta de MuscleTech Platinum 100% Creatine sin sabor (muscletech.com), consultada el 20-dic-2026. Se quitaron de la versión anterior varios estudios sin referencia verificable, una tabla de porcentajes de saturación sin fuente y una línea de producto con afirmaciones sin fuente.*

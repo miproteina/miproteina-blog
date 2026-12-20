@@ -57,3 +57,13 @@
 # Fase XIII (B1, lote editorial 1): el artículo viejo de creatina (WordPress, con afirmaciones de rendimiento) se consolida en la guía de creatina monohidratada.
 /beneficios-de-la-creatina-2/ /creatina-monohidrato-pureza/ 301
 /beneficios-de-la-creatina-2 /creatina-monohidrato-pureza/ 301
+
+# Fase XIV (B3, XIII-22): etiquetas con nombre de producto condicionado retiradas de Dymatize y Optimum Nutrition (eran noindex).
+/tag/iso-100/ /dymatize-elevando-el-estandar-en-nutricion-deportiva/ 301
+/tag/iso-100 /dymatize-elevando-el-estandar-en-nutricion-deportiva/ 301
+/tag/proteina-iso/ /dymatize-elevando-el-estandar-en-nutricion-deportiva/ 301
+/tag/proteina-iso /dymatize-elevando-el-estandar-en-nutricion-deportiva/ 301
+/tag/whey-gold-standard/ /el-caso-de-exito-de-optimum-nutrition-on-lider-mundial-en-suplementos-nutricionales/ 301
+/tag/whey-gold-standard /el-caso-de-exito-de-optimum-nutrition-on-lider-mundial-en-suplementos-nutricionales/ 301
+/tag/whey-protein-standard/ /el-caso-de-exito-de-optimum-nutrition-on-lider-mundial-en-suplementos-nutricionales/ 301
+/tag/whey-protein-standard /el-caso-de-exito-de-optimum-nutrition-on-lider-mundial-en-suplementos-nutricionales/ 301

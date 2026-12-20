@@ -54,7 +54,7 @@ Son referencias de seguridad, no recomendaciones de consumo. El modo de uso es e
 
 ## ¿El pre-entreno es malo?
 
-No es malo en sí, pero no es para todo el mundo. Los efectos no deseados más frecuentes tienen que ver con los estimulantes: nerviosismo, temblores, palpitaciones, dolor de cabeza, náuseas y dificultad para dormir. Suelen aparecer cuando se toma más de una porción, se mezcla con café o bebidas energéticas, o se toma tarde. Las etiquetas lo advierten: la de Amino Energy de Optimum Nutrition, por ejemplo, pide no tomar cafeína de otras fuentes junto con el producto, porque demasiada cafeína puede causar nerviosismo, irritabilidad, insomnio y, en ocasiones, latidos rápidos ([etiqueta en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/240083.pdf)).
+No es malo en sí, pero no es para todo el mundo. Los efectos no deseados más frecuentes tienen que ver con los estimulantes: nerviosismo, temblores, palpitaciones, dolor de cabeza, náuseas y dificultad para dormir. Suelen aparecer cuando se toma más de una porción, se mezcla con café o bebidas energéticas, o se toma tarde. Las etiquetas lo advierten: la de un aminoácido con cafeína registrada en la base de etiquetas de suplementos de Estados Unidos, por ejemplo, pide no tomar cafeína de otras fuentes junto con el producto, porque demasiada cafeína puede causar nerviosismo, irritabilidad, insomnio y, en ocasiones, latidos rápidos ([etiqueta en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/240083.pdf)).
 
 **No lo tomes sin consultar antes con un profesional si:**
 

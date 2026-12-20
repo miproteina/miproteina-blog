@@ -37,7 +37,6 @@ wpId: 367
 <li>Es uno de los suplementos con más funcionamiento</li>
 <li>Suprime el apetito</li>
 <li>Ayuda a bajar de peso, y conseguir el objetivo que deseas.</li>
-<li>Puedes consumirlo en proteínas que ya incluyen este componente como son la <strong>Magfit </strong>y la<strong> Bi-pro Lite</strong></li>
 <li>También se combina con quemadores de grasa para una mayor efectividad como es el caso del <strong>Esquare</strong></li>
 <li>Permite tener un mayor control de azúcar en la sangre.</li>
 <li>Reduce el consumo externo de insulina por parte de pacientes con diabetes,</li>

@@ -1,24 +1,22 @@
 ---
 title: "Dymatize: a qué empresa pertenece y qué productos tiene"
-description: "Dymatize: a qué empresa pertenece, quién la distribuye en Estados Unidos, qué productos tiene y cómo leer su etiqueta, con fuentes oficiales."
+description: "Dymatize: a qué empresa pertenece, quién la distribuye en Estados Unidos, qué revisar en la etiqueta y cómo saber si un producto es original, con fuentes oficiales."
 pubDate: 2024-04-01
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2024/03/Proyecto-nuevo-16.jpg"
 category: "Alto Rendimiento"
 tags:
   - "dymatize"
   - "dymatize en colombia"
-  - "iso 100"
   - "metabolismo"
-  - "proteina iso"
   - "Suplementación"
 author: "jhosmery"
 wpSlug: "dymatize-elevando-el-estandar-en-nutricion-deportiva"
 wpId: 1442
 ---
 
-**Dymatize es una marca de suplementos que hoy pertenece a BellRing Brands**, la empresa dueña también de Premier Protein y PowerBar ([BellRing Brands, marcas](https://bellring.com/brands)). En las etiquetas de sus productos para el mercado estadounidense figura como distribuidor Premier Nutrition, con dirección en Emeryville, California ([etiqueta de ISO100 en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/302414.pdf)).
+**Dymatize es una marca de suplementos que hoy pertenece a BellRing Brands**, la empresa dueña también de Premier Protein y PowerBar ([BellRing Brands, marcas](https://bellring.com/brands)). En las etiquetas de sus productos para el mercado estadounidense figura como distribuidor Premier Nutrition, con dirección en Emeryville, California ([etiqueta de un producto de la marca en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/302414.pdf)).
 
 <img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1449" src="https://cdn.miproteina.com.co/blog/2024/03/IMAGEN-DE-ARTICULO.jpg" alt="Hombre hace press de banca con barra" width="1280" height="720" />
 
@@ -34,16 +32,14 @@ Fuentes: web de BellRing Brands y etiqueta oficial registrada en la base de etiq
 
 <img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1450" src="https://cdn.miproteina.com.co/blog/2024/03/IMAGEN-DE-ARTICULO-1.jpg" alt="Collage de deportistas entrenando: carrera, levantamiento con barra y gimnasio" width="1280" height="720" />
 
-## Cómo leer la etiqueta de ISO100
+## Qué revisar en la etiqueta de una proteína
 
-En la etiqueta oficial de ISO100 Gourmet Vanilla de 5 lb (DSLD 302414) verás:
+- El tamaño de la porción, en gramos.
+- Las porciones por envase, que cambian según el tamaño y a veces según el sabor.
+- Los ingredientes, de mayor a menor cantidad.
+- Los alérgenos que declara.
 
-- La porción: una medida de 30 g.
-- Unas 76 porciones por envase.
-- Los ingredientes en orden de mayor a menor: proteína de suero aislada hidrolizada y proteína de suero aislada, seguidas de saborizantes, sal, lecitina de soya y edulcorantes.
-- Los alérgenos: leche y soya.
-
-Esos datos son de ese tamaño y ese sabor. Otros sabores o presentaciones pueden tener otra porción o otro número de porciones: compruébalo siempre en la etiqueta del envase que compras. Para entender qué significa «hidrolizada» y «aislada», lee [proteína aislada, concentrada e hidrolizada: diferencias en la etiqueta](/aislada-o-concentrada-elige-tu-proteina/).
+Compruébalo siempre en la etiqueta del envase que compras. Para entender qué significa «hidrolizada» y «aislada», lee [proteína aislada, concentrada e hidrolizada: diferencias en la etiqueta](/aislada-o-concentrada-elige-tu-proteina/).
 
 ## Cómo saber si un producto Dymatize es original
 

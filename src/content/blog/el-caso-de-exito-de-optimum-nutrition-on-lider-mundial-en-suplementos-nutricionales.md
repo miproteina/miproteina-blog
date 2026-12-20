@@ -3,7 +3,7 @@ title: "Optimum Nutrition (ON): de dónde es la marca y cuál es su historia"
 description: "De dónde es Optimum Nutrition: marca de Estados Unidos fundada en 1986 por los hermanos Costello y hoy parte de Glanbia. Datos con fuente oficial."
 pubDate: 2024-03-26
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2024/03/Proyecto-nuevo-5.jpg"
 category: "Alto Rendimiento"
 tags:
@@ -11,16 +11,12 @@ tags:
   - "músculos tonificados"
   - "optimum nutrition"
   - "proteína limpia"
-  - "whey gold standard"
-  - "whey protein standard"
 author: "jhosmery"
 wpSlug: "el-caso-de-exito-de-optimum-nutrition-on-lider-mundial-en-suplementos-nutricionales"
 wpId: 1127
 ---
 
-**Optimum Nutrition (ON) es una marca de Estados Unidos:** en las etiquetas de sus productos figura como fabricante Optimum Nutrition, Inc., con dirección en Downers Grove, Illinois ([etiqueta de Gold Standard 100% Isolate en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/331940.pdf)). Según su web oficial, la fundaron en 1986 los hermanos Tony y Mike Costello, y más tarde la compró la empresa Glanbia, a la que pertenece hoy ([Optimum Nutrition, «About us»](https://www.optimumnutrition.com/en-us/pages/about-us)).
-
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1437" src="https://cdn.miproteina.com.co/blog/2024/03/Proyecto-nuevo-11.jpg" alt="Persona sirve proteína en polvo en un shaker junto a un envase de Optimum Nutrition y una botella de leche" width="1280" height="720" />
+**Optimum Nutrition (ON) es una marca de Estados Unidos:** en las etiquetas de sus productos figura como fabricante Optimum Nutrition, Inc., con dirección en Downers Grove, Illinois ([etiqueta de un producto de la marca en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/331940.pdf)). Según su web oficial, la fundaron en 1986 los hermanos Tony y Mike Costello, y más tarde la compró la empresa Glanbia, a la que pertenece hoy ([Optimum Nutrition, «About us»](https://www.optimumnutrition.com/en-us/pages/about-us)).
 
 ## Optimum Nutrition en datos
 
@@ -40,9 +36,7 @@ Son las iniciales de Optimum Nutrition. En los envases y en las tiendas verás l
 
 ## Qué productos tiene
 
-Su catálogo incluye proteínas de suero (la línea Gold Standard), proteína aislada, caseína, creatina, aminoácidos y pre-entrenos, entre otros. La oferta cambia según el país.
-
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1436" src="https://cdn.miproteina.com.co/blog/2024/03/Proyecto-nuevo-10.jpg" alt="Vaso con una bebida helada de color naranja, frambuesas y menta junto a un envase de Amino Energy" width="1280" height="720" />
+Su catálogo incluye proteínas de suero, proteína aislada, caseína, creatina, aminoácidos y pre-entrenos, entre otros. La oferta cambia según el país.
 
 ## Cómo comprobar que un producto ON es original
 

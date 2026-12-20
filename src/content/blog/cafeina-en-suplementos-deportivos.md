@@ -25,7 +25,7 @@ La cafeína es un estimulante natural que está en el café, el té, el cacao y 
 
 - **Pre-entrenos:** casi todos la llevan como ingrediente principal. Más en [pre-entreno: qué es y si se puede tomar todos los días](/pre-entrenos-mas-rendimiento-mas-fuerza/).
 - **Termogénicos:** suelen combinar cafeína con otros ingredientes.
-- **Algunos aminoácidos con energía:** por ejemplo, Amino Energy de Optimum Nutrition trae 100 mg de cafeína en cada porción de dos medidas, según su etiqueta oficial ([DSLD 240083](https://api.ods.od.nih.gov/dsld/s3/pdf/240083.pdf)).
+- **Algunos aminoácidos «con energía»:** por ejemplo, la etiqueta de uno de ellos registrada en la base de etiquetas de suplementos de Estados Unidos declara 100 mg de cafeína por porción ([DSLD 240083](https://api.ods.od.nih.gov/dsld/s3/pdf/240083.pdf)).
 - **Cápsulas de cafeína** y bebidas energéticas.
 
 ## Cómo identificar la cafeína en la etiqueta
