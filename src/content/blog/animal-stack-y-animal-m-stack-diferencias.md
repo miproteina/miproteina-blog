@@ -2,7 +2,7 @@
 title: "¡Animal Stack y Animal M-Stack Diferencias!"
 description: "Resulta interesante conocer las diferencias entre Animal Stack y Animal M-Stack, que para muchos sigue siendo una complicación elegir"
 pubDate: 2021-04-23
-estado: publicado
+estado: retirado
 updatedDate: 2026-12-13
 heroImage: "/blog/2021/04/AnimalMStakIcon-1.jpg"
 category: "Precursores"

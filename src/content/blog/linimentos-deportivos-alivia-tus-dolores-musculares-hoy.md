@@ -2,7 +2,7 @@
 title: "Linimentos Deportivos ¡Alivia tus dolores musculares hoy!"
 description: "Los linimentos Deportivos ayudan a reestablecer la normalidad del funcionamiento de los músculos, relajando y aliviando el dolor muscular"
 pubDate: 2021-05-29
-estado: publicado
+estado: retirado
 updatedDate: 2022-04-11
 heroImage: "/blog/2021/05/31.jpg"
 category: "Lesiones"

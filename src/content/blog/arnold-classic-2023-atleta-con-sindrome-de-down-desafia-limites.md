@@ -2,7 +2,7 @@
 title: "Arnold Classic 2023: Atleta con síndrome de Down desafía límites del fisicoculturismo"
 description: "Atleta con síndrome de Down compite en el Arnold Classic, inspirando a otros a perseguir sus sueños y superar barreras en el fitness"
 pubDate: 2023-04-12
-estado: publicado
+estado: retirado
 updatedDate: 2023-04-12
 heroImage: "/blog/2023/04/Proyecto-nuevo-13-scaled.jpg"
 category: "Actividad Física"

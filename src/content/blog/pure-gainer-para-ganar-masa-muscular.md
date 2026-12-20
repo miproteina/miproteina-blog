@@ -2,7 +2,7 @@
 title: "Pure Gainer, para ganar masa muscular"
 description: "Pure Gainer como ganador de peso por excelencia en etapas de masificación muscular, ya que se presenta como una proteína diferente"
 pubDate: 2023-03-15
-estado: publicado
+estado: retirado
 updatedDate: 2026-12-13
 heroImage: "/blog/2023/03/Proyecto-nuevo-3.jpg"
 category: "Ganar masa muscular"

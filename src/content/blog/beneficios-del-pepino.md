@@ -2,7 +2,7 @@
 title: "Beneficios del pepino"
 description: "El pepino contiene gran cantidad de nutrientes, desde vitaminas del grupo B hasta minerales como el ácido fólico, calcio, hierro o magnesio"
 pubDate: 2023-10-25
-estado: publicado
+estado: retirado
 updatedDate: 2023-10-25
 heroImage: "/blog/2023/10/Proyecto-nuevo-30.jpg"
 category: "Alimentos Saludables"

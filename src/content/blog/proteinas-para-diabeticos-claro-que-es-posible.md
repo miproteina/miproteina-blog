@@ -2,7 +2,7 @@
 title: "Proteínas para Diabéticos ¡Claro que es posible!"
 description: "Las proteínas para diabéticos sin duda son las limpias (Whey protein o Whey Protein Isolate ) por tratarse de un suplemento libre de azúcar"
 pubDate: 2021-04-09
-estado: publicado
+estado: retirado
 updatedDate: 2023-10-12
 heroImage: "/blog/2021/04/miproteona-batido-1.jpg"
 category: "Diabéticos"
