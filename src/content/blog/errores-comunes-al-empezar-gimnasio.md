@@ -74,7 +74,7 @@ Puedes entrenar bien y comer bien, pero si duermes 5 horas vas a notar que te re
 
 Si buscas cambiar composición corporal, necesitas al menos una referencia numérica. "Comer sano" sin medir nada es como entrenar sin registrar cargas: no sabes si estás progresando o estancándote.
 
-Los números que importan para un principiante:
+Las referencias que importan para un principiante:
 
 - **Referencia de proteína diaria:** la posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio la expresa como un rango que se calcula según el peso corporal ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). La tuya depende de tu peso, tu entrenamiento y tu salud: pídela a un nutricionista o a un profesional de la salud.
 - **Orden básico de comidas:** proteína en cada comida principal, carbohidratos alrededor del entrenamiento, grasas saludables distribuidas.

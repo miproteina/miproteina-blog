@@ -39,7 +39,7 @@ Fuentes: web de BellRing Brands y etiqueta oficial registrada en la base de etiq
 - Los ingredientes, de mayor a menor cantidad.
 - Los alérgenos que declara.
 
-Compruébalo siempre en la etiqueta del envase que compras. Para entender qué significa «hidrolizada» y «aislada», lee [proteína aislada, concentrada e hidrolizada: diferencias en la etiqueta](/aislada-o-concentrada-elige-tu-proteina/).
+Compruébalo siempre en la etiqueta del envase que compras. Para entender términos como «hidrolizada» o «aislada», que aparecen en muchas etiquetas de proteína, lee [proteína aislada, concentrada e hidrolizada: diferencias en la etiqueta](/aislada-o-concentrada-elige-tu-proteina/).
 
 ## Cómo saber si un producto Dymatize es original
 

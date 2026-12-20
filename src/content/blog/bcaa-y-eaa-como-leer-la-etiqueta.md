@@ -55,7 +55,7 @@ Por porción también declara 12,5 mcg de vitamina D, 170 mg de sodio, menos de 
 
 Amino Build declara cada BCAA por separado: 4 g de L-leucina, 1,5 g de L-isoleucina y 1,5 g de L-valina, 7 g en total por porción de 15 g. Con esos números puedes ver la proporción entre ellos, cosa que una mezcla patentada no permite.
 
-Además lista 2,5 g de betaína anhidra, 1 g de taurina y una mezcla de electrolitos (citrato de sodio, agua de coco, sandía, cloruro de sodio y fosfato dipotásico). Por porción declara 200 mg de sodio, 50 mg de magnesio y 15 mg de zinc.
+Además lista 2,5 g de betaína anhidra, 1 g de taurina y una mezcla de electrolitos (citrato de sodio, agua de coco, jugo de sandía, cloruro de sodio y fosfato dipotásico). Por porción declara 200 mg de sodio, 50 mg de magnesio y 15 mg de zinc.
 
 En alérgenos dice que contiene ingredientes de coco y que se procesa en una planta que también maneja soya, huevo, pescado, leche, maní, mariscos, nueces y trigo. Las advertencias de la etiqueta indican que no es para menores de 18 años ni para mujeres embarazadas o lactantes.
 
