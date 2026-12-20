@@ -4,7 +4,8 @@ description: "Dymatize: a qué empresa pertenece, quién la distribuye en Estado
 pubDate: 2024-04-01
 estado: publicado
 updatedDate: 2026-12-20
-heroImage: "/blog/2024/03/Proyecto-nuevo-16.jpg"
+heroImage: "/blog/2024/03/IMAGEN-DE-ARTICULO.jpg"
+heroAlt: "Hombre hace press de banca con barra en un gimnasio"
 category: "Alto Rendimiento"
 tags:
   - "dymatize"
@@ -17,8 +18,6 @@ wpId: 1442
 ---
 
 **Dymatize es una marca de suplementos que hoy pertenece a BellRing Brands**, la empresa dueña también de Premier Protein y PowerBar ([BellRing Brands, marcas](https://bellring.com/brands)). En las etiquetas de sus productos para el mercado estadounidense figura como distribuidor Premier Nutrition, con dirección en Emeryville, California ([etiqueta de un producto de la marca en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/302414.pdf)).
-
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1449" src="https://cdn.miproteina.com.co/blog/2024/03/IMAGEN-DE-ARTICULO.jpg" alt="Hombre hace press de banca con barra" width="1280" height="720" />
 
 ## Dymatize en datos
 

@@ -4,7 +4,8 @@ description: "De dónde es Optimum Nutrition: marca de Estados Unidos fundada en
 pubDate: 2024-03-26
 estado: publicado
 updatedDate: 2026-12-20
-heroImage: "/blog/2024/03/Proyecto-nuevo-5.jpg"
+heroImage: "/blog/2024/03/IMAGEN-DE-ARTICULO-1.jpg"
+heroAlt: "Collage de deportistas entrenando: carrera, levantamiento con barra y gimnasio"
 category: "Alto Rendimiento"
 tags:
   - "masa muscular"

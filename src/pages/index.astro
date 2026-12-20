@@ -35,7 +35,7 @@ const jsonLd = grafo([blog(), breadcrumbList([{ nombre: 'Inicio', url: `${SITE_U
           {featured.data.heroImage && (
             <img
               src={urlImagen(featured.data.heroImage)}
-              alt={featured.data.title}
+              alt={featured.data.heroAlt ?? featured.data.title}
               class="w-full h-64 md:h-96 object-cover transition-transform duration-300 group-hover:scale-105"
               loading="eager"
               fetchpriority="high"

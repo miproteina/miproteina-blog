@@ -22,12 +22,13 @@ interface Props {
 }
 
 const { post, relacionados, encabezados = [] } = Astro.props;
-const { title, pubDate, updatedDate, heroImage, category, tags, author, wpSlug, noindex, enCorto, indice, productos, fuentes } =
+const { title, pubDate, updatedDate, heroImage, heroAlt, category, tags, author, wpSlug, noindex, enCorto, indice, productos, fuentes } =
   post.data;
 
 const url = `${SITE_URL}/${wpSlug}/`;
 const categoriaUrl = `/category/${slugCategoria(category)}/`;
 const imagen = heroImage ? urlImagen(heroImage) : undefined;
+const altImagen = heroAlt ?? title;
 const descripcion = descripcionArticulo(post);
 // updatedDate de WordPress a veces es anterior a pubDate: solo cuenta si es posterior.
 const modificado = updatedDate && updatedDate > pubDate ? updatedDate : undefined;
@@ -67,7 +68,7 @@ const jsonLd = grafo([
       title={tituloPagina(title)}
       description={descripcion}
       ogImage={imagen}
-      ogImageAlt={title}
+      ogImageAlt={altImagen}
       type="article"
       noindex={noindex}
       jsonLd={jsonLd}
@@ -180,7 +181,7 @@ const jsonLd = grafo([
           {imagen && (
             <img
               src={imagen}
-              alt={title}
+              alt={altImagen}
               width="1020"
               height="510"
               fetchpriority="high"

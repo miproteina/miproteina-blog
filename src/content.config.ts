@@ -24,6 +24,8 @@ const blog = defineCollection({
     estado,
     updatedDate: z.coerce.date().optional(),
     heroImage: z.string().optional(),
+    /** Texto alternativo de la portada. Si falta, se usa el título (como hasta ahora). */
+    heroAlt: z.string().min(1).optional(),
     category: z.string(),
     tags: z.array(z.string()).default([]),
     author: z.string().default('Miproteina'),
