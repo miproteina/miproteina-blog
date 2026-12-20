@@ -107,7 +107,7 @@ Si tu envase no coincide con la tabla, manda lo que diga tu envase. Las cantidad
 
 ## ¿Qué creatina es mejor, HCl o monohidratada?
 
-Según una revisión de 2021, ningún estudio publicado mostró que las sales de creatina, como la HCl, dejen más creatina en el músculo que la monohidratada en la misma cantidad, y la monohidratada es la forma más estudiada. Si eliges una HCl, que sea porque te sirve su presentación, y compara la creatina por servicio y el precio por servicio. El precio actualizado está en cada ficha de la tienda.
+Según una revisión de 2021, ningún estudio publicado mostró que las sales de creatina, como la HCl, dejen más creatina en el músculo que la monohidratada en la misma cantidad, y la monohidratada es la forma más estudiada. Si eliges una HCl, que sea porque te sirve su presentación, y compara las formas de creatina por servicio y el precio por servicio. El precio actualizado está en cada ficha de la tienda.
 
 ## Sigue leyendo
 

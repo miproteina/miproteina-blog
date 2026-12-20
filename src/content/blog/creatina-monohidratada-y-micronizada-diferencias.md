@@ -96,7 +96,7 @@ En la etiqueta, busca:
 
 1. **La forma declarada,** en el nombre o en la lista de ingredientes: «creatine monohydrate» o «micronized creatine monohydrate».
 2. **Los gramos de creatina por servicio y los servicios del envase,** en el panel nutricional.
-3. **La lista de otros ingredientes.** «Other ingredients: none» quiere decir que el polvo puede ser solo creatina; revisa la lista.
+3. **La lista de otros ingredientes.** «Other ingredients: none» quiere decir que la etiqueta no declara ingredientes además de la creatina.
 4. **El envase con registro sanitario, lote, vencimiento y rótulo en español.** Cómo revisarlo está en [cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/).
 
 ## Creatinas de la tienda según su etiqueta
