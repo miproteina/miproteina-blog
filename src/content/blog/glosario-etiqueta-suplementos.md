@@ -3,6 +3,10 @@ title: "Glosario de la etiqueta de suplementos: isolate, servings, scoop, blend,
 description: "Qué significan en español los términos en inglés de la etiqueta de un suplemento importado: porción, scoop, isolate, hydrolyzed, micronized, blend, BCAA, EAA, lote y advertencias."
 pubDate: 2027-03-08T05:00:00Z
 estado: en-revision
+# Fase XIV (B3, XIII-22): rehabilitado sin ejemplos de Gold Standard, Amino Energy, Serious Mass ni Bipro Classic,
+# sin enlaces a categorías mixtas ni a comparar/ganadores (siguen en revisión). Ejemplos con Syntha-6 (etiqueta
+# releída), Amino X y Amino Build (releídas el 20-dic-2026). Enlaza a bcaa-y-eaa: publicarlo antes o a la vez.
+# Sigue en-revision: la publicación la decide el coordinador. Para publicarlo: estado aprobado y pubDate real.
 heroImage: "/blog/2024/06/Miproeina-proteinas-3.jpg"
 category: "Suplementos"
 tags: []
@@ -18,11 +22,11 @@ Si quieres ver cómo se lee el recuadro completo, paso a paso, empieza por [cóm
 
 | Término | Qué significa |
 |---|---|
-| Supplement Facts | Recuadro de los productos que en Estados Unidos se etiquetan como suplemento dietario. Amino X, Amino Energy y Serious Mass lo usan. |
-| Nutrition Facts | Recuadro de los alimentos en Estados Unidos. Muchas proteínas en polvo, como 100% Whey Gold Standard, lo traen. |
+| Supplement Facts | Recuadro de los productos que en Estados Unidos se etiquetan como suplemento dietario. Amino X y Amino Build lo usan. |
+| Nutrition Facts | Recuadro de los alimentos en Estados Unidos. Muchas proteínas en polvo, como Syntha-6, lo traen. |
 | Serving Size | Tamaño de la porción. Todas las cantidades del recuadro son por esa porción. |
 | Servings Per Container | Porciones (servicios) que trae el envase. |
-| Scoop | La medida o cuchara que viene dentro del envase. Una porción puede ser un scoop, medio o dos: en Amino Energy son «About 2 Scoops» y en Bipro Classic «1/2 medida». |
+| Scoop | La medida o cuchara que viene dentro del envase. Una porción puede ser un scoop, medio o dos. Amino X dice «About 1 Scoop». |
 | About, Approx. | Aproximadamente. Lo verás junto al número de scoops («About 1 Scoop») o de porciones («Approx. 70»). |
 | Amount Per Serving | Cantidad por porción. |
 | % Daily Value (%DV) | Qué parte de la referencia diaria de un nutriente aporta una porción. |
@@ -42,7 +46,7 @@ Sobre el %DV, la agencia da una guía general: un 5 % o menos por porción se co
 | Total Carbohydrate | Carbohidratos totales. |
 | Dietary Fiber | Fibra dietaria, parte de los carbohidratos. |
 | Total Sugars | Azúcares totales, también parte de los carbohidratos. |
-| Includes Xg Added Sugars | De los azúcares totales, cuántos gramos se añadieron. Serious Mass Vanilla declara 30 g de azúcares totales, de los cuales 8 g son añadidos. |
+| Includes Xg Added Sugars | De los azúcares totales, cuántos gramos se añadieron. Syntha-6 Vanilla Ice Cream declara 4 g de azúcares totales, de los cuales 2 g son añadidos. |
 | Protein | Proteína por porción. |
 | Sodium | Sodio, en miligramos. |
 
@@ -56,7 +60,7 @@ Sobre el %DV, la agencia da una guía general: un 5 % o menos por porción se co
 | Blend, Matrix, Complex, Interfusion | Nombres comerciales para una mezcla. Amino X la llama «Amino Acid Interfusion» (10 g) y Syntha-6, «Protein Matrix». |
 | Natural and Artificial Flavor | Saborizantes naturales y artificiales. |
 | Artificially Flavored | Con sabor artificial. Suele ir junto al nombre del sabor. |
-| Contains: | Alérgenos que contiene el producto. Gold Standard dice «Contains: milk, soy» (leche y soya). |
+| Contains: | Alérgenos que contiene el producto. Syntha-6 dice «Contains: Milk and Soy» (leche y soya). |
 | Processed in a facility that also processes… | Se fabrica en una planta donde también se manejan los alérgenos de la lista. Amino Build trae esta frase. |
 
 La regla de la mezcla patentada sale de la misma guía de etiquetado (cap. IV): el nombre de la mezcla va con su peso total en la misma línea, y debajo los ingredientes «en orden descendente de predominio por peso».
@@ -70,9 +74,9 @@ La regla de la mezcla patentada sale de la misma guía de etiquetado (cap. IV): 
 | Hydrolyzed Whey Protein, Whey Peptides | Proteína de suero hidrolizada: partida en fragmentos más pequeños. |
 | Micellar Casein, Calcium Caseinate | Caseína micelar y caseinato de calcio, dos formas de caseína de la leche. |
 | Milk Protein Isolate | Aislado de proteína de leche. |
-| Protein Blend | Mezcla de proteínas. En Gold Standard: aislado, concentrado y suero hidrolizado. |
+| Protein Blend | Mezcla de proteínas. En Syntha-6 se llama «Protein Matrix» y lista seis fuentes de suero y de leche. |
 
-Las diferencias entre concentrado, aislado e hidrolizado, con fuente, están en [proteína aislada, concentrada e hidrolizada](/aislada-o-concentrada-elige-tu-proteina/). Para comparar proteínas por porción y por porcentaje de proteína, mira [cómo comparar proteínas de suero por etiqueta](/comparar-proteinas-de-suero-por-etiqueta/).
+Las diferencias entre concentrado, aislado e hidrolizado, con fuente, están en [proteína aislada, concentrada e hidrolizada](/aislada-o-concentrada-elige-tu-proteina/).
 
 ## Creatina y aminoácidos
 
@@ -84,11 +88,11 @@ Las diferencias entre concentrado, aislado e hidrolizado, con fuente, están en 
 | EAA | Aminoácidos esenciales. Según [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002222.htm) son nueve: histidina, isoleucina, leucina, lisina, metionina, fenilalanina, treonina, triptófano y valina. |
 | L-Leucine, L-Valine… | Nombre del aminoácido en inglés. En español: L-leucina, L-valina. |
 
-Qué cambia entre creatina monohidratada y micronizada lo explicamos en [creatina monohidratada o micronizada](/creatina-monohidratada-y-micronizada-diferencias/). Cómo leer una etiqueta de BCAA o EAA, con tres ejemplos, en [BCAA y EAA: cómo leer la etiqueta de un aminoácido](/bcaa-y-eaa-como-leer-la-etiqueta/).
+Qué cambia entre creatina monohidratada y micronizada lo explicamos en [creatina monohidratada o micronizada](/creatina-monohidratada-y-micronizada-diferencias/). Cómo leer una etiqueta de BCAA o EAA, con dos ejemplos, en [BCAA y EAA: cómo leer la etiqueta de un aminoácido](/bcaa-y-eaa-como-leer-la-etiqueta/).
 
 ## Endulzantes y aditivos
 
-Las etiquetas colombianas suelen poner la función entre paréntesis. La de Bipro Classic, por ejemplo, dice «acesulfame de potasio (edulcorante artificial)» y «goma xantán (espesante)». Con eso puedes traducir las importadas:
+Algunas etiquetas en español ponen la función entre paréntesis, por ejemplo «acesulfame de potasio (edulcorante artificial)» o «goma xantán (espesante)». Con eso puedes traducir las importadas:
 
 | Término | En español y función declarada |
 |---|---|
@@ -97,7 +101,7 @@ Las etiquetas colombianas suelen poner la función entre paréntesis. La de Bipr
 | Sunflower and/or Soy Lecithin | Lecitina de girasol o de soya, emulsificante. |
 | Xanthan Gum | Goma xantán, espesante. |
 | Cellulose Gum | Goma de celulosa (carboximetilcelulosa), espesante. |
-| Maltodextrin | Maltodextrina, un carbohidrato. En Serious Mass es el primer ingrediente. |
+| Maltodextrin | Maltodextrina, un carbohidrato. Syntha-6 la lista entre sus ingredientes. |
 
 ## Lote, fechas y contenido
 
@@ -119,16 +123,14 @@ En Colombia, el rótulo de un suplemento dietario debe indicar el lote y la fech
 | Do not use if you are pregnant or nursing | No usar en embarazo ni lactancia. |
 | Keep out of reach of children | Mantener fuera del alcance de los niños. |
 | Do not use if packaging has been tampered with | No usar si el empaque fue abierto o alterado. |
-| Phenylketonurics: Contains Phenylalanine | Aviso para quienes deben controlar la fenilalanina: el producto la contiene. |
 | Store in a cool, dry place | Guardar en un lugar fresco y seco. |
 
-Estas frases salen de las etiquetas de Amino Build y Amino Energy registradas en la base DSLD. Si una advertencia aplica a tu caso, o tienes dudas sobre un ingrediente, consulta con un profesional antes de usar el producto.
+Estas frases salen de la etiqueta de Amino Build registrada en la base DSLD. Si una advertencia aplica a tu caso, o tienes dudas sobre un ingrediente, consulta con un profesional antes de usar el producto.
 
 ## Sigue leyendo
 
 - [Qué significa «servicios» en un suplemento y cuánto te dura cada presentación](/servicios-y-presentaciones-de-suplementos/)
-- [Ganadores de masa: cómo leer su etiqueta](/comparacion-ganadores-de-masa/)
 
-En la tienda puedes [ver las proteínas](https://miproteina.com.co/proteinas/), [ver los aminoácidos](https://miproteina.com.co/aminoacidos/) o [ver las creatinas](https://miproteina.com.co/creatinas/).
+En la tienda, cada ficha muestra la etiqueta de su producto; por ejemplo, [Syntha-6 de BSN](https://miproteina.com.co/bsn/syntha-6/), [Amino X de BSN](https://miproteina.com.co/bsn/amino-x/) o [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/).
 
-*Fuentes: guía de etiquetado de suplementos dietarios de la agencia estadounidense de alimentos, capítulo IV; páginas de la misma agencia sobre el valor diario y sobre cómo usar la etiqueta «Nutrition Facts»; MedlinePlus, «Aminoácidos»; Decreto 3249 de 2006 (compilación del INVIMA); etiquetas oficiales de 100% Whey Gold Standard, Syntha-6, Amino X, Amino Energy, Serious Mass y Bipro Classic en los sitios de sus fabricantes, y de Amino Build (DSLD 255936) y Amino Energy (DSLD 240083) en la base de etiquetas de los Institutos Nacionales de Salud de Estados Unidos. Todo consultado el 13-dic-2026.*
+*Fuentes: guía de etiquetado de suplementos dietarios de la agencia estadounidense de alimentos, capítulo IV; páginas de la misma agencia sobre el valor diario y sobre cómo usar la etiqueta «Nutrition Facts»; MedlinePlus, «Aminoácidos»; Decreto 3249 de 2006 (compilación del INVIMA); etiquetas oficiales de Syntha-6 y Amino X en el sitio de su fabricante, y de Amino Build (DSLD 255936) en la base de etiquetas de los Institutos Nacionales de Salud de Estados Unidos. Todo consultado el 13-dic-2026; las etiquetas, releídas el 20-dic-2026.*
