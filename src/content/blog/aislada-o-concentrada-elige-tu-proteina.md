@@ -1,77 +1,117 @@
 ---
-title: "Proteína aislada, concentrada e hidrolizada: diferencias en la etiqueta"
-description: "Qué significan «isolate», «concentrate» y «hydrolyzed» en una proteína de suero, cómo se fabrican y cómo leerlo en la etiqueta antes de comprar."
+title: "Proteína aislada y concentrada: diferencias en la etiqueta"
+description: "Diferencias entre la proteína de suero aislada (isolate), la concentrada y la hidrolizada: cómo se fabrican y cómo leerlas en la etiqueta."
 pubDate: 2024-08-09
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2024/08/plantillabanner3.jpg"
 category: "Proteínas Limpias"
 tags: []
 author: "Equipo Miproteina"
 wpSlug: "aislada-o-concentrada-elige-tu-proteina"
 wpId: 1563
+enCorto:
+  - "La aislada y la concentrada salen del suero de la leche. La diferencia es cuánto se filtran."
+  - "Un concentrado tiene del 29 % al 80 % de proteína en peso seco; un aislado, más del 90 %, según la ISSN."
+  - "Esos porcentajes son de la materia prima. Lo que recibes en cada porción lo dice la tabla nutricional del envase."
+  - "Muchas proteínas son mezclas: la lista de ingredientes dice qué fuentes lleva y en qué orden."
+productos:
+  - nombre: "Isolate, Basic Supplements"
+    ruta: "/basic-supplements/isolatebasic/"
+  - nombre: "Sascha Isolate, Sascha Fitness"
+    ruta: "/sascha-fitness/sascha-isolate/"
+  - nombre: "Syntha-6, BSN"
+    ruta: "/bsn/syntha-6/"
+    nota: "Mezcla de concentrado, aislado, hidrolizado y caseína, según su etiqueta"
+  - nombre: "Proteína aislada"
+    ruta: "/proteina-aislada-isolate/"
+    nota: "Todas las proteínas aisladas de la tienda"
+fuentes:
+  - titulo: "International Society of Sports Nutrition Position Stand: protein and exercise (Jäger et al., 2017)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
+    editor: "Journal of the International Society of Sports Nutrition 14:20"
+    consultado: 2026-12-20
+  - titulo: "Syntha-6 Protein Powder, etiqueta Vanilla Ice Cream de 48 servicios"
+    url: "https://www.gobsn.com/products/syntha-6-protein"
+    editor: "BSN"
+    consultado: 2026-12-20
+  - titulo: "Dietary Supplement Labeling Guide, capítulo V: Ingredient Labeling"
+    url: "https://www.fda.gov/food/dietary-supplements-guidance-documents-regulatory-information/dietary-supplement-labeling-guide-chapter-v-ingredient-labeling"
+    editor: "FDA, Administración de Alimentos y Medicamentos de EE. UU."
+    consultado: 2026-12-20
+  - titulo: "Decreto 3249 de 2006 (suplementos dietarios), artículo 21: información del rotulado"
+    url: "https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm"
+    editor: "INVIMA, normograma"
+    consultado: 2026-12-20
 ---
 
-La proteína de suero concentrada y la aislada salen de la misma materia prima, el suero de la leche. La diferencia es cuánto se filtra. La aislada pasa por más pasos de filtrado, que separan más lactosa y grasa, y por eso tiene una proporción de proteína más alta. La hidrolizada es una proteína (concentrada o aislada) que se ha tratado con enzimas para partirla en fragmentos más pequeños.
+La proteína de suero concentrada y la aislada salen de la misma materia prima, el suero de la leche. La diferencia es cuánto se filtran. La aislada pasa por más pasos de filtrado, que separan más lactosa y grasa, y por eso su materia prima tiene una proporción de proteína más alta. La hidrolizada es una proteína, concentrada o aislada, que se trató con enzimas para partirla en fragmentos más pequeños.
 
 En la etiqueta lo verás como «whey protein concentrate», «whey protein isolate» y «hydrolyzed whey protein».
 
-## Concentrada, aislada e hidrolizada en una tabla
+*Miproteina vende algunos de los productos que se mencionan. Los datos de cada producto salen de la etiqueta oficial del fabricante.*
+
+## Diferencias entre proteína aislada y concentrada
 
 | | Concentrada | Aislada | Hidrolizada |
 |---|---|---|---|
 | En la etiqueta | Whey protein concentrate | Whey protein isolate | Hydrolyzed whey protein (concentrate o isolate) |
-| Cómo se obtiene | Filtrado del suero | Más pasos de filtrado | Hidrólisis con enzimas digestivas |
-| Proteína en la materia prima | Del 29 % al 80 % en peso seco; en nutrición deportiva se usan sobre todo del 70 % al 80 % | Más del 90 % | Depende de si parte de concentrada o de aislada |
+| Cómo se obtiene | Filtrado del suero | Más pasos de filtrado | Tratamiento con enzimas digestivas |
+| Proteína en la materia prima | Del 29 % al 80 % en peso seco; en nutrición deportiva se usan sobre todo del 70 % al 80 % | Más del 90 % | Depende de si parte de concentrado o de aislado |
 
-Fuente de las definiciones: posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)).
+Fuente de las definiciones: posición de la Sociedad Internacional de Nutrición Deportiva (ISSN) sobre proteína y ejercicio ([Jäger et al., 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/)).
 
-## Qué es la proteína concentrada
+## Cómo se obtiene la proteína concentrada
 
-Para fabricar suplementos de proteína de leche hay que separar la proteína de la lactosa y de la grasa. Según la misma revisión, un concentrado es cualquier producto proteico con entre el 29 % y el 80 % de proteína en peso seco, y los productos deportivos suelen usar concentrados del 70 % al 80 %.
+Para fabricar suplementos de proteína de leche hay que separar la proteína de la lactosa y de la grasa. Al añadir ácido a la leche, la caseína se coagula y el suero queda aparte; después ese suero se filtra para subir su pureza. Según la misma revisión, un concentrado es cualquier producto proteico con entre el 29 % y el 80 % de proteína en peso seco, y los productos deportivos suelen usar concentrados del 70 % al 80 %.
 
-Esos porcentajes se refieren a la materia prima, no al polvo que compras: el producto final lleva además saborizantes, endulzantes u otros ingredientes. Lo que te dice cuánta proteína recibes es la tabla nutricional (gramos de proteína por porción).
+## Cómo se obtiene la proteína aislada
 
-## Qué es la proteína aislada
+Si se añaden más pasos de filtrado, la pureza sube. Cuando el resultado tiene más del 90 % de proteína, se considera un aislado. La revisión describe dos familias de métodos:
 
-Si se añaden más pasos de filtrado, la pureza del producto sube. Cuando el resultado tiene más del 90 % de proteína, se considera un aislado. La revisión describe dos familias de métodos:
-
-- **Intercambio iónico:** separa la proteína de la lactosa y la grasa aprovechando su carga eléctrica.
-- **Microfiltración y ultrafiltración:** membranas cerámicas que retienen la proteína, que es una molécula más grande, y dejan pasar la lactosa y otros componentes.
+- **Intercambio iónico:** el suero se expone a ácido clorhídrico y a hidróxido de sodio, que le dan carga eléctrica a la proteína y permiten separarla de la lactosa y la grasa. La revisión lo describe como un método relativamente barato y el que logra la concentración de proteína más alta.
+- **Microfiltración y ultrafiltración:** membranas cerámicas que retienen la proteína, una molécula más grande, y dejan pasar la lactosa y otros componentes. La revisión indica que no desnaturalizan la proteína, pero suelen ser más costosas que el intercambio iónico.
 
 ## Qué es la proteína hidrolizada
 
-Es proteína que se expuso antes a enzimas digestivas, que la parten en fragmentos pequeños (péptidos de dos, tres o cuatro aminoácidos). Puede partir de concentrado o de aislado, por eso en la etiqueta verás, por ejemplo, «hydrolyzed whey protein isolate».
+Es proteína que se expuso antes a enzimas digestivas, que la parten en fragmentos pequeños de dos, tres o cuatro aminoácidos. Puede partir de concentrado o de aislado; por eso en la etiqueta verás, por ejemplo, «hydrolyzed whey protein isolate» o «hydrolyzed whey protein concentrate».
 
 Un producto puede llevar solo una parte hidrolizada. La lista de ingredientes es la que te dice qué fuentes de proteína lleva.
 
-## Cómo saber cuál estás comprando
+## Los porcentajes son de la materia prima, no del tarro
 
-1. **Lee la lista de ingredientes,** no solo el frente del envase. Muchas proteínas son mezclas: aislado más concentrado, o aislado más hidrolizado.
-2. **Mira la proteína por porción** en la tabla nutricional y compárala con el tamaño de la porción.
-3. **Revisa la lactosa, el azúcar y la grasa por porción** si te interesan; están en la misma tabla.
-4. **Ten en cuenta que las tres vienen de la leche.** La lista de ingredientes y las advertencias del rótulo lo indican.
+El 80 % o el 90 % se refieren al ingrediente, no al polvo que compras. El producto final lleva además saborizantes, endulzantes, espesantes u otros ingredientes, y muchas veces mezcla varias fuentes de proteína. Lo que recibes en cada porción lo dice la tabla nutricional: gramos de proteína y tamaño de la porción.
 
-## Proteínas de la tienda según su etiqueta
+Un ejemplo con una etiqueta real. Syntha-6 de BSN, sabor Vanilla Ice Cream, en el envase de 48 servicios, declara en su etiqueta oficial de Estados Unidos, consultada el 20 de diciembre de 2026:
 
-Para cada producto tomamos un sabor y un tamaño concretos y copiamos los datos de su etiqueta oficial, con el mismo código de barras que la presentación de la tienda: la del fabricante o la registrada en la base de etiquetas de suplementos de los Institutos Nacionales de Salud de Estados Unidos (DSLD). Son etiquetas de Estados Unidos, en inglés. Si tu envase es de otro sabor, tamaño o lote, los datos pueden cambiar: manda la etiqueta de tu envase.
+| Dato de la etiqueta | Syntha-6, Vanilla Ice Cream, 48 servicios |
+|---|---|
+| Porción | 47 g |
+| Proteína por porción | 22 g |
+| Servicios por envase | 48 |
+| Fuentes de proteína, en el orden de la lista | Whey protein concentrate, calcium caseinate, hydrolyzed whey protein concentrate, whey protein isolate, micellar casein y milk protein isolate |
+| Proteína por cada 100 g de polvo | Unos 47 g (cuenta nuestra: 22 ÷ 47 × 100) |
 
-| Producto (sabor y tamaño) | Fuentes de proteína en la lista de ingredientes | Proteína por porción | Porción | Etiqueta oficial consultada el 12-dic-2026 |
-|---|---|---|---|---|
-| [ISO 100, Dymatize](https://miproteina.com.co/dymatize/iso-100/) (Gourmet Vanilla, 5 lb) | Hydrolyzed whey protein isolate y whey protein isolate | 25 g | 30 g | [DSLD 302414](https://api.ods.od.nih.gov/dsld/s3/pdf/302414.pdf) |
-| [Isolate Gold Standard, Optimum Nutrition](https://miproteina.com.co/optimun-nutrition/isolate-gold-standard/) (Rich Vanilla, 2,91 lb) | Hydrolyzed whey protein isolate y whey protein isolate | 25 g | 30 g | [optimumnutrition.com](https://www.optimumnutrition.com/en-us/products/gold-standard-100-isolate-whey-protein-powder) y [DSLD 331940](https://api.ods.od.nih.gov/dsld/s3/pdf/331940.pdf) |
-| [Elite Whey Protein, Dymatize](https://miproteina.com.co/dymatize/elite-whey-protein/) (Gourmet Vanilla, 5 lb) | Whey protein concentrate, whey protein isolate y hydrolyzed whey protein concentrate | 25 g | 34 g | [dymatize.com](https://dymatize.com/products/elite-100-whey-gourmet-vanilla) y [DSLD 302365](https://api.ods.od.nih.gov/dsld/s3/pdf/302365.pdf) |
+Fuente: [etiqueta de Syntha-6 en gobsn.com](https://www.gobsn.com/products/syntha-6-protein).
 
-ISO 100 e Isolate Gold Standard declaran aislado y aislado hidrolizado. Elite Whey es una mezcla de concentrado, aislado y concentrado hidrolizado. Las tres declaran 25 g de proteína, pero en porciones de distinto tamaño: por eso conviene mirar los dos datos juntos.
+Syntha-6 lleva aislado en su lista, pero es una mezcla de seis fuentes de proteína de leche con otros ingredientes, así que su polvo no tiene el 90 % de proteína de un aislado. Por eso conviene leer la lista de ingredientes y la tabla, no solo la palabra del frente. Si tu envase es de otro sabor, tamaño o lote, manda lo que diga tu envase.
 
-## Entonces, ¿cuál elegir?
+## Cómo leer la etiqueta de una proteína
 
-Depende de lo que quieras comparar, y todo se puede ver en la etiqueta:
+1. **Lee la lista de ingredientes,** no solo el frente del envase. En las etiquetas de Estados Unidos, los ingredientes van de mayor a menor peso: el primero es el que más pesa ([FDA, guía de etiquetado, capítulo V](https://www.fda.gov/food/dietary-supplements-guidance-documents-regulatory-information/dietary-supplement-labeling-guide-chapter-v-ingredient-labeling)).
+2. **Mira la proteína por porción** en la tabla nutricional y compárala con el tamaño de la porción. Si divides la primera entre la segunda y multiplicas por 100, tienes la proteína por cada 100 g de polvo, y así puedes comparar productos con porciones distintas.
+3. **Revisa los carbohidratos, el azúcar y la grasa por porción,** si te interesan; están en la misma tabla.
+4. **Revisa los alérgenos.** Las tres vienen de la leche, y algunas mezclas llevan soya.
+5. **Busca el sticker en español.** En Colombia, la etiqueta de un suplemento dietario debe declarar, entre otras cosas, la composición nutricional con el tamaño de la porción y las porciones por envase, la lista de ingredientes y el registro sanitario ([Decreto 3249 de 2006, art. 21](https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm)).
 
-- **Proteína por porción:** gramos de proteína frente al tamaño de la porción.
-- **Lactosa, azúcar y grasa por porción,** si te importan.
-- **Precio por porción:** divide el precio entre las porciones del envase. El precio actualizado está en cada ficha.
-- **Ingredientes y advertencias:** qué fuentes de proteína lleva.
+## ¿Cuál elegir: aislada o concentrada?
+
+No hay una que sirva para todo el mundo. Estos criterios sí se pueden comprobar en la etiqueta:
+
+- **Proteína por cada 100 g de polvo,** con la cuenta del punto 2.
+- **Carbohidratos, azúcar y grasa por porción,** si te importan.
+- **Fuentes de proteína** en la lista de ingredientes: solo aislado, solo concentrado o una mezcla.
+- **Precio por porción:** divide el precio entre las porciones del envase. El precio actualizado está en cada ficha de la tienda.
 
 El modo de uso es el que indica la etiqueta de cada producto. Si tienes una condición de salud, consulta con un profesional antes de tomar cualquier suplemento.
 
@@ -79,6 +119,4 @@ El modo de uso es el que indica la etiqueta de cada producto. Si tienes una cond
 
 - [Cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/)
 
-En la tienda puedes [ver las proteínas aisladas](https://miproteina.com.co/proteina-aislada-isolate/), [ver las proteínas concentradas](https://miproteina.com.co/proteina-concentrada/) o [todas las proteínas](https://miproteina.com.co/proteinas/).
-
-*Fuentes: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Se usa solo para las definiciones y los procesos de fabricación, no para hablar de efectos. Etiquetas oficiales de los productos (fabricante y base DSLD de los Institutos Nacionales de Salud de Estados Unidos), consultadas el 12-dic-2026.*
+En la tienda puedes [ver las proteínas aisladas](https://miproteina.com.co/proteina-aislada-isolate/) o [todas las proteínas](https://miproteina.com.co/proteinas/).
