@@ -1,22 +1,19 @@
 ---
-title: "Glosario de la etiqueta de suplementos: isolate, servings, scoop, blend, BCAA y más"
-description: "Qué significan en español los términos en inglés de la etiqueta de un suplemento importado: porción, scoop, isolate, hydrolyzed, micronized, blend, BCAA, EAA, lote y advertencias."
-pubDate: 2027-03-08T05:00:00Z
-estado: en-revision
-# Fase XIV (B3, XIII-22): rehabilitado sin ejemplos de Gold Standard, Amino Energy, Serious Mass ni Bipro Classic,
-# sin enlaces a categorías mixtas ni a comparar/ganadores (siguen en revisión). Ejemplos con Syntha-6 (etiqueta
-# releída), Amino X y Amino Build (releídas el 20-dic-2026). Enlaza a bcaa-y-eaa: publicarlo antes o a la vez.
-# Sigue en-revision: la publicación la decide el coordinador. Para publicarlo: estado aprobado y pubDate real.
+title: "Glosario de la etiqueta de suplementos: términos en inglés"
+description: "Qué significan en español los términos en inglés de la etiqueta de un suplemento: porción, scoop, isolate, blend, BCAA, EAA, lote y advertencias."
+# Fase XIV (B4): programado para el 23-dic-2026 porque nombra y enlaza Syntha-6, que no se impulsa antes de esa
+# fecha. Enlaza a bcaa-y-eaa (publicado el 20-dic).
+pubDate: 2026-12-23T05:00:00Z
+estado: aprobado
 heroImage: "/blog/2024/06/Miproeina-proteinas-3.jpg"
+heroAlt: "Dos mujeres miran una tableta; una de ellas sostiene un tazón con fruta"
 category: "Suplementos"
 tags: []
 author: "Equipo Miproteina"
 wpSlug: "glosario-etiqueta-suplementos"
 ---
 
-La mayoría de las proteínas, creatinas y aminoácidos importados traen la etiqueta original en inglés, con un rótulo en español pegado encima o al lado. Este glosario traduce los términos que más se repiten y explica qué significan, con ejemplos de etiquetas reales de productos de la tienda.
-
-Si quieres ver cómo se lee el recuadro completo, paso a paso, empieza por [cómo leer la tabla nutricional de un suplemento](/como-leer-la-tabla-nutricional-de-un-suplemento/). Aquí va la referencia rápida.
+Muchas proteínas, creatinas y aminoácidos importados traen la etiqueta original en inglés, con un rótulo en español pegado encima o al lado. Este glosario traduce los términos que más se repiten y explica qué significan, con ejemplos de productos de la tienda según la etiqueta publicada por el fabricante para EE. UU.; la presentación local puede variar, revisa el envase.
 
 ## El recuadro y la porción
 
@@ -27,7 +24,7 @@ Si quieres ver cómo se lee el recuadro completo, paso a paso, empieza por [cóm
 | Serving Size | Tamaño de la porción. Todas las cantidades del recuadro son por esa porción. |
 | Servings Per Container | Porciones (servicios) que trae el envase. |
 | Scoop | La medida o cuchara que viene dentro del envase. Una porción puede ser un scoop, medio o dos. Amino X dice «About 1 Scoop». |
-| About, Approx. | Aproximadamente. Lo verás junto al número de scoops («About 1 Scoop») o de porciones («Approx. 70»). |
+| About, Approx. | Aproximadamente. Lo verás junto al número de scoops («About 1 Scoop», en Amino X) y, en algunas etiquetas, junto al número de porciones. |
 | Amount Per Serving | Cantidad por porción. |
 | % Daily Value (%DV) | Qué parte de la referencia diaria de un nutriente aporta una porción. |
 | Daily Value not established | Ese ingrediente no tiene referencia diaria. En el recuadro se marca con un símbolo (casi siempre ** o †). |
@@ -83,7 +80,7 @@ Las diferencias entre concentrado, aislado e hidrolizado, con fuente, están en 
 | Término | Qué significa |
 |---|---|
 | Creatine Monohydrate | Creatina monohidratada. |
-| Micronized | Micronizada: en polvo de partícula más fina. Aplica a creatinas y aminoácidos («Micronized L-Leucine»). |
+| Micronized | Micronizada: en polvo de partícula más fina. Aplica a creatinas y aminoácidos (Amino X lista «Micronized L-Citrulline»). |
 | BCAA | Aminoácidos de cadena ramificada: leucina, isoleucina y valina. |
 | EAA | Aminoácidos esenciales. Según [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002222.htm) son nueve: histidina, isoleucina, leucina, lisina, metionina, fenilalanina, treonina, triptófano y valina. |
 | L-Leucine, L-Valine… | Nombre del aminoácido en inglés. En español: L-leucina, L-valina. |
@@ -113,7 +110,7 @@ Algunas etiquetas en español ponen la función entre paréntesis, por ejemplo �
 | Net Wt. | Peso neto del contenido. |
 | lb, oz | Libras y onzas. Una libra son 453,59 g. |
 
-En Colombia, el rótulo de un suplemento dietario debe indicar el lote y la fecha de vencimiento, y en los importados esa información puede ir en una etiqueta adicional en español ([Decreto 3249 de 2006, art. 21 y 22](https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm)). Cómo revisar esos datos y el registro sanitario está en [cómo saber si un suplemento es original](/como-saber-si-mi-producto-importado-es-autentico/).
+En Colombia, el rótulo de un suplemento dietario debe indicar, entre otros datos, el lote y la fecha de vencimiento. En los importados se acepta la etiqueta de origen si trae en castellano datos como el importador, la composición, el modo de uso y las advertencias, que pueden ir impresos o en un rótulo adicional ([Decreto 3249 de 2006, art. 21 y 22](https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm)). Cómo revisar esos datos y el registro sanitario está en [cómo saber si un suplemento es original](/como-saber-si-mi-producto-importado-es-autentico/).
 
 ## Advertencias que verás en inglés
 
@@ -125,12 +122,13 @@ En Colombia, el rótulo de un suplemento dietario debe indicar el lote y la fech
 | Do not use if packaging has been tampered with | No usar si el empaque fue abierto o alterado. |
 | Store in a cool, dry place | Guardar en un lugar fresco y seco. |
 
-Estas frases salen de la etiqueta de Amino Build registrada en la base DSLD. Si una advertencia aplica a tu caso, o tienes dudas sobre un ingrediente, consulta con un profesional antes de usar el producto.
+Estas frases salen de la etiqueta de Amino Build que el fabricante publica para EE. UU., registrada en la base DSLD. Si una advertencia aplica a tu caso, o tienes dudas sobre un ingrediente, consulta con un profesional antes de usar el producto.
 
 ## Sigue leyendo
 
-- [Qué significa «servicios» en un suplemento y cuánto te dura cada presentación](/servicios-y-presentaciones-de-suplementos/)
+- [Creatina monohidratada: qué es, de dónde sale y cómo compararla](/creatina-monohidrato-pureza/)
+- [Cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/)
 
-En la tienda, cada ficha muestra la etiqueta de su producto; por ejemplo, [Syntha-6 de BSN](https://miproteina.com.co/bsn/syntha-6/), [Amino X de BSN](https://miproteina.com.co/bsn/amino-x/) o [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/).
+En la tienda puedes ver, por ejemplo, [Syntha-6 de BSN](https://miproteina.com.co/bsn/syntha-6/), [Amino X de BSN](https://miproteina.com.co/bsn/amino-x/) o [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/). Si quieres confirmar un dato de la etiqueta antes de comprar, escríbenos por el [WhatsApp de ventas](https://wa.me/573015111507).
 
-*Fuentes: guía de etiquetado de suplementos dietarios de la agencia estadounidense de alimentos, capítulo IV; páginas de la misma agencia sobre el valor diario y sobre cómo usar la etiqueta «Nutrition Facts»; MedlinePlus, «Aminoácidos»; Decreto 3249 de 2006 (compilación del INVIMA); etiquetas oficiales de Syntha-6 y Amino X en el sitio de su fabricante, y de Amino Build (DSLD 255936) en la base de etiquetas de los Institutos Nacionales de Salud de Estados Unidos. Todo consultado el 13-dic-2026; las etiquetas, releídas el 20-dic-2026.*
+*Fuentes: guía de etiquetado de suplementos dietarios de la agencia estadounidense de alimentos, capítulo IV; páginas de la misma agencia sobre el valor diario y sobre cómo usar la etiqueta «Nutrition Facts»; MedlinePlus, «Aminoácidos»; Decreto 3249 de 2006 (compilación del INVIMA); etiquetas que el fabricante publica para EE. UU.: Syntha-6 y Amino X en el sitio de su fabricante, y Amino Build (DSLD 255936) en la base de etiquetas de los Institutos Nacionales de Salud de Estados Unidos. Todo consultado el 13-dic-2026; las etiquetas, releídas el 20-dic-2026.*
