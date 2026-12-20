@@ -20,7 +20,7 @@ wpId: 502
 <p>Todavía no hay pruebas concluyente de que esta conducta alimenticia sea mejor para nuestra salud.</p>
 <h2>¿Quién se considera &#8220;vegano&#8221;?</h2>
 <p>La persona vegana o el ser vegano es aquel individuo que sigue un régimen dietético que se fundamenta o caracteriza por excluir todo alimento de origen animal, incluidos los productos que suponen de un proceso animal (miel, leche o huevos) de la lista que consumen a diario.</p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-742" src="https://cdn.miproteina.com.co/blog/2021/08/201.jpg" alt="" width="1002" height="666" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-742" src="https://cdn.miproteina.com.co/blog/2021/08/201.jpg" alt="Tazón de ensalada con garbanzos, tomates cherry, pepino, rábano y hojas verdes" width="1002" height="666" /></p>
 <h2>¿Vegetariano y Veganismo es lo mismo ?</h2>
 <p>Algunas personas suelen confundir el concepto  del veganismo con el vegetariano; este ultimo radica en el habito alimentario que se basa principalmente en frutas y verduras por preferencia pero acostumbran a no excluir abruptamente de sus comidas los productos o alimentos derivados del animal mientras que la persona vegana debe abstenerse de cual tipo de consumo que vengan de animales.</p>
 <h2>1ero de Noviembre día del Veganismo</h2>

@@ -38,7 +38,7 @@ Para entender qué aporta cada grupo, lee [qué son los macronutrientes y qué f
 
 **Para sumar más proteína:** acompáñalo con un vaso de leche, un trozo de queso o un batido de proteína.
 
-![Desayuno colombiano con huevos revueltos, arepa y fruta fresca](https://images.pexels.com/photos/32986480/pexels-photo-32986480.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Tres huevos fritos en un plato blanco](https://images.pexels.com/photos/32986480/pexels-photo-32986480.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 ### Opción 2: bowl de yogur griego (5 minutos, sin cocinar)
 
@@ -49,7 +49,7 @@ Para entender qué aporta cada grupo, lee [qué son los macronutrientes y qué f
 
 **Para sumar más proteína:** mezcla media porción de proteína en polvo sin sabor en el yogur.
 
-![Bowl de yogur griego con avena, frutos rojos y granola](https://images.pexels.com/photos/11394964/pexels-photo-11394964.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Tazón con hojuelas de maíz, banano, arándanos y frutos rojos, rodeado de naranja, kiwi y piña](https://images.pexels.com/photos/11394964/pexels-photo-11394964.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 ### Opción 3: batido express (3 minutos)
 
@@ -60,7 +60,7 @@ Para entender qué aporta cada grupo, lee [qué son los macronutrientes y qué f
 
 Es la opción para los días sin tiempo: lo licúas y te lo llevas.
 
-![Batido de proteína con banano y mantequilla de maní](https://images.pexels.com/photos/11135665/pexels-photo-11135665.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Batido morado de frutos rojos con avena por encima, junto a arándanos y semillas de chía](https://images.pexels.com/photos/11135665/pexels-photo-11135665.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 ## ¿Por qué incluir proteína en el desayuno?
 

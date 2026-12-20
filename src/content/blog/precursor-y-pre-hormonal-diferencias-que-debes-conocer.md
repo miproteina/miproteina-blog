@@ -40,7 +40,7 @@ noindex: true
 <h2>Culturistas y testosterona</h2>
 <p>Benefician al crecimiento del musculo, aunque algunos atletas del medio prefieren opciones mas arriesgadas que implican el uso de pro hormonales, que pueden atentar contra la salud.</p>
 <p>Hoy en día muchos productos naturales de testosterona utilizan publicidad falsa, garantizando un efecto pro hormonal, solo para incentivar la venta.</p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-715" src="https://cdn.miproteina.com.co/blog/2021/11/10.jpg" alt="" width="2560" height="1707" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-715" src="https://cdn.miproteina.com.co/blog/2021/11/10.jpg" alt="Hombre musculoso sin camisa flexiona los bíceps" width="2560" height="1707" /></p>
 <h2>Pro hormonales</h2>
 <p>Las pro hormonas son sustancias químicas representadas por bloques, que se dividen en sintéticas o naturales.</p>
 <ol>

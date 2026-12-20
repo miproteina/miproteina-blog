@@ -42,7 +42,7 @@ Si tu objetivo principal es la fuerza, hacer cardio intenso primero te deja con 
 2. **Pesas**: ejercicios principales primero (sentadilla, press, remo). Aquí es donde pones el 80% de tu energía.
 3. **Cardio al final**: 10 a 20 minutos. Si tu meta es perder grasa, este es el momento.
 
-![Persona entrenando con pesas en gimnasio combinando fuerza y cardio](https://images.pexels.com/photos/4162476/pexels-photo-4162476.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Hombre hace remo sentado en una máquina de polea en el gimnasio](https://images.pexels.com/photos/4162476/pexels-photo-4162476.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 ## Estructura semanal que funciona (no la que ves en Instagram)
 
@@ -65,7 +65,7 @@ La semana ideal depende de tu objetivo, pero aquí hay tres plantillas probadas:
 
 La regla universal: **nunca más de 2 sesiones de HIIT por semana** si también entrenas pesas. El HIIT es una herramienta potente, no un estilo de vida. Para entender mejor cómo planificar, revisa [errores comunes al empezar en el gimnasio](/errores-comunes-al-empezar-gimnasio/).
 
-![Sesion de entrenamiento en gimnasio con pesas y equipo cardiovascular](https://images.pexels.com/photos/8611937/pexels-photo-8611937.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Estante con mancuernas hexagonales en un gimnasio](https://images.pexels.com/photos/8611937/pexels-photo-8611937.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 Si estas iniciando, te puede servir esta base: [plan basico de 4 dias para principiantes](/plan-basico-4-dias-para-principiantes/).
 

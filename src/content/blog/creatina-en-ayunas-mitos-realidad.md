@@ -41,7 +41,7 @@ Depende de con qué la mezcles. Una creatina monohidratada sin sabor es solo cre
 - **Todos los días**, también los de descanso.
 - **Espera 3 a 4 semanas** antes de sacar conclusiones si empezaste sin carga. Si te interesa ir más rápido, lee [fase de carga de creatina: ¿sí o no?](/creatina-carga-si-o-no/).
 
-![Cucharada medidora de creatina monohidratada lista para preparar](https://images.pexels.com/photos/13779103/pexels-photo-13779103.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Envase blanco sin etiqueta junto a una cuchara medidora con polvo de color café](https://images.pexels.com/photos/13779103/pexels-photo-13779103.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 ## ¿Qué hago si la creatina me cae mal en ayunas?
 

@@ -14,7 +14,7 @@ author: "jhosmery"
 wpSlug: "tostada-aguacate-queso"
 wpId: 1627
 ---
-<p><img loading="lazy" decoding="async" class="alignright wp-image-1628 size-full" title="cosina-saludable-miproteina" src="https://cdn.miproteina.com.co/blog/2024/07/Miproteina-tostada-1.jpg" alt="" width="1181" height="787" /></p>
+<p><img loading="lazy" decoding="async" class="alignright wp-image-1628 size-full" title="cosina-saludable-miproteina" src="https://cdn.miproteina.com.co/blog/2024/07/Miproteina-tostada-1.jpg" alt="Mujer corta lechuga en una cocina con pimentones, aguacate y tomates sobre la mesa" width="1181" height="787" /></p>
 <h2>¿Por qué comer una tostada de aguacate y queso antes de entrenar?</h2>
 <p>Antes de iniciar una sesión intensa de ejercicio, necesitas un alimento que te proporcione energía sostenida y una digestión ligera. Una <strong data-start="2247" data-end="2278">tostada de aguacate y queso</strong> es una opción ideal gracias a su combinación de grasas saludables, proteínas y carbohidratos de calidad. En esta receta te mostramos cómo preparar una tostada de pan rústico con aguacate y queso fresco, deliciosa y cargada de nutrientes que te ayudarán a rendir mejor durante tu entrenamiento.</p>
 <p><b> </b></p>
@@ -38,7 +38,7 @@ wpId: 1627
 <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Opcionales: Si deseas, puedes añadir rodajas de tomatitos cherry y un poco de cebolla picada para dar más sabor y frescura.</span></li>
 <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Bebida recomendada: Acompaña esta tostada con un té negro o verde, que te proporcionará un suave estímulo sin ser demasiado excitante.</span></li>
 </ol>
-<p><span style="font-weight: 400;"> <img loading="lazy" decoding="async" class="aligncenter wp-image-1629 size-full" title="palta-miproteina" src="https://cdn.miproteina.com.co/blog/2024/07/Miproteina-tostada-2.jpg" alt="" width="1228" height="1228" /></span></p>
+<p><span style="font-weight: 400;"> <img loading="lazy" decoding="async" class="aligncenter wp-image-1629 size-full" title="palta-miproteina" src="https://cdn.miproteina.com.co/blog/2024/07/Miproteina-tostada-2.jpg" alt="Manos sacan con una cuchara la pulpa de un aguacate sobre un mortero" width="1228" height="1228" /></span></p>
 <h2>Beneficios del aguacate para el entrenamiento</h2>
 <ol>
 <li data-start="1634" data-end="1686">
@@ -57,7 +57,7 @@ wpId: 1627
 <h4 data-start="1850" data-end="1883">Fibra para mayor saciedad</h4>
 </li>
 </ol>
-<p data-start="1850" data-end="1883">El aguacate es más que un alimento delicioso; es un verdadero aliado para tus rutinas de gimnasio. Sus grasas saludables, vitaminas y minerales lo convierten en una excelente fuente de energía sostenida. Según <a href="https://www.healthline.com/nutrition/avocado-benefits" target="_blank" rel="noopener"><strong data-start="826" data-end="840">Healthline</strong></a>, el aguacate es rico en potasio, magnesio y antioxidantes que apoyan la recuperación muscular.</p>
+<p data-start="1850" data-end="1883">El aguacate es más que un alimento delicioso; es un verdadero aliado para tus rutinas de gimnasio. Sus grasas saludables, vitaminas y minerales lo convierten en una excelente fuente de energía sostenida. Según <a href="https://nutritionsource.hsph.harvard.edu/avocados/" target="_blank" rel="noopener"><strong>The Nutrition Source</strong></a>, de la Escuela de Salud Pública de Harvard, el aguacate aporta potasio, magnesio y carotenoides como la luteína y la zeaxantina.</p>
 <p><span style="font-weight: 400;"> </span></p>
 <h2>Valor nutricional del aguacate (50g)</h2>
 <ul>

@@ -54,7 +54,7 @@ Antes de tocar un solo ejercicio, revisa estas variables en orden:
 4. **Sueño** — ¿Duermes 7+ horas? La hormona del crecimiento se libera en las fases profundas del sueño. Sin sueño, no hay recuperación.
 5. **Hidratación y estrés** — El estrés crónico eleva el cortisol, que interfiere directamente con la síntesis proteica y la recuperación.
 
-![Entrenamiento intenso con pesas pesadas para superar estancamiento muscular](https://images.pexels.com/photos/17770534/pexels-photo-17770534.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Hombre de pie frente a una barra con discos en el piso de un gimnasio](https://images.pexels.com/photos/17770534/pexels-photo-17770534.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 ## ¿Sobreentrenamiento o poca recuperación?
 

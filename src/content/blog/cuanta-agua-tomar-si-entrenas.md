@@ -27,7 +27,7 @@ No hay una cifra única de agua que sirva para todos los que entrenan. Lo que ne
 
 Ejemplo: si pesas 70 kg, el 2 % son 1,4 kg. Si al terminar pesas 1,5 kg menos, en esa sesión te quedaste corto de líquido. El ACSM recomienda programas de hidratación a la medida porque la cantidad de sudor y de sales que se pierden cambia mucho de una persona a otra.
 
-![Botella de agua en gimnasio durante sesión de entrenamiento](https://images.pexels.com/photos/6283499/pexels-photo-6283499.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Mujer en ropa deportiva sostiene una botella de agua](https://images.pexels.com/photos/6283499/pexels-photo-6283499.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 ## Antes, durante y después de entrenar
 

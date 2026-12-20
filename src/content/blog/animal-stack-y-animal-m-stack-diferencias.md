@@ -22,7 +22,7 @@ noindex: true
 <p>Son quizás dos de los productos más reconocidos de la gama Animal de Universal, una marca que se ha reconocido por la calidad y valores nutricionales que aportan.</p>
 <p>Sin embargo siempre ha existido una lucha de titanes entre estos productos, suplementos dedicados a repotenciar la producción de hormonas naturalmente.</p>
 <p style="text-align: center;">Justamente por esta similitud es fácil confundirlos e incluso no saber reconocer que función cumple cada uno.</p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1174" src="https://cdn.miproteina.com.co/blog/2021/04/news_universal-nutrition-offers-new-animal-upgrade-the-paks-new-supplement-trade-in-program_061419-1.jpg" alt="" width="1417" height="671" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1174" src="https://cdn.miproteina.com.co/blog/2021/04/news_universal-nutrition-offers-new-animal-upgrade-the-paks-new-supplement-trade-in-program_061419-1.jpg" alt="Envases de suplementos de la línea Animal sobre una mesa en un gimnasio" width="1417" height="671" /></p>
 <h2>¿Conoces las diferencias entre el Animal Stack y Animal M-stack?</h2>
 <p>¿Son lo mismo?¿Están compuestos de la misma forma? Interesantes comparaciones que son claves para elegir.</p>
 <ul>

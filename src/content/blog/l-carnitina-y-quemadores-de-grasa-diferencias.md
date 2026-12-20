@@ -20,7 +20,7 @@ wpId: 589
 
 La diferencia principal está en lo que llevan dentro. La **L-carnitina** es un solo compuesto, que el cuerpo también fabrica, y normalmente se vende sin estimulantes. Un **termogénico** (lo que muchos llaman «quemagrasas») es una mezcla de varios ingredientes, casi siempre con cafeína u otros estimulantes. Ninguno de los dos hace el trabajo por ti: lo que cambia tu composición corporal es el [déficit calórico](/deficit-calorico-perfecto-6-consejos-para-conseguirlo/) sostenido con alimentación y ejercicio. Si eres sensible a la cafeína, esa es la diferencia que más te importa.
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-709" src="https://cdn.miproteina.com.co/blog/2021/12/9.jpg" alt="" width="1501" height="1001" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-709" src="https://cdn.miproteina.com.co/blog/2021/12/9.jpg" alt="Persona sin camisa, de espaldas, con la mano en la cintura" width="1501" height="1001" />
 
 ## L-carnitina y termogénicos en una tabla
 
@@ -39,7 +39,7 @@ La L-carnitina es un compuesto que el cuerpo fabrica en el hígado, los riñones
 
 Es un suplemento con varios ingredientes en la misma fórmula. Los más comunes son la cafeína (a veces de guaraná o té verde), y en algunas fórmulas también L-carnitina, CLA o picolinato de cromo. Por la cafeína, antes de tomarlo revisa cuántos miligramos trae cada porción y súmalos a la cafeína de tu día. Lo explicamos en [cafeína en suplementos deportivos](/cafeina-en-suplementos-deportivos/).
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-710" src="https://cdn.miproteina.com.co/blog/2021/12/99.jpg" alt="" width="1501" height="932" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-710" src="https://cdn.miproteina.com.co/blog/2021/12/99.jpg" alt="Hombre se apoya cansado en una caminadora mientras una mujer corre en otra" width="1501" height="932" />
 
 ## ¿Cuál es mejor, L-carnitina o termogénico?
 
@@ -55,7 +55,5 @@ En los dos casos, el modo de uso es el que indica la etiqueta.
 
 - [Déficit calórico: qué es y cómo hacerlo paso a paso](/deficit-calorico-perfecto-6-consejos-para-conseguirlo/).
 - [Qué comer en definición](/que-alimentos-comer-en-fase-de-definicion/).
-
-En la tienda puedes ver la categoría de [oxidación de grasa](https://miproteina.com.co/oxidacion-de-grasa/), donde están las L-carnitinas, y la de [termogénicos](https://miproteina.com.co/termogenicos/), con la etiqueta de cada producto en su ficha.
 
 *Fuente: Fielding R et al. L-Carnitine Supplementation in Recovery after Exercise. Nutrients. 2018;10(3):349. Se usa solo para definir qué es la L-carnitina y su función en el cuerpo. Consultada el 13-dic-2026. Se quitaron de la versión anterior beneficios sin fuente y la afirmación de que los dos productos se complementan para lograr mejores resultados.*

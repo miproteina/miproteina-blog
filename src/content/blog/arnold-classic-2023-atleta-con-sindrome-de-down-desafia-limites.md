@@ -30,7 +30,7 @@ noindex: true
 <p>Su participación en este evento no sólo es una muestra de su dedicación y perseverancia, sino también una inspiración para muchos otros atletas y aficionados del fitness.</p>
 <p>Kyle es una prueba viviente de que no existen barreras cuando se tiene pasión y determinación.</p>
 <p>Este logro también destaca la importancia de la inclusión en el mundo del deporte y el fisicoculturismo. Es fundamental que todos los atletas, independientemente de sus habilidades o discapacidades, tengan la oportunidad de demostrar su talento y alcanzar sus objetivos.</p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1037" src="https://cdn.miproteina.com.co/blog/2023/04/Proyecto-nuevo-11.jpg" alt="" width="1800" height="1013" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1037" src="https://cdn.miproteina.com.co/blog/2023/04/Proyecto-nuevo-11.jpg" alt="Atleta con medalla y trofeo en la tarima y culturistas posando de espaldas en un campeonato" width="1800" height="1013" /></p>
 <h3>Arnold no cree en limites</h3>
 <p>Cabe destacar que Arnold siempre se ha mostrado como un precursor del deporte, mostrando su interes en derribar esas barreras en el fisicoculturismo.</p>
 <p>Estamos seguros que la participación de Kyle fue un acto de esperanza para todos, donde no existen limites.</p>

@@ -20,7 +20,7 @@ Un superávit calórico es comer más energía (calorías) de la que gastas en e
 
 La clave está en el tamaño del excedente. Uno pequeño y constante, con entrenamiento, hace que una parte mayor del peso que subes sea músculo. Uno muy grande suma sobre todo grasa.
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1007" src="https://cdn.miproteina.com.co/blog/2023/03/Proyecto-nuevo-1.jpg" alt="" width="1422" height="800" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1007" src="https://cdn.miproteina.com.co/blog/2023/03/Proyecto-nuevo-1.jpg" alt="Dos hombres musculosos frente a frente con gesto de esfuerzo, en blanco y negro" width="1422" height="800" />
 
 ## ¿Cuánto superávit hace falta?
 
@@ -43,7 +43,7 @@ Ejemplo de cálculo: si gastas unas 2.500 kcal al día, un 10 % más son unas 2.
 5. **Entrena fuerza con progresión.** Ejercicios compuestos (sentadilla, peso muerto, press, dominadas o remo) y más carga o repeticiones con el tiempo. Sin ese estímulo, el excedente se va a grasa.
 6. **Duerme y descansa.** El descanso es parte del plan, no un extra.
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1008" src="https://cdn.miproteina.com.co/blog/2023/03/Proyecto-nuevo-2.jpg" alt="" width="1422" height="800" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1008" src="https://cdn.miproteina.com.co/blog/2023/03/Proyecto-nuevo-2.jpg" alt="Persona descalza de pie sobre una báscula analógica" width="1422" height="800" />
 
 ## Qué comer en un superávit
 

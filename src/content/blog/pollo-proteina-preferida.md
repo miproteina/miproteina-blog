@@ -30,7 +30,7 @@ wpId: 543
 </ol>
 <p>Por este motivo, es uno de los alimentos más valorados en <a href="https://blog.miproteina.com.co/deficit-calorico-perfecto-6-consejos-para-conseguirlo/"><strong><em>personas que siguen una dieta de adelgazamiento</em></strong></a>, por ser una buena fuente de proteína magra.</p>
 <p>Ayudando a mantener la masa muscular y a preservar un metabolismo mucho más saludable, pero sin aportar grasas ni calorías excesivas</p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-727" src="https://cdn.miproteina.com.co/blog/2021/09/14.jpg" alt="" width="1001" height="670" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-727" src="https://cdn.miproteina.com.co/blog/2021/09/14.jpg" alt="Piezas de pollo crudo con tomates, limón, especias y hierbas" width="1001" height="670" /></p>
 <h2>¿Cuánta proteína me aporta el pollo?</h2>
 <p>Tratar de calcular las calorías y la información nutricional puede llegar a ser muy complicado, fundamentalmente porque el aporte o el perfil nutritivo varía dependiendo de diferentes factores.</p>
 <p>Lo que significa que la pieza que se vaya a consumir también influye, y si es consumido o no con piel.</p>

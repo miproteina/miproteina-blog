@@ -22,7 +22,7 @@ Un pre-entreno (pre-workout) es un suplemento en polvo que se mezcla con agua y 
 
 ¿Se puede tomar todos los días? Depende sobre todo de la cafeína total del día. La Autoridad Europea de Seguridad Alimentaria (EFSA) concluye que en adultos sanos hasta 400 mg de cafeína al día, repartidos a lo largo del día, no generan problemas de seguridad, excepto en el embarazo ([EFSA, cafeína](https://www.efsa.europa.eu/en/topics/topic/caffeine)). Si tu pre-entreno más tus otras bebidas pasan de esa cifra, no es buena idea tomarlo a diario.
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1002" src="https://cdn.miproteina.com.co/blog/2021/04/miproteona-batido-6.jpg" alt="" width="1200" height="800" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1002" src="https://cdn.miproteina.com.co/blog/2021/04/miproteona-batido-6.jpg" alt="Pareja sonriente trota al aire libre con audífonos" width="1200" height="800" />
 
 ## Qué contiene un pre-entreno
 

@@ -22,7 +22,7 @@ wpId: 640
 <blockquote><p>Una mala postura puede traducirse en una lesión, por eso te contamos todo acerca de retracción escapular.</p></blockquote>
 <h2>Mejora tu posición con la Retracción Escapular</h2>
 <p>La retracción escapular es el momento en donde tratamos de juntar las escapulas situándolas lo más cerca posible de la columna, o sea unir las escápulas hacia atrás.</p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-694" src="https://cdn.miproteina.com.co/blog/2022/02/5.jpg" alt="" width="1024" height="768" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-694" src="https://cdn.miproteina.com.co/blog/2022/02/5.jpg" alt="Espalda de un hombre con las escápulas juntas y los puños apoyados en la zona lumbar" width="1024" height="768" /></p>
 <p>Mejorar esta técnica servirá al momento de ejecutar ciertos ejercicios  que involucren directamente el pecho, espalda, brazos y omoplatos.</p>
 <p>Ideal para aquellos que inician en el mundo fitness y necesitan realizar los movimientos de forma correcta, así evitan desgastes y futuras lesiones.</p>
 <h3>Tipos de retracción escapular</h3>

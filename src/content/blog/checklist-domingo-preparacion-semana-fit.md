@@ -54,7 +54,7 @@ No necesitas cocinar todo. Necesitas **saber qué vas a comer** y tener los ingr
 - **Deja 2 comidas comodín preparadas**: algo que puedas armar en 10 minutos cuando no tengas tiempo. Ejemplo: arroz ya cocido + pollo a la plancha + vegetales congelados. Guarda en recipientes.
 - **Anota los desayunos** — ¿Lunes a miércoles: batido de proteína? ¿Jueves y viernes: huevos con arepa? Escríbelo y no pienses más. Para opciones rápidas, revisa [desayuno alto en proteína en 10 minutos](/desayuno-alto-en-proteina-en-10-minutos/).
 
-![Preparacion de comidas saludables del domingo con recipientes organizados para la semana](https://images.pexels.com/photos/4929677/pexels-photo-4929677.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Recipientes con comidas preparadas: salmón con espárragos y arroz, camarones, carne y batata](https://images.pexels.com/photos/4929677/pexels-photo-4929677.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 ### Bloque 3: Snacks y suplementos (6 minutos)
 

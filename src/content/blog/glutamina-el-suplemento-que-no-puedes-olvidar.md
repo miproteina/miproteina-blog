@@ -21,16 +21,16 @@ wpId: 343
 ---
 <p style="text-align: center;"><em>Si todos supieran las maravillas que esconde la Glutamina, la apreciaríamos más</em></p>
 <p>La <strong><a href="https://miproteina.com.co/aminoacidos/">glutamina</a></strong> es producida por el cuerpo, aunque este no sea un aminoácido esencial, representa uno de los mas importantes en el organismo, gracias a sus innumerables funciones.</p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-792" src="https://cdn.miproteina.com.co/blog/2021/05/381.jpg" alt="" width="1500" height="1479" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-792" src="https://cdn.miproteina.com.co/blog/2021/05/381.jpg" alt="Cuchara medidora que vierte polvo blanco en un vaso con agua" width="1500" height="1479" /></p>
 <h2>Lleva la glutamina más allá de tu entrenamiento</h2>
 <p>Cuando un suplemento es importante dentro de la salud como en el entrenamiento, es mas que necesario conocer como podría mejorar el rendimiento físico:</p>
 <ul>
 <li>Sustrato Energético para la resíntesis de ATP</li>
 <li>Transportador de Amoniaco desde el musculo hasta el Hígado</li>
 </ul>
-<p>La glutamina no se considera una ayuda ergogénica directo sobre el rendimiento deportivo como otros suplementos a base de carbohidratos , cafeína , <strong><a href="https://miproteina.com.co/creatinas/">creatina</a></strong> y otros.</p>
+<p>La glutamina no se considera una ayuda ergogénica directo sobre el rendimiento deportivo como otros suplementos a base de carbohidratos , cafeína , <strong>creatina</strong> y otros.</p>
 <h2> Glutamina de alto rendimiento</h2>
-<p>En base a lo antes mencionado,  se trata de un <strong><a href="https://miproteina.com.co/quiero-perder-peso-y-adelgazar/">suplemento dietético</a></strong> enfocado al deporte de alto rendimiento donde se puedan producir situaciones de altos volúmenes y/o intensidades de ejercicio con frecuencia elevada.</p>
+<p>En base a lo antes mencionado,  se trata de un <strong>suplemento dietético</strong> enfocado al deporte de alto rendimiento donde se puedan producir situaciones de altos volúmenes y/o intensidades de ejercicio con frecuencia elevada.</p>
 <h3>¿Cómo consumir glutamina?</h3>
 <p>Se recomienda 1 hora antes del entrenamiento, durante y/o  después del mismo.</p>
 <p>Esto  frena el catabolismo proteico y contribuye al anabolismo muscular , manejando  una dosis diaria de entre 5 a 10 gr por día.<br />

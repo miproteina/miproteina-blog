@@ -18,7 +18,7 @@ wpId: 1517
 
 **Sí, la proteína y la creatina se pueden tomar juntas, incluso en el mismo batido.** Son suplementos distintos que no se reemplazan entre sí: la proteína en polvo te ayuda a completar la proteína del día y la creatina llena las reservas de creatina del músculo. La posición de la Sociedad Internacional de Nutrición Deportiva sobre la creatina indica, además, que tomarla con carbohidratos, o con carbohidratos y proteína, puede mejorar su retención en el músculo ([Kreider et al., 2017](https://doi.org/10.1186/s12970-017-0173-z)).
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1519" src="https://cdn.miproteina.com.co/blog/2024/05/Miproteina-matchcreatina-1.jpg" alt="" width="1000" height="667" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1519" src="https://cdn.miproteina.com.co/blog/2024/05/Miproteina-matchcreatina-1.jpg" alt="Hombre hace una plancha lateral con la pierna elevada en un gimnasio" width="1000" height="667" />
 
 ## Proteína y creatina en una tabla
 
@@ -34,13 +34,13 @@ wpId: 1517
 
 La proteína aporta los aminoácidos con los que el cuerpo construye y repara sus tejidos, entre ellos el músculo. Lo más importante es la cantidad total del día; la Sociedad Internacional de Nutrición Deportiva considera que el momento exacto de tomarla es sobre todo cuestión de tolerancia y preferencia de cada persona ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)).
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1521" src="https://cdn.miproteina.com.co/blog/2024/05/Miproteina-matccreatina-3.jpg" alt="" width="1500" height="1000" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1521" src="https://cdn.miproteina.com.co/blog/2024/05/Miproteina-matccreatina-3.jpg" alt="Envase blanco sin etiqueta junto a una mancuerna rosada y un poco de polvo" width="1500" height="1000" />
 
 ## ¿Qué hace la creatina?
 
 En el músculo, la creatina se guarda en forma de fosfocreatina, que el cuerpo usa para regenerar rápidamente energía (ATP) en esfuerzos cortos e intensos, como una serie de pesas o un sprint. Con 3 a 5 g al día, las reservas se llenan en unas 3 a 4 semanas; con una fase de carga, en unos 5 a 7 días. Lo explicamos en [fase de carga de creatina: ¿sí o no?](/creatina-carga-si-o-no/).
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1520" src="https://cdn.miproteina.com.co/blog/2024/05/Miproteina-matccreatina-2.jpg" alt="" width="1500" height="847" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1520" src="https://cdn.miproteina.com.co/blog/2024/05/Miproteina-matccreatina-2.jpg" alt="Ilustración de un envase de creatina rodeado de polvo blanco" width="1500" height="847" />
 
 ## Cómo tomarlas juntas
 

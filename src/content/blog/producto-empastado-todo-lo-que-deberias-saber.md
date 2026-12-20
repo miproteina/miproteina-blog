@@ -20,7 +20,7 @@ wpId: 436
 
 Un suplemento en polvo se «empasta» (se compacta o se vuelve piedra) sobre todo por la humedad: el polvo absorbe agua del aire y los gránulos se pegan entre sí. Pasa más en los productos que se abren y cierran muchas veces, en climas húmedos y cuando el envase queda mal cerrado. Un producto compactado por humedad, dentro de su fecha de vencimiento y sin otros cambios, normalmente se puede deshacer; si además cambió de olor, de color o tiene moho, no lo consumas.
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-755" src="https://cdn.miproteina.com.co/blog/2021/07/24.jpg" alt="" width="1200" height="900" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-755" src="https://cdn.miproteina.com.co/blog/2021/07/24.jpg" alt="Envase abierto con polvo rojizo apelmazado y una cuchara medidora" width="1200" height="900" />
 
 ## ¿Qué productos se empastan con más facilidad?
 
@@ -47,7 +47,7 @@ Revisa estas cuatro cosas:
 
 Si todo está bien, puedes deshacer los grumos con la medida o con una cuchara seca, o licuar la porción con el líquido. Si tienes dudas sobre el estado del producto, no lo consumas y escríbenos.
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-756" src="https://cdn.miproteina.com.co/blog/2021/07/241.jpg" alt="" width="1000" height="1334" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-756" src="https://cdn.miproteina.com.co/blog/2021/07/241.jpg" alt="Polvo rojizo compactado dentro de un envase abierto, con la cuchara medidora" width="1000" height="1334" />
 
 ## ¿Qué hago si el producto llegó empastado?
 

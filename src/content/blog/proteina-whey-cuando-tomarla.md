@@ -50,7 +50,7 @@ Entre el almuerzo y la comida suelen pasar muchas horas. Un batido o un [snack a
 
 Aquí los estudios usaron caseína, una proteína de digestión más lenta. En la tienda la encuentras en [caseína](https://miproteina.com.co/caseina-secuenciales/).
 
-![Batido de proteína whey después de entrenar](https://images.pexels.com/photos/4378523/pexels-photo-4378523.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Hombre sostiene un shaker con un batido](https://images.pexels.com/photos/4378523/pexels-photo-4378523.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 ## Cómo calcular cuánta whey necesitas
 
@@ -80,6 +80,6 @@ Si tienes una condición de salud, la meta de proteína la define un profesional
 - [Proteína y creatina: ¿se pueden tomar juntas?](/proteina-y-creatina-el-match-perfecto/)
 - [Qué son los macronutrientes y qué función cumplen](/que-funcion-cumplen-los-macronutrientes/)
 
-En la tienda puedes ver las [proteínas concentradas](https://miproteina.com.co/proteina-concentrada/) y las [proteínas aisladas](https://miproteina.com.co/proteina-aislada-isolate/), por ejemplo la [Gold Standard 100% Whey de Optimum Nutrition](https://miproteina.com.co/optimun-nutrition/100-whey-gold-standard/), con la tabla nutricional en cada ficha.
+En la tienda puedes ver las [proteínas concentradas](https://miproteina.com.co/proteina-concentrada/) y las [proteínas aisladas](https://miproteina.com.co/proteina-aislada-isolate/), con la tabla nutricional en cada ficha.
 
 *Fuente: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultada el 13-dic-2026. Se quitaron de la versión anterior cifras sin fuente (porcentajes, tablas de ejemplo con gramos por alimento) y citas a estudios que no se pudieron verificar en el detalle que se les atribuía.*

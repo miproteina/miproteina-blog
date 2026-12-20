@@ -25,7 +25,7 @@ noindex: true
 <p>Mas si se trata de regalos para el. Sin  embargo si tu padre le gusta estar en forma, ir al gimnasio y hacer actividad física, esta guía es perfecta.</p>
 <p>En miproteina hemos creado unas recomendaciones para ayudar a papa a cumplir sus objetivos físicos sin importar la edad.</p>
 <p>Tenemos una categoría para cada recomendación asi que no te preocupes :</p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1080" src="https://cdn.miproteina.com.co/blog/2023/06/Proyecto-nuevo-23.jpg" alt="" width="1640" height="664" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1080" src="https://cdn.miproteina.com.co/blog/2023/06/Proyecto-nuevo-23.jpg" alt="Padre e hijo con bigotes de papel flexionan los brazos" width="1640" height="664" /></p>
 <ul>
 <li>
 <h3>Recomendaciones para los que buscan<strong> ganar músculo</strong></h3>
@@ -35,10 +35,10 @@ noindex: true
 <li>Dieta Adecuada ( Superavit Calorico)</li>
 <li>Entrenamientos con mas pesos y menos repeticiones</li>
 <li>No exceder requerimiento calórico para que no subamos el indice de grasa</li>
-<li>Apoyarse con <strong><a href="https://miproteina.com.co/ganadores-de-masa-muscular/">proteinas hipercaloricas</a></strong> para aumento de peso y volumen</li>
+<li>Apoyarse con <strong><a href="https://miproteina.com.co/ganadores-de-masa-gainers/">proteinas hipercaloricas</a></strong> para aumento de peso y volumen</li>
 <li>Ser constante con los 3 puntos anteriores para lograr el objetivo</li>
 </ol>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1081" src="https://cdn.miproteina.com.co/blog/2023/06/desarrollando-fuerza-padre-e-hijo-entrenando-juntos-estilo-vida-familiar-saludable-familia-activa-disfruta-deporte-fitness-hombre-fuerte-bebe-mancuernas-padre-e-hijo-construyen-biceps-triceps-1.jpg" alt="" width="2000" height="1500" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1081" src="https://cdn.miproteina.com.co/blog/2023/06/desarrollando-fuerza-padre-e-hijo-entrenando-juntos-estilo-vida-familiar-saludable-familia-activa-disfruta-deporte-fitness-hombre-fuerte-bebe-mancuernas-padre-e-hijo-construyen-biceps-triceps-1.jpg" alt="Hombre levanta una mancuerna mientras carga a un bebé que sostiene una pesa de juguete" width="2000" height="1500" /></p>
 <ul>
 <li>
 <h3>Recomendaciones para papás  que desean <strong>definir o bajar de peso</strong></h3>
@@ -49,10 +49,10 @@ noindex: true
 <li> Entrenamiento con peso adecuado y cantidad alta de repeticiones</li>
 <li>Alimentos bajos en calorías</li>
 <li>Proteínas <strong><a href="https://miproteina.com.co/proteina-aislada-isolate/">hidrolizadas o aisladas</a></strong> para una mayor absorción de proteínas con porcentaje muy bajo de calorías</li>
-<li>Utilizar <strong><a href="https://miproteina.com.co/quiero-perder-peso-y-adelgazar/">quemadores</a></strong> o productos que produzcan termogénesis</li>
+<li>Utilizar <strong>quemadores</strong> o productos que produzcan termogénesis</li>
 <li>Picolinato de chromo para reducir la ansiedad de comer</li>
 </ol>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1083" src="https://cdn.miproteina.com.co/blog/2023/06/opinion-primer-hombres-mujer-entrenamiento-gimnasio-2.jpg" alt="" width="2500" height="1200" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1083" src="https://cdn.miproteina.com.co/blog/2023/06/opinion-primer-hombres-mujer-entrenamiento-gimnasio-2.jpg" alt="Hombre mayor entrena con mancuernas junto a un entrenador en un gimnasio" width="2500" height="1200" /></p>
 <ul>
 <li>
 <h3>Recomendaciones para padres que buscan mejorar su <strong>resistencia física</strong></h3>
@@ -60,7 +60,7 @@ noindex: true
 </ul>
 <ol>
 <li>Llevar una alimentación balanceada</li>
-<li>Incluir <strong><a href="https://miproteina.com.co/buscar/?palabra=colageno">colágeno</a></strong> tipo I,II yIII, y glutamina para cuidado de la masa muscular, articulaciones y cabello</li>
+<li>Incluir <strong>colágeno</strong> tipo I,II yIII, y glutamina para cuidado de la masa muscular, articulaciones y cabello</li>
 <li>Evitar el consumo de alcohol y tabaco</li>
 <li>incorporar a sus entrenamientos <strong><a href="https://miproteina.com.co/creatina-monohidrata/">creatina monohidrato</a></strong> para mejorar su resistencia y fuerza</li>
 <li>Establecer hábitos de actividad física interdiaria como; trotar, caminar, nadar</li>

@@ -36,7 +36,7 @@ Tres snacks altos en proteína que puedes preparar en pocos minutos: **yogur gri
 
 **Consejo:** compara la proteína por cada 100 g en la etiqueta de varios yogures. Algunos «light» o con sabor traen menos proteína o más azúcar.
 
-![Tazón de yogur griego con frutas frescas y semillas de chía](https://images.pexels.com/photos/566564/pexels-photo-566564.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Tazón de yogur con fresas, arándanos y granola](https://images.pexels.com/photos/566564/pexels-photo-566564.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 ## Snack 2: arepa delgada con pollo desmechado
 
@@ -55,7 +55,7 @@ Tres snacks altos en proteína que puedes preparar en pocos minutos: **yogur gri
 3. Condimenta con sal, limón y especias al momento de servir.
 4. Consume el pollo cocido dentro de los días que tu nevera lo mantenga en buen estado, y no lo dejes a temperatura ambiente.
 
-![Arepa colombiana rellena con pechuga de pollo y vegetales frescos](https://images.pexels.com/photos/29465172/pexels-photo-29465172.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Arepas asadas en un plato junto a un tazón con relleno desmechado](https://images.pexels.com/photos/29465172/pexels-photo-29465172.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 ## Snack 3: batido de proteína
 
@@ -68,7 +68,7 @@ Tres snacks altos en proteína que puedes preparar en pocos minutos: **yogur gri
 
 **Consejo:** la proteína por porción cambia mucho entre marcas. Mírala en la tabla nutricional del envase. Si no sabes en qué momento del día tomarla, lee [proteína whey: cuándo tomarla](/proteina-whey-cuando-tomarla/).
 
-![Batido de proteína preparado en shaker después de entrenar](https://images.pexels.com/photos/4378601/pexels-photo-4378601.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Hombre sostiene un shaker con un batido](https://images.pexels.com/photos/4378601/pexels-photo-4378601.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 ## ¿Cuánta proteína necesitas en el día?
 

@@ -58,16 +58,16 @@ wpId: 812
 <ol>
 <li>Flutter Kick: 20 segundos. Contracción del abdomen con elevación de piernas, cruzándolas entre si.</li>
 </ol>
-<p><img loading="lazy" decoding="async" class="aligncenter wp-image-854" src="https://cdn.miproteina.com.co/blog/2022/05/thor92-1.jpg" alt="" width="679" height="664" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter wp-image-854" src="https://cdn.miproteina.com.co/blog/2022/05/thor92-1.jpg" alt="Hombre con gorra hace un ejercicio de piernas sentado en el pasto" width="679" height="664" /></p>
 <p style="text-align: center;"><strong>Descanso 20 segundos</strong></p>
 <ol>
 <li>Plank Jack + Push Up: 30 segundos. Flexiones con apertura-cierre de piernas.</li>
 </ol>
-<p><img loading="lazy" decoding="async" class="aligncenter wp-image-856" src="https://cdn.miproteina.com.co/blog/2022/05/thor95.jpg" alt="" width="684" height="693" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter wp-image-856" src="https://cdn.miproteina.com.co/blog/2022/05/thor95.jpg" alt="Dos hombres hacen flexiones de pecho sobre el pasto" width="684" height="693" /></p>
 <ol>
 <li>Jump Lunge: 20 segundos. Zancadas, intercambiando pie de apoyo.</li>
 </ol>
-<p><img loading="lazy" decoding="async" class="aligncenter wp-image-858" src="https://cdn.miproteina.com.co/blog/2022/05/53.jpg" alt="" width="678" height="362" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter wp-image-858" src="https://cdn.miproteina.com.co/blog/2022/05/53.jpg" alt="Tres hombres hacen zancadas en un campo" width="678" height="362" /></p>
 <p style="text-align: center;"><strong>Descanso 60 segundos x 4 Repeticiones</strong></p>
 </blockquote>
 <p>En Miproteina sabemos lo importante que es para ti el desarrollo de masa muscular, sin embargo puede resultar largo el trayecto, mas si estas empezando.</p>

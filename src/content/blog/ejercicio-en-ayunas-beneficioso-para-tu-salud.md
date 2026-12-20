@@ -24,7 +24,7 @@ wpId: 12
 <p>El glucógeno que el cuerpo almacena es el que ayuda a la recuperación del organismo cuando las reservas de energía se han agotado.</p>
 <p>Para todos los atletas y deportista se vuelve un concepto importante al momento de sentirse vitales y enérgicos.</p>
 <p>Así que al momento de perder grasa en ayunas, los entrenamientos que inician con cardio y un manejo de peso adecuado te ayudaran a cumplir el objetivo.</p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-998" src="https://cdn.miproteina.com.co/blog/2021/03/miproteona-batido-3.jpg" alt="" width="1694" height="1129" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-998" src="https://cdn.miproteina.com.co/blog/2021/03/miproteona-batido-3.jpg" alt="Mujer se mide la cintura con una cinta métrica" width="1694" height="1129" /></p>
 <h2><em>Entreno en ayunas pero no me siento bien</em> ¿Qué hacer?</h2>
 <p>Tu cuerpo expresa como se siente, y los retos extremos no son el camino. Entrenar en ayunas sin una previa preparación  física y mental puede perjudicar tu salud enormemente.</p>
 <p>Si el vomito, dolor de cabeza, malestar estomacal y debilidad son los síntomas que estas presentando detente; debes permitirte desarrollar condiciones físicas aptas.</p>

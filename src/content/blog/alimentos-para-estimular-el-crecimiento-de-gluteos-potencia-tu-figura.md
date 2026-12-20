@@ -21,7 +21,7 @@ wpId: 1089
 
 No existe un alimento que haga crecer los glúteos por sí solo ni que lleve músculo a una zona concreta del cuerpo. Los glúteos crecen cuando los entrenas con ejercicios de fuerza que progresan con el tiempo. La comida acompaña ese proceso de dos formas: con **suficiente proteína** a lo largo del día y con **suficiente energía** (calorías) para entrenar y recuperarte entre sesiones. Si quieres que crezcan, entrena glúteo dos o tres veces por semana y organiza tu alimentación alrededor de eso.
 
-<img loading="lazy" decoding="async" class="aligncenter wp-image-1102 size-full" src="https://cdn.miproteina.com.co/blog/2023/06/Proyecto-nuevo-22-1.jpg" alt="" width="1280" height="720" />
+<img loading="lazy" decoding="async" class="aligncenter wp-image-1102 size-full" src="https://cdn.miproteina.com.co/blog/2023/06/Proyecto-nuevo-22-1.jpg" alt="Mujer hace una zancada con una banda elástica en las piernas" width="1280" height="720" />
 
 ## Qué comer para aumentar glúteos
 
@@ -46,7 +46,7 @@ Ejemplo de reparto en un día:
 
 Si no llegas a tu proteína con la comida, una [proteína en polvo](https://miproteina.com.co/proteinas/) es una opción práctica; no es obligatoria. Si tienes una condición de salud, la cifra la define un profesional.
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1103" src="https://cdn.miproteina.com.co/blog/2023/06/Proyecto-nuevo-23-1.jpg" alt="" width="1280" height="720" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1103" src="https://cdn.miproteina.com.co/blog/2023/06/Proyecto-nuevo-23-1.jpg" alt="Salmón, huevos, pollo crudo, queso, aguacate, nueces, brócoli y aceite sobre una mesa" width="1280" height="720" />
 
 ## ¿Hay que comer más para que crezcan?
 
@@ -60,7 +60,7 @@ Si además de ganar músculo quieres subir de talla, necesitas comer algo más d
 
 Tienes una rutina completa en [rutina de glúteos efectiva de Sascha Fitness](/rutina-de-gluteos-efectiva-de-sascha-fitness/) y un punto de partida general en el [plan básico de 4 días para principiantes](/plan-basico-4-dias-para-principiantes/).
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1105" src="https://cdn.miproteina.com.co/blog/2023/06/Proyecto-nuevo-24.jpg" alt="" width="1280" height="720" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1105" src="https://cdn.miproteina.com.co/blog/2023/06/Proyecto-nuevo-24.jpg" alt="Persona corta un banano en una tabla junto a un shaker y un envase de suplemento" width="1280" height="720" />
 
 ## ¿Y los suplementos?
 

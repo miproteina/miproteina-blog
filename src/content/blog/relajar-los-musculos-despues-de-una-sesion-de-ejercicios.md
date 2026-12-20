@@ -38,7 +38,7 @@ Los masajes ayudan a relajar la tensión de los músculos adoloridos, y si se pu
 El calor ayuda a aliviar el dolor muscular llevando más sangre hacia el área del dolor, y en consecuencia aporta, acelerando la recuperación.</li>
 </ol>
 <p>El calor ayuda a eliminar la rigidez mientras relaja los músculos, y se puedes aplicar fácilmente calor a los músculos adoloridos durante 10 minutos tomando una ducha o baño caliente, usando una bolsa de calor, sauna o bañera caliente.</p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-759" src="https://cdn.miproteina.com.co/blog/2021/06/251.jpg" alt="" width="1499" height="1000" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-759" src="https://cdn.miproteina.com.co/blog/2021/06/251.jpg" alt="Fisioterapeuta masajea el hombro de una mujer acostada en una camilla" width="1499" height="1000" /></p>
 <h2>Calmantes musculares</h2>
 <ul>
 <li>El romero</li>

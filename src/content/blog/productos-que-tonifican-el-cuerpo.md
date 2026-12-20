@@ -35,7 +35,7 @@ wpId: 204
 <li>Baja saludable: El peso puede ser un numero que juegue en contra, por tanto aprende a diferencia que el numero de la pesa no siempre define si estas sano o no.</li>
 <li>Consume productos que vayan en sintonía con tus objetivos</li>
 </ol>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1165" src="https://cdn.miproteina.com.co/blog/2021/04/exercise-2911788_1920-1.jpg" alt="" width="1200" height="800" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1165" src="https://cdn.miproteina.com.co/blog/2021/04/exercise-2911788_1920-1.jpg" alt="Dos atletas levantan una barra con discos en una competencia al aire libre" width="1200" height="800" /></p>
 <h2>¿Qué  rutinas tonifican el cuerpo?</h2>
 <p><span style="font-weight: 400;">No todas las rutinas de ejercicio logran adaptarse a o que necesitas, pero si existen ciertos <strong>tips que pueden definir una rutina ideal</strong> para definir, tonificar y bajar esos kilos extras.</span></p>
 <ul>
@@ -60,6 +60,6 @@ wpId: 204
 <li><span style="font-weight: 400;">Algas (espirulina por ejemplo)</span></li>
 </ul>
 <h2>Producto clave para tonificar el cuerpo y bajar grasa</h2>
-<p><span style="font-weight: 400;">Los </span><a href="https://miproteina.com.co/termogenicos/"><b>quemadores de grasa</b></a><span style="font-weight: 400;"> afirman que ayudan a perder peso rápidamente, aumentan el metabolismo de las grasas o el gasto energético rápidamente, también pueden alteran la absorción de grasas o desencadenan cambios a largo plazo para promover el metabolismo de las grasas. </span></p>
+<p><span style="font-weight: 400;">Los </span><b>quemadores de grasa</b><span style="font-weight: 400;"> afirman que ayudan a perder peso rápidamente, aumentan el metabolismo de las grasas o el gasto energético rápidamente, también pueden alteran la absorción de grasas o desencadenan cambios a largo plazo para promover el metabolismo de las grasas. </span></p>
 <p><span style="font-weight: 400;">Cuando se usan durante las sesiones de entrenamiento, se supone que los </span><b>quemadores de grasa</b><span style="font-weight: 400;"> aumentan la oxidación de la grasa.</span></p>
 <p><span style="font-weight: 400;">Si quieres acompañar tu dieta de quemadores de grasa existen varios de estos, unos con varios estimulantes que pueden funcionar rápidamente, otros quemadores de grasa sin efectos secundarios, por lo tanto debes estar consciente de que quemadores de grasa utilizar, y si no sabes, pide la asesoría de un experto. No lo tomes a la ligera, no solo son los suplementos, es también la dieta y el ejercicio. ¡Así que adelante sin desfallecer!</span></p>

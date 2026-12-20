@@ -21,7 +21,7 @@ noindex: true
 <p>También, que contengan un perfil completo de <strong><a href="https://miproteina.com.co/aminoacidos/">aminoácidos</a> </strong>y excelente valor biológico; pero lo que no cuentan es el efecto que puede tener en la salud sino se consume de forma adecuada.</p>
 <p>El consumo de este tipo de proteínas (gainers o ganadoras) es una decisión  donde debe tener claro indicaciones en cuanto a su dosificación, que solo se podrá aprovechar correctamente si se acompaña de un plan de entrenamiento; reconociendo que es un reto llegar a ese umbral sin acumular altas cantidades de grasa en nuestro cuerpo.</p>
 <p>Ademas, el consumo de proteínas ganadoras de peso no asegura la ganancia de musculatura sin afectación del indice de grasa corporal. Por lo que los complementos alimenticios deben ser balanceados y acorde a la dieta.</p>
-<p><img loading="lazy" decoding="async" class="aligncenter wp-image-1018 size-full" title="pure-gainer-para-ganar-masa-muscular" src="https://cdn.miproteina.com.co/blog/2023/03/Proyecto-nuevo-4.jpg" alt="" width="1422" height="800" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter wp-image-1018 size-full" title="pure-gainer-para-ganar-masa-muscular" src="https://cdn.miproteina.com.co/blog/2023/03/Proyecto-nuevo-4.jpg" alt="Hombre pela un banano en una cocina junto a frutas y un shaker" width="1422" height="800" /></p>
 <h3>Consideraciones importantes para utilizar una proteína ganadora:</h3>
 <p><em><strong>El exceso de azúcar</strong></em>; algunos no miran los altos índices que componen una Gainer en cuanto a niveles de azúcar</p>
 <p><strong><em>Acumulación de grasa</em></strong>; la acumulación de glucosa en el torrente sanguíneo se traslada células de grasa o adiposas, en donde se almacenan en formas de grasa.</p>
@@ -39,6 +39,6 @@ noindex: true
 <p>Y es perfectamente entendible, sin embargo Pure Gainer se presenta como una proteina ganadora sin azúcar ni endulzantes artificiales.</p>
 <p>Cuenta con la cantidad indicada de calorías para iniciar una etapa de superávit calórico sin arriesgar tu peso de forma exagerada.</p>
 <p>Ademas la presentación en bolsa por 3 libras es perfecta para llevar a cualquier lugar, con un suave sabor a vainilla lo que la vuelve perfecta para combinar con frutas, avena o frutos secos ( aumentas la ingesta calórica).</p>
-<p><img loading="lazy" decoding="async" class="aligncenter wp-image-1022 size-full" title="pure-gainer-miproteina" src="https://cdn.miproteina.com.co/blog/2023/03/Proyecto-nuevo-5.jpg" alt="" width="1422" height="800" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter wp-image-1022 size-full" title="pure-gainer-miproteina" src="https://cdn.miproteina.com.co/blog/2023/03/Proyecto-nuevo-5.jpg" alt="Hombre sonriente agrega avena a una licuadora" width="1422" height="800" /></p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>

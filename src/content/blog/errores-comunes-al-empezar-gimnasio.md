@@ -58,7 +58,7 @@ Mejor estrategia, paso a paso:
 3. **Grábate en video** desde ángulo lateral. Compara con referencias técnicas reales, no con reels de 15 segundos.
 4. **Luego aumenta peso gradualmente**: 1-2 kg por semana en ejercicios principales.
 
-![Deportista realizando ejercicio de pesas con tecnica y forma correcta en gimnasio](https://images.pexels.com/photos/3763708/pexels-photo-3763708.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Gimnasta sostiene el cuerpo en las argollas con las piernas estiradas](https://images.pexels.com/photos/3763708/pexels-photo-3763708.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 Tu primer mes en el gym no debería incluir peso libre si no sabes activar los músculos correctamente. Empieza con máquinas guiadas para aprender el rango de movimiento, luego migra a peso libre cuando tengas control.
 
@@ -80,7 +80,7 @@ Los números que importan para un principiante:
 - **Orden básico de comidas:** proteína en cada comida principal, carbohidratos alrededor del entrenamiento, grasas saludables distribuidas.
 - **Hidratación adecuada:** mínimo 2-3 litros de agua al día, más si sudas en el gym.
 
-![Preparacion de comidas saludables con porciones medidas para la semana](https://images.pexels.com/photos/12050951/pexels-photo-12050951.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Recipientes con comidas preparadas para la semana](https://images.pexels.com/photos/12050951/pexels-photo-12050951.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 No necesitas una báscula de comida ni contar cada caloría desde el día uno. Pero sí necesitas saber cuánta proteína comes aproximadamente. Un simple registro de 3 días en MyFitnessPal o una nota en el celular te da una foto clara de dónde estás.
 

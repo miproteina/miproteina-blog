@@ -17,7 +17,7 @@ wpSlug: "por-que-son-tan-impresionantes-los-aminoacidos"
 wpId: 200
 ---
 <hr />
-<p><span style="font-weight: 400;"><strong><a href="https://miproteina.com.co/aminoacidos/">Los aminoácidos</a></strong> juegan un papel muy importante en nuestro día a día, estos se encuentran en casi todo lo que comemos, pero ¿por qué son tan importantes?,  lo que nos lleva a lo siguiente: cuando terminamos de entrenar lo primero que hacemos es comer, ¿es cierto o no? </span><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1148" src="https://cdn.miproteina.com.co/blog/2021/04/aminoacidos-y-la-vida-fit-1.jpg" alt="" width="1203" height="445" /></p>
+<p><span style="font-weight: 400;"><strong><a href="https://miproteina.com.co/aminoacidos/">Los aminoácidos</a></strong> juegan un papel muy importante en nuestro día a día, estos se encuentran en casi todo lo que comemos, pero ¿por qué son tan importantes?,  lo que nos lleva a lo siguiente: cuando terminamos de entrenar lo primero que hacemos es comer, ¿es cierto o no? </span><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1148" src="https://cdn.miproteina.com.co/blog/2021/04/aminoacidos-y-la-vida-fit-1.jpg" alt="Banner de Miproteina con un hombre musculoso y alimentos de fondo" width="1203" height="445" /></p>
 <hr />
 <h2>Datos que no sabias de los aminoácidos</h2>
 <ul>

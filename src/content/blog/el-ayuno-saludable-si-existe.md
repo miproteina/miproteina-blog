@@ -27,7 +27,7 @@ wpId: 549
 <p>Sin embargo, al no realizar un ayuno de forma sana se afecta directamente la salud y la nutrición.</p>
 <p>Por ende se recomienda informarse con un especialista en el área.</p>
 <p>Además, es importante conocer que existe más de una forma de ayuno.</p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-720" src="https://cdn.miproteina.com.co/blog/2021/11/121.jpg" alt="" width="1502" height="1044" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-720" src="https://cdn.miproteina.com.co/blog/2021/11/121.jpg" alt="Plato blanco vacío rodeado de verduras crudas" width="1502" height="1044" /></p>
 <h2>Tipos de Ayuno</h2>
 <p>En internet te toparas con diferentes tipos, sin embargo dependiendo de tu condición de salud u objetivos que desees alcanzar, podrá variar la forma de ayuno.</p>
 <p>Existen ayunos intermitentes que constan de la omisión de alimentos durante cierta cantidad de horas, estos pueden permitir ingesta o no de líquidos mas allá de agua.</p>
@@ -49,4 +49,4 @@ wpId: 549
 <li>Entrenar en ayuno es bueno siempre y cuando lo toleres</li>
 <li>Omitir la hidratación es perjudicial para tu salud, continua tomando bebidas sin calorías</li>
 </ul>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-719" src="https://cdn.miproteina.com.co/blog/2021/11/12.jpg" alt="" width="1000" height="667" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-719" src="https://cdn.miproteina.com.co/blog/2021/11/12.jpg" alt="Mujer sonriente sostiene una botella de jugo verde en una mesa con frutas y plantas" width="1000" height="667" /></p>

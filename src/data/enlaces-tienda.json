@@ -8,8 +8,6 @@
   "como-elegir-proteina-segun-tu-objetivo": { "ruta": "/proteinas/", "nombre": "Proteínas" },
   "aislada-o-concentrada-elige-tu-proteina": { "ruta": "/proteinas/", "nombre": "Proteínas" },
   "proteina-de-soya-vs-proteina-de-suero": { "ruta": "/proteinas/", "nombre": "Proteínas" },
-  "proteina-vegana-todo-lo-que-no-sabias": { "ruta": "/proteina-vegetal/", "nombre": "Proteína vegetal" },
-  "el-caso-de-exito-de-optimum-nutrition-on-lider-mundial-en-suplementos-nutricionales": { "ruta": "/optimun-nutrition/", "nombre": "Optimum Nutrition" },
   "dymatize-elevando-el-estandar-en-nutricion-deportiva": { "ruta": "/dymatize/", "nombre": "Dymatize" },
   "pre-entrenos-mas-rendimiento-mas-fuerza": { "ruta": "/pre-entrenos/", "nombre": "Pre-entrenos" },
   "cafeina-en-suplementos-deportivos": { "ruta": "/pre-entrenos/", "nombre": "Pre-entrenos" }

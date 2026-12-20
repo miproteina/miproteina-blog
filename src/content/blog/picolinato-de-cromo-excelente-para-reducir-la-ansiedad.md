@@ -31,16 +31,16 @@ wpId: 367
 <p>Un aporte de cromo según estudios puede ayudar a reducir el colesterol malo y aumentar el colesterol hdl que es el bueno.</p>
 <p>El déficit de cromo puede aumentar el riesgo de diabetes, hiperglucemia o problemas cardiacos.</p>
 <p>&nbsp;</p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-770" src="https://cdn.miproteina.com.co/blog/2021/06/29.jpg" alt="" width="1502" height="999" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-770" src="https://cdn.miproteina.com.co/blog/2021/06/29.jpg" alt="Profesional de la salud toma la mano de una persona junto a un glucómetro" width="1502" height="999" /></p>
 <h2>Beneficios del consumo de Picolinato de cromo</h2>
 <ol>
 <li>Es uno de los suplementos con más funcionamiento</li>
 <li>Suprime el apetito</li>
 <li>Ayuda a bajar de peso, y conseguir el objetivo que deseas.</li>
-<li>Puedes consumirlo en proteínas que ya incluyen este componente como son la <strong><a href="https://miproteina.com.co/proteina-aislada-isolate/">Magfit</a> </strong>y la<strong> <a href="https://miproteina.com.co/nutramerican-pharma/bipro-lite/">Bi-pro Lite</a></strong></li>
+<li>Puedes consumirlo en proteínas que ya incluyen este componente como son la <strong>Magfit </strong>y la<strong> Bi-pro Lite</strong></li>
 <li>También se combina con quemadores de grasa para una mayor efectividad como es el caso del <strong>Esquare</strong></li>
 <li>Permite tener un mayor control de azúcar en la sangre.</li>
 <li>Reduce el consumo externo de insulina por parte de pacientes con diabetes,</li>
 <li>Este puede ser consumido durante un semestre continuo y suspenderlo durante 1 mes para descansar</li>
 </ol>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1187" src="https://cdn.miproteina.com.co/blog/2021/06/Woman-measuring-her-waist-1.jpg" alt="" width="1200" height="800" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1187" src="https://cdn.miproteina.com.co/blog/2021/06/Woman-measuring-her-waist-1.jpg" alt="Mujer se mide la cintura con una cinta métrica" width="1200" height="800" /></p>

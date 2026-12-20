@@ -17,7 +17,7 @@ wpId: 196
 
 Los macronutrientes son los nutrientes que el cuerpo necesita en mayor cantidad y que aportan energía: las **proteínas**, los **carbohidratos** y las **grasas**. Las proteínas sirven sobre todo para construir y reparar tejidos; los carbohidratos son la fuente de energía principal; las grasas guardan energía y son necesarias para absorber algunas vitaminas. Las vitaminas y los minerales, en cambio, son micronutrientes: se necesitan en cantidades pequeñas y no aportan calorías.
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1159" src="https://cdn.miproteina.com.co/blog/2021/04/funciones-de-los-macronutrientes-en-nuestro-cuerpo-1.jpg" alt="" width="1203" height="445" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1159" src="https://cdn.miproteina.com.co/blog/2021/04/funciones-de-los-macronutrientes-en-nuestro-cuerpo-1.jpg" alt="Banner de Miproteina con un hombre que levanta una mancuerna" width="1203" height="445" />
 
 ## Los tres macronutrientes en una tabla
 

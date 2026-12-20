@@ -82,7 +82,7 @@ wpId: 1028
 <li>Es un antiinflamatorio natural: Actúa sobre enzimas inflamatorias como la ciclo-oxigenasa (COX2)</li>
 <li>Ayuda a combatir el estrés: Contiene muchas vitaminas del grupo B, muy efectivas para relajar el sistema nervioso</li>
 <li>Mejora las digestiones: Ayuda a mejorar el PH del estómago y combatir los reflujos.</li>
-<li><strong><a href="https://miproteina.com.co/quiero-perder-peso-y-adelgazar/">Ayuda a perder peso:</a></strong> Es un alimento con pocas calorías y un alto contenido en agua, lo que le otorga efectos diuréticos.</li>
+<li><strong>Ayuda a perder peso:</strong> Es un alimento con pocas calorías y un alto contenido en agua, lo que le otorga efectos diuréticos.</li>
 <li>Protege el corazón y previene la hipertensión:Contiene potasio, mineral que regula la presión arterial.</li>
 <li>Estimula el sistema inmunitario: Su contenido en vitamina C contribuye a un mejor funcionamiento de las defensas naturales del organismo.</li>
 <li>Tiene efectos protectores frente a ciertos tipos de cáncer: Este producto contiene lignanos-fuente de los fitoestrógenos- que ayudan a prevenir el cáncer de mama y de colon entre otros.</li>

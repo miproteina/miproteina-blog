@@ -71,7 +71,7 @@ Si necesitas combinar cardio con este plan, revisa [cardio y pesas: cómo combin
 | Elevación de talones (gemelos) | 3 x 15-20 | 45-60 seg |
 | Plancha lateral | 3 x 30 seg por lado | 45-60 seg |
 
-![Persona realizando press de banca en gimnasio con tecnica correcta](https://images.pexels.com/photos/3837757/pexels-photo-3837757.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Hombre hace press de banca con barra en un gimnasio](https://images.pexels.com/photos/3837757/pexels-photo-3837757.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 ### Tren superior — Día 3 (hipertrofia)
 
@@ -93,7 +93,7 @@ Si necesitas combinar cardio con este plan, revisa [cardio y pesas: cómo combin
 | Curl de isquiotibiales en máquina | 3 x 12-15 | 45-60 seg |
 | Plancha con toque al hombro | 3 x 10 por lado | 45-60 seg |
 
-![Atleta realizando sentadilla con barra en gimnasio demostrando buena tecnica](https://images.pexels.com/photos/1552106/pexels-photo-1552106.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Hombre hace una sentadilla con barra en un gimnasio](https://images.pexels.com/photos/1552106/pexels-photo-1552106.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 ## Por qué estas elecciones de ejercicios
 
@@ -128,7 +128,7 @@ La mayoría de principiantes quieren subir peso desde la primera semana. Error. 
 - Si estancado, agrega 1 serie por ejercicio antes de cambiar ejercicios
 - Si fatigado, reduce 1 serie y asegúrate de dormir y comer suficiente
 
-![Deportista practicando tecnica correcta de levantamiento con pesas en gimnasio](https://images.pexels.com/photos/3763695/pexels-photo-3763695.jpeg?auto=compress&cs=tinysrgb&w=800)
+![Gimnasta sostiene una posición en L en las barras paralelas](https://images.pexels.com/photos/3763695/pexels-photo-3763695.jpeg?auto=compress&cs=tinysrgb&w=800)
 
 ## Qué dice la ciencia sobre entrenamiento para principiantes
 

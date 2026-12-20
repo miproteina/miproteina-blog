@@ -18,7 +18,7 @@ wpId: 356
 
 **Las dos son proteínas completas, pero no son iguales.** Según la posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio, la proteína de suero (whey), la caseína y la soya puntúan parecido en las evaluaciones de calidad de proteína; aun así, la investigación muestra que la de suero tiene una ventaja clara sobre la de soya en la síntesis de proteína muscular justo después de tomarla, y la posición considera la soya una proteína completa de menor calidad ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Si toleras los lácteos, la whey es la opción más estudiada; si no tomas leche o eres vegano, la soya es una alternativa completa.
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-778" src="https://cdn.miproteina.com.co/blog/2021/05/33.jpg" alt="" width="1499" height="1002" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-778" src="https://cdn.miproteina.com.co/blog/2021/05/33.jpg" alt="Mujer sonriente en un parque flexiona el brazo y sostiene un shaker" width="1499" height="1002" />
 
 ## Soya vs. suero, en una tabla
 

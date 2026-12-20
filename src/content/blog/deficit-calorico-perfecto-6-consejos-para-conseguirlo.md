@@ -21,7 +21,7 @@ Un déficit calórico es comer menos energía (calorías) de la que gastas en el
 
 No hace falta una dieta concreta. Lo que decide el resultado es la diferencia entre lo que comes y lo que gastas, no la hora a la que entrenas ni un alimento «mágico».
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1116" src="https://cdn.miproteina.com.co/blog/2023/08/Proyecto-nuevo-27.jpg" alt="" width="1200" height="630" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1116" src="https://cdn.miproteina.com.co/blog/2023/08/Proyecto-nuevo-27.jpg" alt="Persona descalza se sube a una báscula" width="1200" height="630" />
 
 ## Cómo saber cuántas calorías gastas
 
@@ -44,7 +44,7 @@ Las calculadoras estiman ese gasto con tu edad, sexo, estatura, peso y nivel de 
 5. **Muévete más.** El entrenamiento con pesas, el cardio y caminar más aumentan el gasto. Sumar movimiento te deja comer un poco más con el mismo déficit.
 6. **Revisa cada dos o tres semanas.** Si tu peso no cambia, ajusta un poco la comida o el movimiento. Si te sientes sin energía todo el tiempo, el recorte puede ser demasiado grande.
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1117" src="https://cdn.miproteina.com.co/blog/2023/08/Proyecto-nuevo-28.jpg" alt="" width="1200" height="630" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1117" src="https://cdn.miproteina.com.co/blog/2023/08/Proyecto-nuevo-28.jpg" alt="Persona sirve polvo con una cuchara en el vaso de una licuadora junto a pollo crudo, aguacate y queso" width="1200" height="630" />
 
 ## ¿Importa qué dieta sigas?
 

@@ -24,7 +24,7 @@ Si tienes una duda sobre un producto, escríbenos por el [WhatsApp de ventas](ht
 
 Si tienes una condición de salud, estás en embarazo o tomas medicamentos, consulta con tu médico o con un profesional de la nutrición antes de tomar cualquier suplemento.
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1482" src="https://cdn.miproteina.com.co/blog/2024/05/STA-BARBARA-5.jpeg" alt="" width="1600" height="721" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1482" src="https://cdn.miproteina.com.co/blog/2024/05/STA-BARBARA-5.jpeg" alt="Interior de una tienda física de Miproteina con estantes de suplementos" width="1600" height="721" />
 
 ## Dónde consultar envíos, pagos y devoluciones
 

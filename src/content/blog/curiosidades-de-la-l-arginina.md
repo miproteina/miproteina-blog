@@ -20,7 +20,7 @@ wpId: 546
 
 La L-arginina es un aminoácido, uno de los componentes de las proteínas. En adultos no se considera esencial: el cuerpo la obtiene de las proteínas de la comida y también la fabrica en el intestino delgado a partir de otros aminoácidos (prolina, glutamato y glutamina). Es conocida en el mundo deportivo porque participa en la producción de óxido nítrico, una molécula que interviene en la dilatación de los vasos sanguíneos ([Viribay et al., 2020](https://doi.org/10.3390/nu12051300)). Por eso aparece en la fórmula de muchos pre-entrenos.
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-723" src="https://cdn.miproteina.com.co/blog/2021/09/13.jpg" alt="" width="1498" height="999" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-723" src="https://cdn.miproteina.com.co/blog/2021/09/13.jpg" alt="Manos que sostienen una cápsula y un frasco blanco" width="1498" height="999" />
 
 ## ¿Para qué se usa la L-arginina en el gimnasio?
 

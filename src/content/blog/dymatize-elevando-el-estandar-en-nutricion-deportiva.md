@@ -20,7 +20,7 @@ wpId: 1442
 
 **Dymatize es una marca de suplementos que hoy pertenece a BellRing Brands**, la empresa dueña también de Premier Protein y PowerBar ([BellRing Brands, marcas](https://bellring.com/brands)). En las etiquetas de sus productos para el mercado estadounidense figura como distribuidor Premier Nutrition, con dirección en Emeryville, California ([etiqueta de ISO100 en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/302414.pdf)).
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1449" src="https://cdn.miproteina.com.co/blog/2024/03/IMAGEN-DE-ARTICULO.jpg" alt="" width="1280" height="720" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1449" src="https://cdn.miproteina.com.co/blog/2024/03/IMAGEN-DE-ARTICULO.jpg" alt="Hombre hace press de banca con barra" width="1280" height="720" />
 
 ## Dymatize en datos
 
@@ -42,7 +42,7 @@ En la tienda puedes ver los [productos de Dymatize](https://miproteina.com.co/dy
 
 La disponibilidad, los tamaños y los sabores cambian; la ficha de cada producto muestra lo que hay en el momento.
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1450" src="https://cdn.miproteina.com.co/blog/2024/03/IMAGEN-DE-ARTICULO-1.jpg" alt="" width="1280" height="720" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1450" src="https://cdn.miproteina.com.co/blog/2024/03/IMAGEN-DE-ARTICULO-1.jpg" alt="Collage de deportistas entrenando: carrera, levantamiento con barra y gimnasio" width="1280" height="720" />
 
 ## Cómo leer la etiqueta de ISO100
 

@@ -36,7 +36,7 @@ wpId: 281
 </ul>
 <p>&nbsp;</p>
 <p style="padding-left: 40px; text-align: center;"><em><strong><span style="color: #808080;">Primero que todo, que ante una lesión nunca se debe aguantar el dolor, ignorar el cuerpo cuando da estos avisos, es el peor error. </span></strong></em><em><strong><span style="color: #808080;">La intensión de seguir pese a una lesión puede agravar mas la situación, lo mas recomendable es descansar, pausar el ejercicio por un tiempo, porque el continuar puede empeorar la situación. Algunas lesiones deben ser inmediatamente examinadas por el medico.</span></strong></em></p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1167" src="https://cdn.miproteina.com.co/blog/2021/04/EItU_8hXYAIiW12-1.jpg" alt="" width="900" height="600" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1167" src="https://cdn.miproteina.com.co/blog/2021/04/EItU_8hXYAIiW12-1.jpg" alt="Hombre revisa la rodilla de una corredora en un sendero" width="900" height="600" /></p>
 <ul>
 <li>Hidratación pilar básico</li>
 <li>Hacer un buen estiramiento o recuperación después del entrenamiento.</li>

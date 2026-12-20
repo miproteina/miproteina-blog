@@ -56,7 +56,7 @@ wpId: 940
 <h3>En la union esta la fuerza</h3>
 <p>La expansión de Miproteina permitió la apertura de franquicias en sitios estratégicos del país, donde el mayor reto era acoplar todas las nuevas ideas y personalidades que se sumaban a la marca.</p>
 <p>Estas experiencias permitieron la independización de nuevas marcas, como el crecimiento de los que siguen formando parte de <a href="https://miproteina.com.co/tiendas/"><strong>Franquicias Miproteina</strong></a></p>
-<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1433" src="https://cdn.miproteina.com.co/blog/2022/12/Proyecto-nuevo-9.jpg" alt="" width="1280" height="720" /></p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1433" src="https://cdn.miproteina.com.co/blog/2022/12/Proyecto-nuevo-9.jpg" alt="Collage de personas en tiendas Miproteina con cajas de regalo" width="1280" height="720" /></p>
 <h2>¿Qué representa hoy Miproteina?</h2>
 <p>Cuando se escribió esta historia, a finales de 2022, Miproteina seguía creciendo como tienda en línea de suplementación deportiva en Colombia. Hoy puedes comprar en la <a href="https://miproteina.com.co/">tienda en línea</a> o en las <a href="https://miproteina.com.co/tiendas/">tiendas físicas</a>.</p>
 <p>Por ese motivo, el mayor consejo dentro del mercado fitness es persistir y resistir, apreciando cada oportunidad que toca la puerta.</p>

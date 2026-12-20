@@ -28,7 +28,7 @@ En la práctica:
 - Sube poco a poco la carga o las repeticiones. Si haces siempre lo mismo, el estímulo deja de crecer.
 - Si estás empezando, un [plan básico de 4 días para principiantes](/plan-basico-4-dias-para-principiantes/) te sirve de punto de partida.
 
-<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1417" src="https://cdn.miproteina.com.co/blog/2024/03/Proyecto-nuevo-1.jpg" alt="" width="1280" height="720" />
+<img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1417" src="https://cdn.miproteina.com.co/blog/2024/03/Proyecto-nuevo-1.jpg" alt="Hombre sorprendido frente a una mesa con torta, panqueques, panes y leche" width="1280" height="720" />
 
 ## 2. Come un poco más de lo que gastas
 
