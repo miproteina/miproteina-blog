@@ -20,7 +20,7 @@ wpId: 153
 ---
 <p style="text-align: center;"><em>Las proteínas para diabéticos son un tema complicado, ya qué llevar un nivel de azúcar estable requiere cuidado&#8230;.Pero no es imposible si mejoras tus hábitos alimenticios.</em></p>
 <p>La importancia de la suplementación para diabéticos radica en los nutrientes que su mismo cuerpo transporta (hidratos de carbono, las grasas y las proteínas)</p>
-<p>Por esto es beneficioso el consumo de <strong><a href="https://miproteina.com.co/proteinas/">suplementos proteicos</a></strong> que aporten mayores nutrientes, vitaminas, fuerza muscular y desarrollo de masa muscular limpia, sobre todo si se trata de diabetes tipo 2.</p>
+<p>Por esto es beneficioso el consumo de <strong>suplementos proteicos</strong> que aporten mayores nutrientes, vitaminas, fuerza muscular y desarrollo de masa muscular limpia, sobre todo si se trata de diabetes tipo 2.</p>
 <p>¡Si eres una persona diabética <strong>es el momento de suplementarse</strong> de la forma correcta!</p>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-996" src="https://cdn.miproteina.com.co/blog/2021/04/miproteona-batido-2.jpg" alt="Vasos de postre con crema, fruta amarilla y arándanos" width="1800" height="1194" /></p>
 <h2>Beneficios de las proteínas para diabéticos</h2>

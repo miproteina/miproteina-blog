@@ -93,6 +93,6 @@ Si tienes una condición de salud, pide a un profesional que te ayude a ajustar 
 - [Cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/)
 - [Proteína whey: cuándo y cómo tomarla](/proteina-whey-cuando-tomarla/)
 
-En la tienda puedes ver las [proteínas concentradas](https://miproteina.com.co/proteina-concentrada/), con la tabla nutricional de cada producto en su ficha.
+En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/) o la [Isolate de Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/), con la tabla nutricional en su ficha.
 
 *Fuente: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultada el 13-dic-2026. Se quitaron de la versión anterior las cifras de macronutrientes por alimento y varios estudios, porque no tenían una fuente verificable.*

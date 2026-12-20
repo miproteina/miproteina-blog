@@ -19,12 +19,12 @@ productos:
   - nombre: "Cell-Tech Creactor, MuscleTech"
     ruta: "/muscletech/celltech-creactor/"
     nota: "Creatina HCl y creatina ácido libre, sin sabor o Fruit Punch"
-  - nombre: "Creatinas"
-    ruta: "/creatinas/"
-    nota: "Todas las creatinas de la tienda"
-  - nombre: "Creatina monohidratada"
-    ruta: "/creatina-monohidrata/"
-    nota: "Todas las monohidratadas de la tienda"
+  - nombre: "Platinum Creatine, MuscleTech"
+    ruta: "/muscletech/platinum-creatine/"
+    nota: "Monohidratada micronizada, en polvo sin sabor o en cápsulas"
+  - nombre: "Creatina, Basic Supplements"
+    ruta: "/basic-supplements/creatine-monohydrate-basic-supplements/"
+    nota: "Creatina monohidratada en polvo, 300 g o 1 kg"
 fuentes:
   - titulo: "Common questions and misconceptions about creatine supplementation: what does the scientific evidence really show? (Antonio et al., 2021)"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7871530/"
@@ -114,4 +114,4 @@ Según una revisión de 2021, ningún estudio publicado mostró que las sales de
 - [Creatina monohidratada: qué es, de dónde sale y cómo compararla](/creatina-monohidrato-pureza/)
 - [Creatina monohidratada o micronizada: diferencias y cuál elegir](/creatina-monohidratada-y-micronizada-diferencias/)
 
-En la tienda puedes [ver Cell-Tech Creactor](https://miproteina.com.co/muscletech/celltech-creactor/) o [todas las creatinas](https://miproteina.com.co/creatinas/).
+En la tienda puedes [ver Cell-Tech Creactor](https://miproteina.com.co/muscletech/celltech-creactor/) o, si prefieres monohidratada, [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/).

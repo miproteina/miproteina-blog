@@ -69,6 +69,6 @@ Si tienes una condición de salud, tomas medicamentos o estás en embarazo, cons
 - [Cuándo tomar la proteína whey](/proteina-whey-cuando-tomarla/)
 - [Cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/)
 
-En la tienda puedes ver las [proteínas](https://miproteina.com.co/proteinas/) y las [creatinas](https://miproteina.com.co/creatinas/), con la etiqueta de cada producto en su ficha.
+En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/) y [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/), con la etiqueta en su ficha.
 
 *Fuentes: Kreider RB et al. ISSN position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18. Jäger R et al. ISSN Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultadas el 13-dic-2026. Se quitaron de la versión anterior afirmaciones sin fuente sobre fatiga y degradación muscular, y enlaces a productos que no correspondían al texto.*

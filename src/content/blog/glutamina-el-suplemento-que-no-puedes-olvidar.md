@@ -20,7 +20,7 @@ wpSlug: "glutamina-el-suplemento-que-no-puedes-olvidar"
 wpId: 343
 ---
 <p style="text-align: center;"><em>Si todos supieran las maravillas que esconde la Glutamina, la apreciaríamos más</em></p>
-<p>La <strong><a href="https://miproteina.com.co/aminoacidos/">glutamina</a></strong> es producida por el cuerpo, aunque este no sea un aminoácido esencial, representa uno de los mas importantes en el organismo, gracias a sus innumerables funciones.</p>
+<p>La <strong>glutamina</strong> es producida por el cuerpo, aunque este no sea un aminoácido esencial, representa uno de los mas importantes en el organismo, gracias a sus innumerables funciones.</p>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-792" src="https://cdn.miproteina.com.co/blog/2021/05/381.jpg" alt="Cuchara medidora que vierte polvo blanco en un vaso con agua" width="1500" height="1479" /></p>
 <h2>Lleva la glutamina más allá de tu entrenamiento</h2>
 <p>Cuando un suplemento es importante dentro de la salud como en el entrenamiento, es mas que necesario conocer como podría mejorar el rendimiento físico:</p>

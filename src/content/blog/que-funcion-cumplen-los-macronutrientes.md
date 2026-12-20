@@ -77,6 +77,6 @@ Son rangos para la población general. Si entrenas con un objetivo concreto, la 
 - **Para bajar de grasa:** lo que manda es el total de calorías. Lee [cómo hacer un déficit calórico](/deficit-calorico-perfecto-6-consejos-para-conseguirlo/).
 - **Para subir de peso o ganar músculo:** lee [superávit calórico](/superavit-calorico-todo-lo-que-debes-saber/).
 
-En la tienda, cada ficha de [proteína](https://miproteina.com.co/proteinas/) muestra su tabla nutricional, con proteína, carbohidratos y grasa por porción.
+En la tienda, cada ficha de proteína muestra su tabla nutricional, con proteína, carbohidratos y grasa por porción.
 
 *Fuentes: FAO. Food energy: methods of analysis and conversion factors, cap. 3 (2003). Organización Mundial de la Salud, nota descriptiva «Healthy diet». Consultadas el 13-dic-2026.*

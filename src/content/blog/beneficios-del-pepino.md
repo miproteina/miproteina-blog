@@ -28,7 +28,7 @@ wpId: 1028
 <ul>
 <li class="p1">Calorías 11,73</li>
 <li class="p1"><span class="Apple-converted-space"> </span>Carbohidratos: 1,90 g</li>
-<li class="p1"><span class="Apple-converted-space"> </span><strong><a href="https://miproteina.com.co/proteinas/">Proteínas</a></strong>: 0,6 g</li>
+<li class="p1"><span class="Apple-converted-space"> </span><strong>Proteínas</strong>: 0,6 g</li>
 <li class="p1"><span class="Apple-converted-space"> </span>Grasas: 0,2 g</li>
 <li class="p1"><span class="Apple-converted-space"> </span>Fibra: 0,7 g</li>
 <li class="p1"><span class="Apple-converted-space"> </span>Agua: 96,7 g</li>

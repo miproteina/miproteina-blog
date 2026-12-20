@@ -52,6 +52,4 @@ Si tienes una condición de salud, tomas medicamentos para la presión o el cora
 - [Pre-entreno: qué es, qué contiene y si se puede tomar todos los días](/pre-entrenos-mas-rendimiento-mas-fuerza/).
 - [Qué son los macronutrientes y qué función cumplen](/que-funcion-cumplen-los-macronutrientes/).
 
-En la tienda puedes ver los [aminoácidos](https://miproteina.com.co/aminoacidos/), con la etiqueta de cada producto en su ficha.
-
 *Fuente: Viribay A et al. Effects of Arginine Supplementation on Athletic Performance Based on Energy Metabolism: A Systematic Review and Meta-Analysis. Nutrients. 2020;12(5):1300. Se usa para la definición y el estado de la evidencia, no para atribuir efectos. Consultada el 13-dic-2026. Se quitaron de la versión anterior los efectos sobre la hormona del crecimiento, la grasa corporal y el envejecimiento, y la dosis diaria, porque no tenían fuente.*

@@ -56,7 +56,7 @@ Evita convertir el superávit en una excusa para comer ultraprocesados todo el d
 
 ## ¿Necesito un ganador de peso?
 
-No es obligatorio. Un ganador de peso (gainer) es una mezcla en polvo de carbohidratos y proteína que sirve para sumar calorías en una bebida cuando comer más te resulta difícil. Si lo usas, cuenta sus calorías dentro del total del día y sigue el modo de uso de la etiqueta. Puedes ver los [ganadores de masa (gainers)](https://miproteina.com.co/ganadores-de-masa-gainers/) de la tienda y comparar las calorías por porción en cada ficha.
+No es obligatorio. Un ganador de peso (gainer) es una mezcla en polvo de carbohidratos y proteína que sirve para sumar calorías en una bebida cuando comer más te resulta difícil. Si lo usas, cuenta sus calorías dentro del total del día y sigue el modo de uso de la etiqueta. En la tienda puedes ver, por ejemplo, [Mass Tech Elite de MuscleTech](https://miproteina.com.co/muscletech/masstechelite/) y [Mass de Basic Supplements](https://miproteina.com.co/basic-supplements/massbasic/), y comparar las calorías por porción en cada ficha.
 
 ## Errores comunes
 

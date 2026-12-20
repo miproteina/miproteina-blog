@@ -11,6 +11,13 @@ tags:
   - "rendimiento"
   - "ganar masa muscular"
 author: "Equipo Miproteina"
+productos:
+  - nombre: "Platinum Creatine, MuscleTech"
+    ruta: "/muscletech/platinum-creatine/"
+    nota: "Monohidratada micronizada, en polvo sin sabor o en cápsulas"
+  - nombre: "Creatina, Basic Supplements"
+    ruta: "/basic-supplements/creatine-monohydrate-basic-supplements/"
+    nota: "Creatina monohidratada en polvo, 300 g o 1 kg"
 wpSlug: "creatina-en-ayunas-mitos-realidad"
 ---
 
@@ -61,7 +68,7 @@ Si tienes problemas de riñón o cualquier otra condición de salud, tomas medic
 
 ## ¿Qué creatina elegir?
 
-Lee [creatina monohidratada y micronizada: diferencias](/creatina-monohidratada-y-micronizada-diferencias/). En la tienda puedes ver la categoría de [creatina monohidratada](https://miproteina.com.co/creatina-monohidrata/) y todas las [creatinas](https://miproteina.com.co/creatinas/).
+Lee [creatina monohidratada y micronizada: diferencias](/creatina-monohidratada-y-micronizada-diferencias/). En la tienda la encuentras, por ejemplo, en [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) y en la [creatina de Basic Supplements](https://miproteina.com.co/basic-supplements/creatine-monohydrate-basic-supplements/).
 
 ## Sigue leyendo
 

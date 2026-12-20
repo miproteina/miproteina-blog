@@ -11,6 +11,16 @@ tags:
   - "proteina aislada"
   - "proteina vegana"
 author: "Equipo Miproteina"
+productos:
+  - nombre: "Whey, Basic Supplements"
+    ruta: "/basic-supplements/wheybasic/"
+    nota: "Proteína de suero en polvo, 2 o 5 lb"
+  - nombre: "Isolate, Basic Supplements"
+    ruta: "/basic-supplements/isolatebasic/"
+    nota: "Proteína aislada (isolate), 2 o 5 lb"
+  - nombre: "Syntha-6, BSN"
+    ruta: "/bsn/syntha-6/"
+    nota: "Mezcla de proteínas de suero y de leche, según su etiqueta"
 wpSlug: "como-elegir-proteina-segun-tu-objetivo"
 ---
 
@@ -76,6 +86,6 @@ La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteín
 - [Proteína de soya vs. proteína de suero](/proteina-de-soya-vs-proteina-de-suero/)
 - [Desayuno alto en proteína en 10 minutos](/desayuno-alto-en-proteina-en-10-minutos/)
 
-En la tienda puedes ver las [proteínas concentradas](https://miproteina.com.co/proteina-concentrada/), las [proteínas aisladas](https://miproteina.com.co/proteina-aislada-isolate/) y la [caseína](https://miproteina.com.co/caseina-secuenciales/), con la tabla nutricional de cada producto en su ficha.
+En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/), la [Isolate de Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/), [Syntha-6 de BSN](https://miproteina.com.co/bsn/syntha-6/) y la [caseína](https://miproteina.com.co/caseina-secuenciales/), con la tabla nutricional de cada producto en su ficha.
 
 *Fuente: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultada el 13-dic-2026. Se quitaron de la versión anterior precios, porcentajes y estudios sin fuente verificable.*

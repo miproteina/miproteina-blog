@@ -77,6 +77,6 @@ Entrena a la hora que puedas cumplir con constancia. Si en ayunas te mareas o te
 - [Qué comer en definición](/que-alimentos-comer-en-fase-de-definicion/).
 - [Snacks altos en proteína para la tarde](/3-snacks-altos-en-proteina-para-la-tarde/).
 
-Si tienes una condición de salud, estás en embarazo o tomas medicamentos, consulta con un profesional antes de cambiar tu alimentación. En la tienda puedes ver las [proteínas](https://miproteina.com.co/proteinas/), con la tabla nutricional en cada ficha.
+Si tienes una condición de salud, estás en embarazo o tomas medicamentos, consulta con un profesional antes de cambiar tu alimentación. En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/) o la [Isolate de Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/), con la tabla nutricional en su ficha.
 
 *Fuentes: Brinkworth GD et al. Long-term effects of a very-low-carbohydrate weight loss diet compared with an isocaloric low-fat diet after 12 mo. Am J Clin Nutr. 2009;90(1):23-32. Schoenfeld BJ et al. Body composition changes associated with fasted versus non-fasted aerobic exercise. J Int Soc Sports Nutr. 2014;11:54. Resúmenes consultados el 13-dic-2026.*

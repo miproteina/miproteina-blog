@@ -23,9 +23,6 @@ productos:
   - nombre: "Syntha-6, BSN"
     ruta: "/bsn/syntha-6/"
     nota: "Mezcla de concentrado, aislado, hidrolizado y caseína, según su etiqueta"
-  - nombre: "Proteína aislada"
-    ruta: "/proteina-aislada-isolate/"
-    nota: "Todas las proteínas aisladas de la tienda"
 fuentes:
   - titulo: "International Society of Sports Nutrition Position Stand: protein and exercise (Jäger et al., 2017)"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/"
@@ -119,4 +116,4 @@ El modo de uso es el que indica la etiqueta de cada producto. Si tienes una cond
 
 - [Cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/)
 
-En la tienda puedes [ver las proteínas aisladas](https://miproteina.com.co/proteina-aislada-isolate/) o [todas las proteínas](https://miproteina.com.co/proteinas/).
+En la tienda puedes ver la [Isolate de Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/), la [Sascha Isolate](https://miproteina.com.co/sascha-fitness/sascha-isolate/) o [Syntha-6 de BSN](https://miproteina.com.co/bsn/syntha-6/), que según su etiqueta mezcla proteínas de suero y de leche.

@@ -40,7 +40,7 @@ Prefiere comida real para cubrir ese excedente: arroz, papa, avena, plátano, fr
 
 La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio expresa la proteína del día como un rango que se calcula según el peso corporal, repartido en varias comidas a lo largo del día ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Cuánta te corresponde a ti depende de tu peso, tu entrenamiento y tu salud: defínelo con un nutricionista o un profesional de la salud.
 
-Las fuentes de comida son la base: pollo, pescado, carne, huevos, lácteos, legumbres. Una [proteína en polvo](https://miproteina.com.co/proteinas/) es una forma práctica de completar la cifra cuando no llegas con la comida; no es obligatoria. Si tienes una condición de salud, consulta con un profesional antes de cambiar tu ingesta.
+Las fuentes de comida son la base: pollo, pescado, carne, huevos, lácteos, legumbres. Una proteína en polvo es una forma práctica de completar la cifra cuando no llegas con la comida; no es obligatoria. Si tienes una condición de salud, consulta con un profesional antes de cambiar tu ingesta.
 
 ## 4. No olvides carbohidratos y grasas
 
@@ -72,6 +72,6 @@ El músculo se adapta entre una sesión y otra, no durante ella. Dormir bien y n
 - [Proteína whey: cuándo tomarla](/proteina-whey-cuando-tomarla/).
 - [Cómo romper un estancamiento en el gym](/como-romper-un-estancamiento-en-el-gym/).
 
-Si te cuesta llegar a tus calorías con comida, en la tienda puedes ver los [ganadores de masa (gainers)](https://miproteina.com.co/ganadores-de-masa-gainers/) y comparar las calorías por porción en cada ficha.
+Si te cuesta llegar a tus calorías con comida, en la tienda puedes ver, por ejemplo, [Mass Tech Elite de MuscleTech](https://miproteina.com.co/muscletech/masstechelite/) y [Mass de Basic Supplements](https://miproteina.com.co/basic-supplements/massbasic/), dos ganadores de masa (gainers), y comparar las calorías por porción en cada ficha.
 
 *Fuentes: Schoenfeld BJ. The mechanisms of muscle hypertrophy and their application to resistance training. J Strength Cond Res. 2010;24(10):2857-2872. Iraki J et al. Nutrition Recommendations for Bodybuilders in the Off-Season: A Narrative Review. Sports. 2019;7(7):154. Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultadas el 13-dic-2026.*

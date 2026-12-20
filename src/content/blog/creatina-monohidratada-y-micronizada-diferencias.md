@@ -21,9 +21,9 @@ productos:
   - nombre: "Platinum Creatine, MuscleTech"
     ruta: "/muscletech/platinum-creatine/"
     nota: "Monohidratada micronizada, en polvo sin sabor o en cápsulas"
-  - nombre: "Creatina monohidratada"
-    ruta: "/creatina-monohidrata/"
-    nota: "Todas las monohidratadas de la tienda"
+  - nombre: "Creatina, Basic Supplements"
+    ruta: "/basic-supplements/creatine-monohydrate-basic-supplements/"
+    nota: "Creatina monohidratada en polvo, 300 g o 1 kg"
 fuentes:
   - titulo: "International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine (Kreider et al., 2017)"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/"
@@ -117,4 +117,4 @@ Las cantidades de la tabla son las que declara cada etiqueta por servicio, no un
 - [Creatina monohidratada: qué es, de dónde sale y cómo compararla](/creatina-monohidrato-pureza/)
 - [Cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/)
 
-En la tienda puedes [ver las creatinas monohidratadas](https://miproteina.com.co/creatina-monohidrata/) o [todas las creatinas](https://miproteina.com.co/creatinas/).
+En la tienda puedes ver [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) o la [creatina de Basic Supplements](https://miproteina.com.co/basic-supplements/creatine-monohydrate-basic-supplements/).

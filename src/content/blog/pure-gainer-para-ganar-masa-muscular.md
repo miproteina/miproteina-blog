@@ -18,7 +18,7 @@ noindex: true
 ---
 <h2 style="text-align: center;"><em>Pure Gainer, una proteína que llego para cambiarlo todo </em></h2>
 <p>Es muy conocido en el mundo fitness y de la suplementación deportiva, que las proteínas ganadoras de peso y volumen  aporten grandes cantidades de calorías por servicio, sino también que sean de una buena base de carbohidratos.</p>
-<p>También, que contengan un perfil completo de <strong><a href="https://miproteina.com.co/aminoacidos/">aminoácidos</a> </strong>y excelente valor biológico; pero lo que no cuentan es el efecto que puede tener en la salud sino se consume de forma adecuada.</p>
+<p>También, que contengan un perfil completo de <strong>aminoácidos </strong>y excelente valor biológico; pero lo que no cuentan es el efecto que puede tener en la salud sino se consume de forma adecuada.</p>
 <p>El consumo de este tipo de proteínas (gainers o ganadoras) es una decisión  donde debe tener claro indicaciones en cuanto a su dosificación, que solo se podrá aprovechar correctamente si se acompaña de un plan de entrenamiento; reconociendo que es un reto llegar a ese umbral sin acumular altas cantidades de grasa en nuestro cuerpo.</p>
 <p>Ademas, el consumo de proteínas ganadoras de peso no asegura la ganancia de musculatura sin afectación del indice de grasa corporal. Por lo que los complementos alimenticios deben ser balanceados y acorde a la dieta.</p>
 <p><img loading="lazy" decoding="async" class="aligncenter wp-image-1018 size-full" title="pure-gainer-para-ganar-masa-muscular" src="https://cdn.miproteina.com.co/blog/2023/03/Proyecto-nuevo-4.jpg" alt="Hombre pela un banano en una cocina junto a frutas y un shaker" width="1422" height="800" /></p>

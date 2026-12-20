@@ -48,7 +48,7 @@ noindex: true
 <li>Una dieta adecuada en deficit calórico</li>
 <li> Entrenamiento con peso adecuado y cantidad alta de repeticiones</li>
 <li>Alimentos bajos en calorías</li>
-<li>Proteínas <strong><a href="https://miproteina.com.co/proteina-aislada-isolate/">hidrolizadas o aisladas</a></strong> para una mayor absorción de proteínas con porcentaje muy bajo de calorías</li>
+<li>Proteínas <strong>hidrolizadas o aisladas</strong> para una mayor absorción de proteínas con porcentaje muy bajo de calorías</li>
 <li>Utilizar <strong>quemadores</strong> o productos que produzcan termogénesis</li>
 <li>Picolinato de chromo para reducir la ansiedad de comer</li>
 </ol>
@@ -62,7 +62,7 @@ noindex: true
 <li>Llevar una alimentación balanceada</li>
 <li>Incluir <strong>colágeno</strong> tipo I,II yIII, y glutamina para cuidado de la masa muscular, articulaciones y cabello</li>
 <li>Evitar el consumo de alcohol y tabaco</li>
-<li>incorporar a sus entrenamientos <strong><a href="https://miproteina.com.co/creatina-monohidrata/">creatina monohidrato</a></strong> para mejorar su resistencia y fuerza</li>
+<li>incorporar a sus entrenamientos <strong>creatina monohidrato</strong> para mejorar su resistencia y fuerza</li>
 <li>Establecer hábitos de actividad física interdiaria como; trotar, caminar, nadar</li>
 </ol>
 <p>Es claro que hay muchas mas recomendaciones y suplementos que de acuerdo a cada papá pueden funcionarle mejor, siempre en guía de su medico y nuestros asesores brinda a papa la atenciÓn que me merece para mejorar su complexion física.</p>

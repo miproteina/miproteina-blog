@@ -11,6 +11,13 @@ tags:
   - "suplementacion"
   - "rendimiento"
 author: "Equipo Miproteina"
+productos:
+  - nombre: "Platinum Creatine, MuscleTech"
+    ruta: "/muscletech/platinum-creatine/"
+    nota: "Monohidratada micronizada, en polvo sin sabor o en cápsulas"
+  - nombre: "Creatina, Basic Supplements"
+    ruta: "/basic-supplements/creatine-monohydrate-basic-supplements/"
+    nota: "Creatina monohidratada en polvo, 300 g o 1 kg"
 wpSlug: "creatina-carga-si-o-no"
 ---
 
@@ -58,7 +65,7 @@ Es decir: la carga cambia la velocidad, no el punto de llegada.
 
 ## ¿Qué creatina elegir?
 
-La creatina monohidratada es la forma más estudiada, según la misma posición. Si quieres saber si te conviene la micronizada, lee [creatina monohidratada y micronizada: diferencias](/creatina-monohidratada-y-micronizada-diferencias/) y [qué es la creatina monohidratada](/creatina-monohidrato-pureza/). En la tienda puedes ver la categoría de [creatina monohidratada](https://miproteina.com.co/creatina-monohidrata/) y todas las [creatinas](https://miproteina.com.co/creatinas/).
+La creatina monohidratada es la forma más estudiada, según la misma posición. Si quieres saber si te conviene la micronizada, lee [creatina monohidratada y micronizada: diferencias](/creatina-monohidratada-y-micronizada-diferencias/) y [qué es la creatina monohidratada](/creatina-monohidrato-pureza/). En la tienda la encuentras, por ejemplo, en [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) y en la [creatina de Basic Supplements](https://miproteina.com.co/basic-supplements/creatine-monohydrate-basic-supplements/).
 
 ![Polvo blanco que cae dentro de un shaker](https://images.pexels.com/photos/15120889/pexels-photo-15120889.jpeg?auto=compress&cs=tinysrgb&w=800)
 

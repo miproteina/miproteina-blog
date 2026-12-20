@@ -23,9 +23,9 @@ productos:
   - nombre: "Creatine Chews, MuscleTech"
     ruta: "/muscletech/creatine-chews/"
     nota: "Monohidratada en tabletas masticables"
-  - nombre: "Creatina monohidratada"
-    ruta: "/creatina-monohidrata/"
-    nota: "Todas las monohidratadas de la tienda"
+  - nombre: "Creatina, Basic Supplements"
+    ruta: "/basic-supplements/creatine-monohydrate-basic-supplements/"
+    nota: "Creatina monohidratada en polvo, 300 g o 1 kg"
 fuentes:
   - titulo: "International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine (Kreider et al., 2017)"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/"
@@ -125,7 +125,7 @@ Para cada fila tomamos la etiqueta oficial que publica el fabricante en Estados 
 
 **Nota sobre Platinum Creatine en polvo:** el número de servicios cambia con el tamaño del envase y no hemos confirmado qué versión llega a la tienda, así que solo publicamos el servicio y la creatina monohidratada por servicio.
 
-Las demás creatinas de la tienda están en [todas las creatinas](https://miproteina.com.co/creatinas/).
+La tienda también tiene la [creatina de Basic Supplements](https://miproteina.com.co/basic-supplements/creatine-monohydrate-basic-supplements/); su etiqueta está en la ficha.
 
 Las cantidades de la tabla son las que declara cada etiqueta por servicio, no una recomendación. El modo de uso es el que indica tu envase. Si tienes una condición de salud o tomas medicamentos, consulta con un profesional antes de tomar cualquier suplemento.
 
@@ -147,4 +147,4 @@ En polvo, la creatina monohidratada es muy estable: no muestra señales de degra
 - [Creatina monohidratada o micronizada: diferencias y cuál elegir](/creatina-monohidratada-y-micronizada-diferencias/)
 - [Cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/)
 
-En la tienda puedes [ver las creatinas monohidratadas](https://miproteina.com.co/creatina-monohidrata/) o [todas las creatinas](https://miproteina.com.co/creatinas/).
+En la tienda puedes ver [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/), [Creatine Chews de MuscleTech](https://miproteina.com.co/muscletech/creatine-chews/) o la [creatina de Basic Supplements](https://miproteina.com.co/basic-supplements/creatine-monohydrate-basic-supplements/).

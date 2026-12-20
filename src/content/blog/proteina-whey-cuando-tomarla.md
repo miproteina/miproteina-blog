@@ -11,6 +11,16 @@ tags:
   - "recuperacion muscular"
   - "nutricion deportiva"
 author: "Equipo Miproteina"
+productos:
+  - nombre: "Whey, Basic Supplements"
+    ruta: "/basic-supplements/wheybasic/"
+    nota: "Proteína de suero en polvo, 2 o 5 lb"
+  - nombre: "Isolate, Basic Supplements"
+    ruta: "/basic-supplements/isolatebasic/"
+    nota: "Proteína aislada (isolate), 2 o 5 lb"
+  - nombre: "Sascha Isolate, Sascha Fitness"
+    ruta: "/sascha-fitness/sascha-isolate/"
+    nota: "Proteína aislada (isolate), 2 lb"
 wpSlug: "proteina-whey-cuando-tomarla"
 ---
 
@@ -80,6 +90,6 @@ Si tienes una condición de salud, consulta con un profesional antes de usar pro
 - [Proteína y creatina: ¿se pueden tomar juntas?](/proteina-y-creatina-el-match-perfecto/)
 - [Qué son los macronutrientes y qué función cumplen](/que-funcion-cumplen-los-macronutrientes/)
 
-En la tienda puedes ver las [proteínas concentradas](https://miproteina.com.co/proteina-concentrada/) y las [proteínas aisladas](https://miproteina.com.co/proteina-aislada-isolate/), con la tabla nutricional en cada ficha.
+En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/), la [Isolate de Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/) y la [Sascha Isolate](https://miproteina.com.co/sascha-fitness/sascha-isolate/), con la tabla nutricional en su ficha.
 
 *Fuente: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultada el 13-dic-2026. Se quitaron de la versión anterior cifras sin fuente (porcentajes, tablas de ejemplo con gramos por alimento) y citas a estudios que no se pudieron verificar en el detalle que se les atribuía.*

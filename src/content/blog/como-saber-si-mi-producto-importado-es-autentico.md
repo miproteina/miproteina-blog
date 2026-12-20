@@ -96,6 +96,4 @@ Si tienes una duda sobre un producto que compraste en Miproteina, escríbenos po
 
 - [Creatina monohidrato y pureza](/creatina-monohidrato-pureza/)
 
-Si buscas un producto, puedes [ver las creatinas de la tienda](https://miproteina.com.co/creatinas/) o [ver las proteínas de la tienda](https://miproteina.com.co/proteinas/).
-
 *Fuentes consultadas el 12-dic-2026: Decreto 3249 de 2006 (compilación del INVIMA, con las modificaciones del Decreto 3863 de 2008), portal del INVIMA, páginas de verificación de Optimum Nutrition y MuscleTech, páginas de autenticidad de BSN e Isopure, y la página de la agencia estadounidense sobre suplementos dietarios («Dietary Supplements»). Este artículo es informativo y no reemplaza la consulta oficial del registro.*
