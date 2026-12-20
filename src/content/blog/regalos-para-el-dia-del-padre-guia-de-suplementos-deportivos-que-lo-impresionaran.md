@@ -35,7 +35,7 @@ noindex: true
 <li>Dieta Adecuada ( Superavit Calorico)</li>
 <li>Entrenamientos con mas pesos y menos repeticiones</li>
 <li>No exceder requerimiento calórico para que no subamos el indice de grasa</li>
-<li>Apoyarse con <strong><a href="https://miproteina.com.co/ganadores-de-masa-gainers/">proteinas hipercaloricas</a></strong> para aumento de peso y volumen</li>
+<li>Apoyarse con <strong>proteinas hipercaloricas</strong> para aumento de peso y volumen</li>
 <li>Ser constante con los 3 puntos anteriores para lograr el objetivo</li>
 </ol>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1081" src="https://cdn.miproteina.com.co/blog/2023/06/desarrollando-fuerza-padre-e-hijo-entrenando-juntos-estilo-vida-familiar-saludable-familia-activa-disfruta-deporte-fitness-hombre-fuerte-bebe-mancuernas-padre-e-hijo-construyen-biceps-triceps-1.jpg" alt="Hombre levanta una mancuerna mientras carga a un bebé que sostiene una pesa de juguete" width="2000" height="1500" /></p>

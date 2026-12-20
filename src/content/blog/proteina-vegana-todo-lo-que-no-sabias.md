@@ -16,7 +16,7 @@ wpId: 316
 enCorto:
   - "La proteína vegana en polvo se hace con plantas como soya, arveja o arroz, y no lleva leche ni huevo."
   - "Sirve para sumar proteína a la dieta cuando no llegas con la comida, igual que cualquier proteína en polvo."
-  - "Cada fuente vegetal tiene menos de algún aminoácido esencial: el arroz, de lisina; la arveja y la soya, de metionina. Mezclarlas lo compensa."
+  - "Cada fuente vegetal tiene menos de algún aminoácido esencial: el arroz, de lisina; la arveja y la soya, de metionina. Mezclar arroz con arveja o con soya lo compensa en parte."
   - "En la etiqueta, mira las fuentes de proteína, la proteína por porción, los alérgenos (la soya es uno de los más comunes) y los azúcares."
 fuentes:
   - titulo: "Protein content and amino acid composition of commercially available plant-based protein isolates (Gorissen et al., 2018)"
@@ -69,7 +69,7 @@ Quizá veas la sigla DIAAS en una etiqueta o en un artículo. Es el método que 
 
 ## ¿Es igual a la proteína de suero?
 
-No son idénticas. La posición de la Sociedad Internacional de Nutrición Deportiva (ISSN) sobre proteína y ejercicio señala que las proteínas de origen animal y lácteo tienen el mayor porcentaje de aminoácidos esenciales, mientras que una proteína vegetal suele tener menos de alguno de ellos. También indica que, eligiendo bien los alimentos, es posible tener proteínas completas en una alimentación vegetariana, y que la investigación sobre fuentes como la arveja, el arroz o el cáñamo en el entrenamiento todavía es limitada ([Jäger et al., 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/)).
+No son idénticas. La posición de la Sociedad Internacional de Nutrición Deportiva (ISSN) sobre proteína y ejercicio señala que las proteínas de origen animal y lácteo tienen el mayor porcentaje de aminoácidos esenciales, mientras que una proteína vegetal suele tener menos de alguno de ellos. También indica que, con una buena elección de alimentos y, si hace falta, de suplementos, es posible tener proteínas completas en una alimentación vegetariana, y que la investigación sobre fuentes como la arveja, el arroz o el cáñamo en el entrenamiento todavía es limitada ([Jäger et al., 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/)).
 
 En la práctica:
 
@@ -80,7 +80,7 @@ Si te interesa la comparación con la soya, lee [proteína de soya vs. proteína
 
 ## Qué mirar en la etiqueta
 
-1. **Fuentes de proteína.** Están en la lista de ingredientes, de mayor a menor cantidad. Una mezcla de arveja y arroz, o de soya con otra fuente, compensa los aminoácidos que le faltan a cada una.
+1. **Fuentes de proteína.** Están en la lista de ingredientes, de mayor a menor cantidad. Una mezcla de una fuente baja en lisina (arroz o cáñamo) con una baja en metionina (arveja o soya), como arveja con arroz, compensa en parte lo que le falta a cada una.
 2. **Proteína por porción y tamaño de la porción.** Divide la proteína entre el peso de la porción para saber qué parte del polvo es proteína.
 3. **Aminograma.** Si la marca lo publica, busca la lisina y la metionina.
 4. **Alérgenos.** La soya está entre los alérgenos alimentarios frecuentes, sobre todo en niños ([MedlinePlus](https://medlineplus.gov/spanish/ency/article/000817.htm)). Revisa también si el producto se fabrica en plantas que procesan leche, si eso te importa.

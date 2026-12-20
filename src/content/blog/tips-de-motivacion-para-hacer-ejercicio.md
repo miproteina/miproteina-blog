@@ -64,7 +64,7 @@ Basta con anotar la fecha, lo que hiciste y cuántos minutos. Al final del mes v
 
 ### 5. Cambia de actividad cuando te aburras
 
-Si el gimnasio ya te cansa, prueba trotar, nadar, montar en bicicleta, bailar o jugar un partido con amigos. Cualquier actividad física cuenta para el hábito, incluidas la caminata y el deporte recreativo, según la OMS.
+Si el gimnasio ya te cansa, prueba trotar, nadar, montar en bicicleta, bailar o jugar un partido con amigos. Según la OMS, toda actividad física cuenta, incluidas caminar, montar en bicicleta, practicar deportes y las actividades recreativas.
 
 ### 6. Deja la ropa lista la noche anterior
 
@@ -85,7 +85,7 @@ Este plan es una propuesta nuestra para arrancar y crear el hábito. Cuando lo c
 | 3 | 3 | 20 | 60 |
 | 4 | 4 | 20 | 80 |
 
-Como referencia de largo plazo, la OMS recomienda que los adultos de 18 a 64 años acumulen entre 150 y 300 minutos a la semana de actividad aeróbica moderada (o entre 75 y 150 de actividad vigorosa) y que hagan ejercicios de fortalecimiento muscular dos o más días a la semana. Si todavía no llegas a esas cifras, la misma OMS aclara que hacer algo de actividad física es mejor que permanecer inactivo.
+Como referencia de largo plazo, la OMS recomienda que los adultos de 18 a 64 años acumulen entre 150 y 300 minutos a la semana de actividad aeróbica moderada (o entre 75 y 150 de actividad vigorosa) y que hagan ejercicios de fortalecimiento muscular dos o más días a la semana. Si todavía no llegas a esas cifras, la misma OMS aclara que hacer algo de actividad física es mejor que permanecer totalmente inactivo.
 
 Cuando el plan mínimo ya te salga sin pensarlo, pasa a una rutina con estructura. El [plan básico de 4 días para principiantes](/plan-basico-4-dias-para-principiantes/) trae los ejercicios día por día, y el [checklist del domingo](/checklist-domingo-preparacion-semana-fit/) te ayuda a dejar la semana organizada.
 

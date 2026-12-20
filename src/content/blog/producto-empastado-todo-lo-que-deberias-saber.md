@@ -24,7 +24,7 @@ Un suplemento en polvo se «empasta» (se compacta o se vuelve piedra) sobre tod
 
 ## ¿Qué productos se empastan con más facilidad?
 
-Los que más se compactan suelen ser los pre-entrenos y los aminoácidos en polvo. Los propios fabricantes lo advierten en la etiqueta. Por ejemplo, la etiqueta oficial de Amino Energy, de Optimum Nutrition, indica guardar el envase bien cerrado en un lugar fresco y seco «para mantener la frescura y reducir que el producto se apelmace» ([etiqueta en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/240083.pdf)).
+Los que más se compactan suelen ser los pre-entrenos y los aminoácidos en polvo. Los propios fabricantes lo advierten en la etiqueta. Por ejemplo, la etiqueta oficial de Amino Energy indica guardar el envase bien cerrado en un lugar fresco y seco «para mantener la frescura y reducir que el producto se apelmace» ([etiqueta en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/240083.pdf)).
 
 ## ¿Cómo evitar que se compacte?
 

@@ -81,7 +81,7 @@ Estos datos salen de la etiqueta oficial de cada presentación, con el mismo có
 | [Syntha-6, BSN](https://miproteina.com.co/bsn/syntha-6/) | 5 lb, Vanilla Ice Cream | 47 g (1 scoop, aprox.) | 48 | [gobsn.com](https://www.gobsn.com/cdn/shop/files/SYNTHA-6_48sv_VanillaIceCream.jpg), 20-dic-2026 |
 | [Cell-Tech Creactor, MuscleTech](https://miproteina.com.co/muscletech/celltech-creactor/) | 120 servicios, sin sabor | 2 g (1 scoop) | 120, aprox. | [muscletech.com](https://www.muscletech.com/products/cell-tech-creatine-hcl), 20-dic-2026 |
 | [Cell-Tech Creactor, MuscleTech](https://miproteina.com.co/muscletech/celltech-creactor/) | 120 servicios, Fruit Punch | 2,3 g (1 scoop) | 120, aprox. | [muscletech.com](https://www.muscletech.com/products/cell-tech-creatine-hcl), 20-dic-2026 |
-| [Creatine Chews, MuscleTech](https://miproteina.com.co/muscletech/creatine-chews/) | 90 tabletas, Citrus | 3 tabletas masticables | 30 | [muscletech.com](https://www.muscletech.com/products/creatine-chews), 20-dic-2026 |
+| [Creatine Chews, MuscleTech](https://miproteina.com.co/muscletech/creatine-chews/) | 90 tabletas, Citrus Burst | 3 tabletas masticables | 30 | [muscletech.com](https://www.muscletech.com/products/creatine-chews), 20-dic-2026 |
 | [Platinum Creatine, MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) | 100 cápsulas | 2 cápsulas | 50 | [muscletech.com](https://www.muscletech.com/products/platinum-100-creatine-capsules), 20-dic-2026 |
 
 Dos cosas que muestra la tabla:
