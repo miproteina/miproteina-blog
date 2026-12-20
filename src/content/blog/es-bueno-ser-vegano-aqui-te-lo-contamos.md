@@ -31,5 +31,5 @@ wpId: 502
 <li>Aumento de consumos en cereales, legumbres y frutos secos.</li>
 </ul>
 <h2>Proteínas veganas</h2>
-<p>Una muy buena opción de complementar este tipo de vida alimenticia es el uso de <strong><a href="https://miproteina.com.co/proteina-vegetal/">suplementos a base de frijoles y cereales</a> </strong>que puedes encontrar en Miproteina.</p>
+<p>Una muy buena opción de complementar este tipo de vida alimenticia es el uso de <strong>suplementos a base de frijoles y cereales </strong>que puedes encontrar en Miproteina.</p>
 <p>Consumir este tipo de suplementos beneficiaria y nutrirá aun mas tu alimentación</p>

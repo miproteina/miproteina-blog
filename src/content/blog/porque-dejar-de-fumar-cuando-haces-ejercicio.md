@@ -38,4 +38,4 @@ wpId: 1049
 <li>Programar el ejercicio como distracción: Realizar actividad física podría disminuir los antojos de fumar, el ejercicio libera endorfinas y mejora el estado de ánimo.</li>
 <li>Enfocarse en el progreso: Medir y registrar el progreso deportivo puede ser una motivación  para dejar de fumar, ya que se puede observar cómo el rendimiento mejora a medida que se abandona el hábito.</li>
 </ol>
-<p>Mientras se realiza ejercicio es crucial para fomentar la adopción de<strong><a href="https://miproteina.com.co/deseo-mejorar-mi-salud/"> hábitos más saludables y mejorar el rendimiento deportivo</a></strong>.</p>
+<p>Mientras se realiza ejercicio es crucial para fomentar la adopción de<strong> hábitos más saludables y mejorar el rendimiento deportivo</strong>.</p>

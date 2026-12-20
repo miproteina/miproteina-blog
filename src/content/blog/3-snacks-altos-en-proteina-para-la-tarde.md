@@ -94,6 +94,6 @@ Si tienes una condición de salud, pide a tu médico o nutricionista que te ayud
 - [Desayuno alto en proteína en 10 minutos](/desayuno-alto-en-proteina-en-10-minutos/)
 - [Qué son los macronutrientes y qué función cumplen](/que-funcion-cumplen-los-macronutrientes/)
 
-En la tienda puedes ver las [proteínas concentradas](https://miproteina.com.co/proteina-concentrada/) y las [proteínas vegetales](https://miproteina.com.co/proteina-vegetal/), con la tabla nutricional de cada producto en su ficha.
+En la tienda puedes ver las [proteínas concentradas](https://miproteina.com.co/proteina-concentrada/), con la tabla nutricional de cada producto en su ficha.
 
 *Fuente: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultada el 13-dic-2026. Se quitaron de la versión anterior varias cifras nutricionales y estudios sin fuente verificable, entre ellos uno atribuido a una revista equivocada.*

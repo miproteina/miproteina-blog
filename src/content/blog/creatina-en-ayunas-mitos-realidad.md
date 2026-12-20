@@ -61,7 +61,7 @@ Si tienes problemas de riñón o cualquier otra condición de salud, tomas medic
 
 ## ¿Qué creatina elegir?
 
-Lee [creatina monohidratada y micronizada: diferencias](/creatina-monohidratada-y-micronizada-diferencias/). En la tienda puedes ver la categoría de [creatina monohidratada](https://miproteina.com.co/creatina-monohidrata/), por ejemplo la [Creatine Monohydrate de Nutrex](https://miproteina.com.co/nutrex/creatine-monohydrate-nutrex/), y todas las [creatinas](https://miproteina.com.co/creatinas/).
+Lee [creatina monohidratada y micronizada: diferencias](/creatina-monohidratada-y-micronizada-diferencias/). En la tienda puedes ver la categoría de [creatina monohidratada](https://miproteina.com.co/creatina-monohidrata/) y todas las [creatinas](https://miproteina.com.co/creatinas/).
 
 ## Sigue leyendo
 

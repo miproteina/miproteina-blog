@@ -79,6 +79,4 @@ Guárdalo cerrado y en un lugar fresco y seco: los pre-entrenos se compactan con
 - Tomarlo en la tarde o la noche y luego no poder dormir.
 - Usarlo para compensar que duermes poco.
 
-En la tienda puedes ver los [pre-entrenos](https://miproteina.com.co/pre-entrenos/) y revisar en cada ficha la cafeína por porción y las advertencias de la etiqueta.
-
 *Fuentes: Autoridad Europea de Seguridad Alimentaria (EFSA), página temática sobre la cafeína y su opinión científica de 2015 (EFSA Journal 2015;13(5):4102). Food and Drug Administration, Dietary Supplement Labeling Guide, cap. IV. Etiqueta de Optimum Nutrition Essential Amino Energy, DSLD ID 240083. Consultadas el 13-dic-2026.*

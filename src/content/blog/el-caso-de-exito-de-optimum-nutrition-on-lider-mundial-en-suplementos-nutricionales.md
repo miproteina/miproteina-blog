@@ -40,7 +40,7 @@ Son las iniciales de Optimum Nutrition. En los envases y en las tiendas verás l
 
 ## Qué productos tiene
 
-Su catálogo incluye proteínas de suero (la línea Gold Standard), proteína aislada, caseína, creatina, aminoácidos y pre-entrenos, entre otros. La oferta cambia según el país. En la tienda puedes ver los [productos de Optimum Nutrition](https://miproteina.com.co/optimun-nutrition/) disponibles, con la tabla nutricional de cada uno en su ficha.
+Su catálogo incluye proteínas de suero (la línea Gold Standard), proteína aislada, caseína, creatina, aminoácidos y pre-entrenos, entre otros. La oferta cambia según el país.
 
 <img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1436" src="https://cdn.miproteina.com.co/blog/2024/03/Proyecto-nuevo-10.jpg" alt="Vaso con una bebida helada de color naranja, frambuesas y menta junto a un envase de Amino Energy" width="1280" height="720" />
 

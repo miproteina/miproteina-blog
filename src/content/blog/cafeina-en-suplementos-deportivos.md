@@ -17,7 +17,7 @@ wpSlug: "cafeina-en-suplementos-deportivos"
 wpId: 531
 ---
 
-La cafeína es un estimulante natural que está en el café, el té, el cacao y muchas bebidas, y también en varios suplementos deportivos, sobre todo en los [pre-entrenos](https://miproteina.com.co/pre-entrenos/) y en los termogénicos. Antes de tomar uno, mira en la etiqueta cuántos miligramos de cafeína trae cada porción y súmalos a la cafeína del resto de tu día. Para adultos sanos, la Autoridad Europea de Seguridad Alimentaria (EFSA) concluye que hasta 400 mg al día, repartidos, no generan problemas de seguridad, salvo en el embarazo ([EFSA, cafeína](https://www.efsa.europa.eu/en/topics/topic/caffeine)).
+La cafeína es un estimulante natural que está en el café, el té, el cacao y muchas bebidas, y también en varios suplementos deportivos, sobre todo en los pre-entrenos y en los termogénicos. Antes de tomar uno, mira en la etiqueta cuántos miligramos de cafeína trae cada porción y súmalos a la cafeína del resto de tu día. Para adultos sanos, la Autoridad Europea de Seguridad Alimentaria (EFSA) concluye que hasta 400 mg al día, repartidos, no generan problemas de seguridad, salvo en el embarazo ([EFSA, cafeína](https://www.efsa.europa.eu/en/topics/topic/caffeine)).
 
 <img loading="lazy" decoding="async" class="aligncenter size-full wp-image-734" src="https://cdn.miproteina.com.co/blog/2021/08/17.jpg" alt="Hombre sonriente sostiene una bandeja con dos vasos de café para llevar" width="1501" height="1000" />
 

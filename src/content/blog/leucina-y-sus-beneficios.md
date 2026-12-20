@@ -19,7 +19,7 @@ wpSlug: "leucina-y-sus-beneficios"
 wpId: 540
 ---
 <h2 style="text-align: center;">Leucina principal Bcaa&#8217;s</h2>
-<p>La leucina es un aminoácido esencial, junto con la isoleucina y la valina forman el grupo de los llamados aminoácidos ramificados (<a href="https://miproteina.com.co/bcaas/"><strong>BCAAs</strong></a>) y es uno de los veinte aminoácidos utilizados por las células para sintetizar proteínas.</p>
+<p>La leucina es un aminoácido esencial, junto con la isoleucina y la valina forman el grupo de los llamados aminoácidos ramificados (<strong>BCAAs</strong>) y es uno de los veinte aminoácidos utilizados por las células para sintetizar proteínas.</p>
 <ol>
 <li>Interviene en los procesos de crecimiento muscular</li>
 <li>Control de la glucemia</li>

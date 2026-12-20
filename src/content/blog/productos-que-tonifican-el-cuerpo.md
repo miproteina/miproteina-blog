@@ -41,7 +41,7 @@ wpId: 204
 <ul>
 <li><span style="font-weight: 400;"> Al finalizar tus entrenamientos concluye con cardio por 20/30 minutos </span></li>
 <li>Rutinas donde trabajes tu cuerpo de forma funcional, acompañada de ejercicios aeróbicos y anaeróbicos.</li>
-<li>Hidrátate constantemente y <strong>consume <a href="https://miproteina.com.co/bcaas/">Aminoácidos</a> para mayor resistencia</strong></li>
+<li>Hidrátate constantemente y <strong>consume Aminoácidos para mayor resistencia</strong></li>
 <li>Evita utilizar fajas o cinturillas cuando hagas ejercicios de core, para que tu musculo se estire de forma correcta</li>
 <li>Inicia con 15 minutos de cardio, para que tu cuerpo se prepare.</li>
 <li>Consume proteínas limpias (protein whey) para una mayor perdida de grasa y tonificación</li>

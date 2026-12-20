@@ -32,16 +32,6 @@ wpId: 1442
 
 Fuentes: web de BellRing Brands y etiqueta oficial registrada en la base de etiquetas de suplementos (DSLD) de los Institutos Nacionales de Salud de Estados Unidos.
 
-## Qué productos de Dymatize hay en la tienda
-
-En la tienda puedes ver los [productos de Dymatize](https://miproteina.com.co/dymatize/) disponibles. Entre ellos:
-
-- [ISO100](https://miproteina.com.co/dymatize/iso-100/): proteína de suero hidrolizada y aislada.
-- [Elite Whey](https://miproteina.com.co/dymatize/elite-whey-protein/): proteína de suero.
-- [Super Mass Gainer](https://miproteina.com.co/dymatize/super-mass-gainer/): ganador de peso.
-
-La disponibilidad, los tamaños y los sabores cambian; la ficha de cada producto muestra lo que hay en el momento.
-
 <img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1450" src="https://cdn.miproteina.com.co/blog/2024/03/IMAGEN-DE-ARTICULO-1.jpg" alt="Collage de deportistas entrenando: carrera, levantamiento con barra y gimnasio" width="1280" height="720" />
 
 ## Cómo leer la etiqueta de ISO100

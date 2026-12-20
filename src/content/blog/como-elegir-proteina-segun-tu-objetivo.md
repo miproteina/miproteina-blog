@@ -76,6 +76,6 @@ La posición de la Sociedad Internacional de Nutrición Deportiva considera sufi
 - [Proteína de soya vs. proteína de suero](/proteina-de-soya-vs-proteina-de-suero/)
 - [Desayuno alto en proteína en 10 minutos](/desayuno-alto-en-proteina-en-10-minutos/)
 
-En la tienda puedes ver las [proteínas concentradas](https://miproteina.com.co/proteina-concentrada/), las [proteínas aisladas](https://miproteina.com.co/proteina-aislada-isolate/), la [caseína](https://miproteina.com.co/caseina-secuenciales/) y las [proteínas vegetales](https://miproteina.com.co/proteina-vegetal/), con la tabla nutricional de cada producto en su ficha.
+En la tienda puedes ver las [proteínas concentradas](https://miproteina.com.co/proteina-concentrada/), las [proteínas aisladas](https://miproteina.com.co/proteina-aislada-isolate/) y la [caseína](https://miproteina.com.co/caseina-secuenciales/), con la tabla nutricional de cada producto en su ficha.
 
 *Fuente: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultada el 13-dic-2026. Se quitaron de la versión anterior precios, porcentajes y estudios sin fuente verificable.*
