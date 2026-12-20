@@ -58,7 +58,7 @@ Entre el almuerzo y la comida suelen pasar muchas horas. Un batido o un [snack a
 
 ### Antes de dormir
 
-Aquí los estudios usaron caseína, una proteína de digestión más lenta. En la tienda la encuentras en [caseína](https://miproteina.com.co/caseina-secuenciales/).
+Aquí los estudios usaron caseína, una proteína de digestión más lenta.
 
 ![Hombre sostiene un shaker con un batido](https://images.pexels.com/photos/4378523/pexels-photo-4378523.jpeg?auto=compress&cs=tinysrgb&w=800)
 
