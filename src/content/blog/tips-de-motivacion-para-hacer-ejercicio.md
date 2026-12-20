@@ -1,9 +1,9 @@
 ---
-title: "Tips de motivación para hacer ejercicio"
-description: "Tips de motivación, para que no te juzgues si el cansancio te vence, pero tampoco consideres abandonar tu meta física (4 tips prácticos)"
+title: "No tengo inspiración para hacer ejercicio: qué hacer"
+description: "Si no tienes ganas ni inspiración para entrenar, estos pasos pequeños y concretos ayudan a retomar el hábito sin depender de la motivación del día."
 pubDate: 2022-11-09
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2022/11/motivation1.jpg"
 category: "Actividad Fisica"
 tags:
@@ -13,58 +13,98 @@ tags:
 author: "jhosmery"
 wpSlug: "tips-de-motivacion-para-hacer-ejercicio"
 wpId: 657
+enCorto:
+  - "Si esperas a tener ganas para entrenar, puedes pasar semanas sin empezar. Empieza con una meta tan pequeña que no puedas fallar."
+  - "Diez minutos tres días a la semana, con hora fija en la agenda, ya es un comienzo."
+  - "La OMS recomienda a los adultos empezar con poca actividad física e ir aumentando poco a poco la duración, la frecuencia y la intensidad."
+  - "Un registro sencillo (fecha y minutos) te muestra el avance los días en que no lo sientes."
+  - "Si el cansancio o el ánimo bajo duran semanas, habla con un profesional de la salud."
+fuentes:
+  - titulo: "Directrices de la OMS sobre actividad física y hábitos sedentarios: de un vistazo (2020)"
+    url: "https://www.who.int/es/publications/i/item/9789240014886"
+    editor: "Organización Mundial de la Salud"
+    consultado: 2026-12-20
+  - titulo: "Actividad física (nota descriptiva)"
+    url: "https://www.who.int/es/news-room/fact-sheets/detail/physical-activity"
+    editor: "Organización Mundial de la Salud"
+    consultado: 2026-12-20
 ---
-<blockquote>
-<p style="text-align: center;">Es sencillo empezar pero difícil crear el hábito, por eso te compartimos estos tips de motivación para que no te juzgues si el cansancio te vence, pero tampoco consideres abandonar tu meta</p>
-</blockquote>
-<h2>Empecemos por el principio, ¿Porque nos desmotivamos?</h2>
-<p>El camino fitness no siempre es fácil, sobre todo cuando la meta principal es ser saludables.</p>
-<p>La motivación es la razón que impulsa las acciones del día a día, pero no todo siempre es perfecto. Hay momentos en los que la presión, el estrés, el trabajo afectan directamente la motivación.</p>
-<p>Es inevitable no ser influenciado por lo que sucede al rededor, es lo que nos vuelve humanos.</p>
-<p>Sin embargo, lo que si es posible es decidir en que medida afectará.</p>
-<p>Lo mismo sucede con el ejercicio; totalmente aceptable que no te sientas motivado para asistir al gimnasio.</p>
-<h3><img loading="lazy" decoding="async" class="aligncenter wp-image-933 " src="https://cdn.miproteina.com.co/blog/2022/11/motivation2.jpg" alt="miproteina-motivacion2" width="1741" height="1162" /></h3>
-<h3>Más allá de las emociones, la motivación para hacer ejercicio</h3>
-<p>Varios científicos atribuyen al ejercicio mayor estado de ánimo, más energía, ganar confianza, ocupar tu mente en otras cosas y más que nada eliminar de la mente pensamientos negativos.</p>
-<p>Según estudios científicos al hacer actividad física se genera un sentimiento de bienestar post ejercicio, esto se debe a las endorfinas que se liberan desde nuestro cerebro.</p>
-<p>Este sentimiento de bienestar puede generarlo actividades diversas, no solo el ejercicio en el gimnasio, también las actividades al aire libre, correr, caminar, hacer deporte.</p>
-<h3></h3>
-<h3>Parar y volver a empezar</h3>
-<p>Empiezas a entrenar, vas dos meses de gimnasio, pero de repente dejas de entrenar, tu motivación ya no es igual. Y te preguntas en algún momento, ¿Volveré a hacer actividad física? ¿Cómo me motivo a hacer ejercicio? ¿Qué estará pasando, que ya mi motivación no es igual?<br />
-La vida de un ser humano pasa por muchas situaciones difíciles superar pero no imposibles.</p>
-<p>No hay de que preocuparse, le pasa a todos; Personajes de la industria del cine que han pasado por momentos difíciles, incluyen el entrenamiento, o la actividad física para superar esas adversidades. Personajes intelectuales también incluyen la actividad física en su rutina diaria.</p>
-<p>&nbsp;</p>
-<h2>5 Tips de motivación que no puedes olvidar</h2>
-<ul>
-<li> <em>Visualiza el éxito</em></li>
-</ul>
-<p>Proyección a una meta clara:</p>
-<ol>
-<li>Mejorar tu estado de salud</li>
-<li><a href="https://blog.miproteina.com.co/deficit-calorico-perfecto-6-consejos-para-conseguirlo/">Llegar a tu peso ideal</a></li>
-<li>Visualízate cumpliendo tu meta</li>
-<li>Imagina el estado físico que deseas alcanzar</li>
-<li>Comprando la ropa que has deseado usar durante mucho tiempo</li>
-<li>Observa tus fotos antiguas y recuerda todo lo que has logrado</li>
-</ol>
-<p><strong>La mayoría de atletas se imaginan en una final, ganando, en una competición una y otra vez.</strong></p>
-<ul>
-<li><em>Frente en alto, y pa delante!</em></li>
-</ul>
-<p>Hay días que tienes toda la energía del mundo, y te sientes capaz de lograr todas tus actividades diarias.</p>
-<p>Pero hay días que te sientes con poca energía, que no quieres ir al gimnasio, buscas alguna excusa; &#8221; no tengo tiempo&#8221;, &#8220;hoy no lo puedo hacer&#8221;, &#8220;esta lloviendo, tal vez mañana&#8221;</p>
-<p>Es normal, las causas no son solo físicas también pueden ser mentales. He ahí la importancia de contar con unos cuantos tips de motivación</p>
-<ul>
-<li><em>Ama lo que haces </em></li>
-</ul>
-<p>Hacer actividad física no tiene que ser aburrido, varia tus maneras de entrenar. No des la oportunidad al aburrimiento de sacarte del camino, entrena en compañía de un amigo, escucha música, cambia el escenario, o haz algún deporte que también facilite la interacción con otras personas.</p>
-<ul>
-<li><em>Fija retos con los nuevos planes de entrenamiento.</em></li>
-</ul>
-<p>Si van dos meses y  haces los mismos ejercicios, tu entrenamiento no varía mucho y desesperas al no mirar resultados inmediatos,  pronto el aburrimiento tocara tu puerta</p>
-<p>Plantea nuevos retos, varia los métodos de entrenamiento, ejemplo: hacer 20 dominadas más, o levantar más peso el mes que viene, o simplemente variar el método de entrenamiento, te ayudara a cumplir tus metas a largo plazo.</p>
-<ul>
-<li><em>Date un </em><i>empujón</i></li>
-</ul>
-<p>Si el problema es tu fatiga un <a href="https://miproteina.com.co/pre-entrenos/">pre entreno</a> o energizante puede reactivar tus ganas para dar todo en el gimnasio; solo recuerda que debes tomar las dosis indicadas en el envase y asesorarte con personal calificado.</p>
-<p><img loading="lazy" decoding="async" class="aligncenter wp-image-934 " src="https://cdn.miproteina.com.co/blog/2022/11/motivation3.jpg" alt="miproteina-tips-motivation-3" width="1706" height="1089" /></p>
+
+Si no tienes inspiración para hacer ejercicio, no esperes a que llegue: empieza con una meta tan pequeña que no puedas fallar, como 10 minutos tres días a la semana, y ponle hora fija en tu agenda. La constancia suele llegar antes que las ganas, y un registro sencillo te ayuda a ver el avance cuando no lo sientes.
+
+Un error frecuente es pensar que primero hay que estar motivado y después entrenar. Suele funcionar mejor al revés: empezar con algo pequeño, repetirlo varias semanas y dejar que las ganas lleguen con el hábito.
+
+## ¿Por qué se pierde la motivación para entrenar?
+
+Casi siempre hay una razón concreta detrás, y saber cuál es la tuya ayuda a elegir qué cambiar primero:
+
+- La meta era demasiado grande. Entrenar una hora todos los días suena bien en enero, pero falla la primera semana de trabajo pesado.
+- La rutina no cabe en tu día. Si depende de que te sobre tiempo, nunca va a sobrar.
+- No ves el avance. Sin un registro, una semana buena y una mala se sienten igual.
+- Te aburriste. Hacer lo mismo durante meses cansa a cualquiera.
+- Estás cansado de verdad. Dormir poco o tener una época difícil también quita ganas, y eso merece atención aparte (lo explicamos al final).
+
+## 7 cosas que puedes hacer hoy si no tienes ganas de entrenar
+
+### 1. Baja la meta hasta que no puedas fallar
+
+Diez minutos de caminata rápida, una serie de sentadillas y flexiones en la sala o una vuelta en bicicleta cuentan. Las directrices de la Organización Mundial de la Salud (OMS) indican que los adultos deben empezar con poca actividad física e ir aumentando gradualmente su duración, su frecuencia y su intensidad.
+
+### 2. Ponle hora fija, como a una cita
+
+Escribe en el calendario del celular el día y la hora, por ejemplo lunes, miércoles y viernes a las 6:30 p. m. Una sesión con hora se cumple más que un «a ver si me queda tiempo».
+
+### 3. Entrena con alguien, o cuéntale a alguien
+
+Quedar con un amigo en el parque o en el gimnasio hace más difícil cancelar. Si entrenas solo, mándale a alguien un mensaje cuando termines.
+
+### 4. Lleva un registro sencillo
+
+Basta con anotar la fecha, lo que hiciste y cuántos minutos. Al final del mes vas a ver cuántos días cumpliste, una cifra que puedes comparar con la del mes siguiente.
+
+### 5. Cambia de actividad cuando te aburras
+
+Si el gimnasio ya te cansa, prueba trotar, nadar, montar en bicicleta, bailar o jugar un partido con amigos. Cualquier actividad física cuenta para el hábito, incluidas la caminata y el deporte recreativo, según la OMS.
+
+### 6. Deja la ropa lista la noche anterior
+
+Tenis, ropa y botella de agua al lado de la puerta. Al día siguiente tienes una decisión menos que tomar.
+
+### 7. Prémiate por cumplir
+
+Cuando completes una semana, date algo que te guste, como un capítulo de tu serie, una salida o una canción nueva para la lista de entrenar.
+
+## Un plan mínimo para las primeras 4 semanas
+
+Este plan es una propuesta nuestra para arrancar y crear el hábito. Cuando lo completes, conviene pasar a una rutina con ejercicios definidos.
+
+| Semana | Días | Minutos por sesión | Total en la semana |
+|---|---|---|---|
+| 1 | 3 | 10 | 30 |
+| 2 | 3 | 15 | 45 |
+| 3 | 3 | 20 | 60 |
+| 4 | 4 | 20 | 80 |
+
+Como referencia de largo plazo, la OMS recomienda que los adultos de 18 a 64 años acumulen entre 150 y 300 minutos a la semana de actividad aeróbica moderada (o entre 75 y 150 de actividad vigorosa) y que hagan ejercicios de fortalecimiento muscular dos o más días a la semana. Si todavía no llegas a esas cifras, la misma OMS aclara que hacer algo de actividad física es mejor que permanecer inactivo.
+
+Cuando el plan mínimo ya te salga sin pensarlo, pasa a una rutina con estructura. El [plan básico de 4 días para principiantes](/plan-basico-4-dias-para-principiantes/) trae los ejercicios día por día, y el [checklist del domingo](/checklist-domingo-preparacion-semana-fit/) te ayuda a dejar la semana organizada.
+
+## ¿Y si no es falta de ganas?
+
+A veces la falta de motivación es una señal de otra cosa. Si llevas semanas con cansancio que no mejora al descansar, con el ánimo bajo la mayor parte del día o con dolor que te impide moverte, habla con tu médico o con un profesional de la salud antes de exigirte más. Ellos pueden ayudarte a encontrar la causa y a decidir qué tipo de actividad te conviene.
+
+## Preguntas frecuentes
+
+### No tengo inspiración para hacer ejercicio, ¿qué hago?
+
+Empieza sin esperar a tenerla. Elige una actividad de 10 minutos, ponle día y hora, y repítela tres veces esta semana. Anota cada sesión. Cuando lleves dos o tres semanas cumpliendo, sube un poco el tiempo.
+
+### ¿Cómo encontrar motivación para hacer ejercicio?
+
+La motivación suele crecer con lo que ya estás haciendo: metas pequeñas que sí cumples, la compañía de otra persona y un registro del avance. Si un día no tienes ganas, haz la versión corta de tu sesión y anótala igual.
+
+## Sigue leyendo
+
+- [Errores comunes al empezar en el gimnasio](/errores-comunes-al-empezar-gimnasio/)
+- [Cómo romper un estancamiento en el gym](/como-romper-un-estancamiento-en-el-gym/)
+- [Plan básico de 4 días para principiantes](/plan-basico-4-dias-para-principiantes/)
