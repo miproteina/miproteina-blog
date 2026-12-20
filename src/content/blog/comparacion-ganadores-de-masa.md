@@ -2,7 +2,7 @@
 title: "Ganadores de masa: cómo leer su etiqueta, con Serious Mass y Bipro Mass como ejemplo"
 description: "Porción, calorías, proteína y carbohidratos de dos ganadores de masa leídos en la etiqueta oficial, y cómo comparar cualquier gainer en la misma base."
 pubDate: 2027-03-01T05:00:00Z
-estado: aprobado
+estado: en-revision
 heroImage: "/blog/2024/06/Miproteina-proteinas-1.jpg"
 category: "Suplementos"
 tags: []

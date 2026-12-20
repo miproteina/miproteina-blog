@@ -2,7 +2,7 @@
 title: "BCAA y EAA: cómo leer la etiqueta de un aminoácido (Amino X, Amino Energy y Amino Build)"
 description: "Qué son los BCAA y los aminoácidos esenciales, cómo se ven en la etiqueta y qué declaran Amino X, Amino Energy y Amino Build por porción."
 pubDate: 2027-02-22T05:00:00Z
-estado: aprobado
+estado: en-revision
 heroImage: "/blog/2024/06/Miproeina-proteinas-3.jpg"
 category: "Suplementos"
 tags: []

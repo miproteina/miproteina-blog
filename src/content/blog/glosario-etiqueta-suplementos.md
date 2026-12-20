@@ -2,7 +2,7 @@
 title: "Glosario de la etiqueta de suplementos: isolate, servings, scoop, blend, BCAA y más"
 description: "Qué significan en español los términos en inglés de la etiqueta de un suplemento importado: porción, scoop, isolate, hydrolyzed, micronized, blend, BCAA, EAA, lote y advertencias."
 pubDate: 2027-03-08T05:00:00Z
-estado: aprobado
+estado: en-revision
 heroImage: "/blog/2024/06/Miproeina-proteinas-3.jpg"
 category: "Suplementos"
 tags: []
