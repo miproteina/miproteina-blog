@@ -73,7 +73,7 @@ Haz un único cambio cada semana para identificar qué funcionó:
 
 - **Semana 1:** ajusta volumen (+/- 10-20%). Si haces 16 series de pecho por semana, prueba con 12 o con 18. Observa cómo responde tu cuerpo.
 - **Semana 2:** revisa descanso y horas de sueño. Apunta a 7.5-8 horas reales (no 8 horas en cama mirando el celular).
-- **Semana 3:** asegura proteína objetivo. Si tu meta es 140 g/día y estás comiendo 100 g, ese es tu problema. Usa [proteína whey](/proteina-whey-cuando-tomarla/) para completar el faltante si necesitas ayuda práctica.
+- **Semana 3:** asegura tu proteína del día. Si estás por debajo de la referencia que te dio tu nutricionista, ese puede ser el problema. Usa [proteína whey](/proteina-whey-cuando-tomarla/) para completar el faltante si necesitas ayuda práctica.
 - **Semana 4:** deload ligero si hay fatiga acumulada. Reduce volumen y intensidad un 40-50% durante 5-7 días. No es perder tiempo — es preparar el cuerpo para el siguiente ciclo de progreso.
 
 ## Ejemplos prácticos de desbloqueo con números

@@ -51,4 +51,4 @@ La marca tiene una página de verificación, [onauthentic.com](https://onauthent
 
 Si quieres comparar tipos de proteína, lee [proteína aislada, concentrada e hidrolizada: diferencias en la etiqueta](/aislada-o-concentrada-elige-tu-proteina/).
 
-*Fuentes: Optimum Nutrition, página «About us» (optimumnutrition.com). Etiqueta de ON Gold Standard 100% Isolate Rich Vanilla, Dietary Supplement Label Database (DSLD), ID 331940. Consultadas el 13-dic-2026. Se quitaron de la versión anterior los superlativos («líder mundial», «los más altos estándares») porque no tenían fuente.*
+*Fuentes: Optimum Nutrition, página «About us» (optimumnutrition.com). Etiqueta de una proteína de Optimum Nutrition, Dietary Supplement Label Database (DSLD), ID 331940. Consultadas el 13-dic-2026. Se quitaron de la versión anterior los superlativos («líder mundial», «los más altos estándares») porque no tenían fuente.*

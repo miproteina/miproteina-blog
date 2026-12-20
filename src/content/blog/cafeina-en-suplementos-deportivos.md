@@ -65,4 +65,4 @@ Consulta con un profesional antes de tomar suplementos con cafeína si estás en
 - Tomar doble porción de un pre-entreno o un termogénico.
 - Tomarla en la tarde o en la noche y luego no poder dormir.
 
-*Fuentes: Autoridad Europea de Seguridad Alimentaria (EFSA), página temática sobre la cafeína y opinión científica sobre la seguridad de la cafeína (EFSA Journal 2015;13(5):4102). Etiqueta de Optimum Nutrition Essential Amino Energy, DSLD ID 240083. Consultadas el 13-dic-2026. Se quitaron de la versión anterior la lista de beneficios y la dosis recomendada, que no tenían fuente, y la teobromina, que no es otro nombre de la cafeína.*
+*Fuentes: Autoridad Europea de Seguridad Alimentaria (EFSA), página temática sobre la cafeína y opinión científica sobre la seguridad de la cafeína (EFSA Journal 2015;13(5):4102). Etiqueta de un aminoácido con cafeína de Optimum Nutrition, Dietary Supplement Label Database (DSLD), ID 240083. Consultadas el 13-dic-2026. Se quitaron de la versión anterior la lista de beneficios y la dosis recomendada, que no tenían fuente, y la teobromina, que no es otro nombre de la cafeína.*

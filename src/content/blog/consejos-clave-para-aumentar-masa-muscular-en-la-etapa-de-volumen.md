@@ -40,7 +40,7 @@ Prefiere comida real para cubrir ese excedente: arroz, papa, avena, plátano, fr
 
 La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio expresa la proteína del día como un rango que se calcula según el peso corporal, repartido en varias comidas a lo largo del día ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Cuánta te corresponde a ti depende de tu peso, tu entrenamiento y tu salud: defínelo con un nutricionista o un profesional de la salud.
 
-Las fuentes de comida son la base: pollo, pescado, carne, huevos, lácteos, legumbres. Una proteína en polvo es una forma práctica de completar la cifra cuando no llegas con la comida; no es obligatoria. Si tienes una condición de salud, consulta con un profesional antes de cambiar tu ingesta.
+Las fuentes de comida son la base: pollo, pescado, carne, huevos, lácteos, legumbres. Una proteína en polvo es una forma práctica de completar tu proteína del día cuando no llegas con la comida; no es obligatoria. Si tienes una condición de salud, consulta con un profesional antes de cambiar tu ingesta.
 
 ## 4. No olvides carbohidratos y grasas
 

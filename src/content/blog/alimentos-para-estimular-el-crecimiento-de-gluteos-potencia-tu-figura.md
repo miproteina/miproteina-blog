@@ -44,7 +44,7 @@ Ejemplo de reparto en un día:
 - **Algo en la tarde:** yogur con avena, o un batido de proteína con leche.
 - **Comida:** pescado o carne con papa y verduras.
 
-Si no llegas a tu proteína con la comida, una proteína en polvo es una opción práctica; no es obligatoria. Si tienes una condición de salud, la cifra la define un profesional.
+Si no llegas a tu proteína con la comida, una proteína en polvo es una opción práctica; no es obligatoria. Si tienes una condición de salud, consulta con un profesional antes de usarla.
 
 <img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1103" src="https://cdn.miproteina.com.co/blog/2023/06/Proyecto-nuevo-23-1.jpg" alt="Salmón, huevos, pollo crudo, queso, aguacate, nueces, brócoli y aceite sobre una mesa" width="1280" height="720" />
 

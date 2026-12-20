@@ -45,4 +45,4 @@ Compruébalo siempre en la etiqueta del envase que compras. Para entender qué s
 
 Revisa el sello del envase, el lote y la fecha de vencimiento impresos, y el registro sanitario del INVIMA en la etiqueta en español. Lo explicamos en [cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/).
 
-*Fuentes: BellRing Brands, página «Brands» (bellring.com). Etiqueta de Dymatize ISO100 Hydrolyzed Gourmet Vanilla 5 lb, Dietary Supplement Label Database (DSLD), ID 302414. Consultadas el 13-dic-2026. Se quitaron de la versión anterior el año de fundación, los superlativos y la afirmación sobre los años y proveedores de la tienda, porque no tenían fuente verificable.*
+*Fuentes: BellRing Brands, página «Brands» (bellring.com). Etiqueta de una proteína de Dymatize, Dietary Supplement Label Database (DSLD), ID 302414. Consultadas el 13-dic-2026. Se quitaron de la versión anterior el año de fundación, los superlativos y la afirmación sobre los años y proveedores de la tienda, porque no tenían fuente verificable.*
