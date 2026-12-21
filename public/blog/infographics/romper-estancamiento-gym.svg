@@ -3,7 +3,7 @@
   <desc id="desc">Infografía con las variables para salir de un estancamiento en el entrenamiento.</desc>
   <rect width="1200" height="630" fill="#3f1d2e"/>
   <rect x="45" y="45" width="1110" height="540" rx="24" fill="#581c87" stroke="#f472b6"/>
-  <text x="85" y="120" fill="#f472b6" font-size="42" font-family="Arial, sans-serif" font-weight="700">Un plan de 4 semanas para salir del estancamiento</text>
+  <text x="85" y="120" fill="#f472b6" font-size="42" font-family="Arial, sans-serif" font-weight="700">Plan de 4 semanas contra el estancamiento</text>
   <text x="85" y="180" fill="#fae8ff" font-size="26" font-family="Arial, sans-serif">Ajusta una variable por semana</text>
   <text x="85" y="250" fill="#ffffff" font-size="24" font-family="Arial, sans-serif">Semana 1: Volumen total</text>
   <text x="85" y="295" fill="#ffffff" font-size="24" font-family="Arial, sans-serif">Semana 2: Sueño y recuperación</text>
