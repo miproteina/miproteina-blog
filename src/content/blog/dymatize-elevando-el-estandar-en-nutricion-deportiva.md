@@ -1,6 +1,6 @@
 ---
-title: "Dymatize: a qué empresa pertenece y qué productos tiene"
-description: "Dymatize: a qué empresa pertenece, quién la distribuye en Estados Unidos, qué revisar en la etiqueta y cómo saber si un producto es original, con fuentes oficiales."
+title: "Dymatize: a qué empresa pertenece y cómo leer su etiqueta"
+description: "Dymatize: a qué empresa pertenece, quién la distribuye en Estados Unidos, qué revisar en la etiqueta y cómo saber si un producto es original."
 pubDate: 2024-04-01
 estado: publicado
 updatedDate: 2026-12-20
@@ -10,7 +10,6 @@ category: "Alto Rendimiento"
 tags:
   - "dymatize"
   - "dymatize en colombia"
-  - "metabolismo"
   - "Suplementación"
 author: "jhosmery"
 wpSlug: "dymatize-elevando-el-estandar-en-nutricion-deportiva"
@@ -44,4 +43,4 @@ Compruébalo siempre en la etiqueta del envase que compras. Para entender térmi
 
 Revisa el sello del envase, el lote y la fecha de vencimiento impresos, y el registro sanitario del INVIMA en la etiqueta en español. Lo explicamos en [cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/).
 
-*Fuentes: BellRing Brands, página «Brands» (bellring.com). Etiqueta de Dymatize Creatine Micronized, Dietary Supplement Label Database (DSLD), ID 302361, consultada el 20-dic-2026. Consultadas el 13-dic-2026. Se quitaron de la versión anterior el año de fundación, los superlativos y la afirmación sobre los años y proveedores de la tienda, porque no tenían fuente verificable.*
+*Fuentes: BellRing Brands, página «Brands» (bellring.com), consultada el 13-dic-2026. Etiqueta de Dymatize Creatine Micronized, Dietary Supplement Label Database (DSLD), ID 302361, consultada el 20-dic-2026. Se quitaron de la versión anterior el año de fundación, los superlativos y la afirmación sobre los años y proveedores de la tienda, porque no tenían fuente verificable.*

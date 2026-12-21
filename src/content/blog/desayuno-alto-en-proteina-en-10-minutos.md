@@ -1,6 +1,6 @@
 ---
 title: "Desayuno alto en proteína en 10 minutos: 3 recetas fáciles"
-description: "Tres desayunos altos en proteína que preparas en menos de 10 minutos con ingredientes de Colombia: huevos con arepa, bowl de yogur griego y batido. Con una plantilla para no improvisar."
+description: "Tres desayunos altos en proteína en menos de 10 minutos con ingredientes de Colombia: huevos con arepa, bowl de yogur griego y batido."
 pubDate: 2026-05-26T00:00:04Z
 estado: publicado
 updatedDate: 2026-12-20
@@ -49,9 +49,7 @@ Para entender qué aporta cada grupo, lee [qué son los macronutrientes y qué f
 
 **Para sumar más proteína:** mezcla media porción de proteína en polvo sin sabor en el yogur.
 
-![Tazón con hojuelas de maíz, banano, arándanos y frutos rojos, rodeado de naranja, kiwi y piña](https://images.pexels.com/photos/11394964/pexels-photo-11394964.jpeg?auto=compress&cs=tinysrgb&w=800)
-
-### Opción 3: batido express (3 minutos)
+### Opción 3: batido exprés (3 minutos)
 
 - 1 porción de proteína en polvo (la que indique la etiqueta).
 - 1 banano pequeño.
@@ -93,6 +91,6 @@ Si tienes una condición de salud, pide a un profesional que te ayude a ajustar 
 - [Cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/)
 - [Proteína whey: cuándo y cómo tomarla](/proteina-whey-cuando-tomarla/)
 
-En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/) o la [Isolate de Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/), con la tabla nutricional en su ficha.
+En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/) o la [Isolate de Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/). La tabla nutricional está en la etiqueta del envase; si quieres consultarla antes de comprar, escribe al [WhatsApp de ventas](https://wa.me/573015111507) (301 511 1507).
 
 *Fuente: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultada el 13-dic-2026. Se quitaron de la versión anterior las cifras de macronutrientes por alimento y varios estudios, porque no tenían una fuente verificable.*

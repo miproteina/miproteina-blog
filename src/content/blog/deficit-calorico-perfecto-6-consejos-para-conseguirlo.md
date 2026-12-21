@@ -3,13 +3,12 @@ title: "Déficit calórico: qué es y cómo hacerlo paso a paso"
 description: "Qué es un déficit calórico, cómo calcularlo y cómo sostenerlo con la comida y el ejercicio. Sin dietas milagro y con las fuentes enlazadas."
 pubDate: 2023-08-18
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2023/08/Proyecto-nuevo-29.jpg"
 category: "Dietas y Recetas"
 tags:
   - "bajar de peso"
   - "deficit calorico"
-  - "defict"
   - "vida fit"
   - "vida fitness"
 author: "jhosmery"
@@ -48,7 +47,7 @@ Las calculadoras estiman ese gasto con tu edad, sexo, estatura, peso y nivel de 
 
 ## ¿Importa qué dieta sigas?
 
-Menos de lo que parece. En un ensayo publicado en *The American Journal of Clinical Nutrition*, 118 adultos con obesidad abdominal siguieron durante un año una dieta muy baja en carbohidratos o una dieta baja en grasa, las dos con las mismas calorías. Los dos grupos bajaron de peso de forma parecida (14,5 y 11,5 kg de media entre quienes terminaron) y la diferencia no fue significativa ([Brinkworth et al., 2009](https://doi.org/10.3945/ajcn.2008.27326)).
+Menos de lo que parece. En un ensayo publicado en *The American Journal of Clinical Nutrition*, 118 adultos con obesidad abdominal fueron asignados durante un año a una dieta muy baja en carbohidratos o una dieta baja en grasa, las dos con las mismas calorías. Los dos grupos bajaron de peso de forma parecida (14,5 y 11,5 kg de media entre quienes terminaron) y la diferencia no fue significativa ([Brinkworth et al., 2009](https://doi.org/10.3945/ajcn.2008.27326)).
 
 La conclusión práctica: elige la forma de comer que puedas mantener. Con las mismas calorías, el reparto entre carbohidratos y grasa cambia menos de lo que promete la publicidad de cada dieta. Si quieres repasar qué aporta cada grupo de alimentos, lee [qué son los macronutrientes y qué función cumplen](/que-funcion-cumplen-los-macronutrientes/).
 
@@ -77,6 +76,6 @@ Entrena a la hora que puedas cumplir con constancia. Si en ayunas te mareas o te
 - [Qué comer en definición](/que-alimentos-comer-en-fase-de-definicion/).
 - [Snacks altos en proteína para la tarde](/3-snacks-altos-en-proteina-para-la-tarde/).
 
-Si tienes una condición de salud, estás en embarazo o tomas medicamentos, consulta con un profesional antes de cambiar tu alimentación. En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/) o la [Isolate de Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/), con la tabla nutricional en su ficha.
+Si tienes una condición de salud, estás en embarazo o tomas medicamentos, consulta con un profesional antes de cambiar tu alimentación. En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/) o la [Isolate de Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/). La tabla nutricional está en la etiqueta del envase; si quieres consultarla antes de comprar, escribe al [WhatsApp de ventas](https://wa.me/573015111507) (301 511 1507).
 
 *Fuentes: Brinkworth GD et al. Long-term effects of a very-low-carbohydrate weight loss diet compared with an isocaloric low-fat diet after 12 mo. Am J Clin Nutr. 2009;90(1):23-32. Schoenfeld BJ et al. Body composition changes associated with fasted versus non-fasted aerobic exercise. J Int Soc Sports Nutr. 2014;11:54. Resúmenes consultados el 13-dic-2026.*

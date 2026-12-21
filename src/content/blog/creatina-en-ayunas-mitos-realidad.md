@@ -1,6 +1,6 @@
 ---
 title: "Creatina en ayunas: ¿se puede tomar y rompe el ayuno?"
-description: "Sí, puedes tomar creatina en ayunas si te cae bien. No tiene ventaja especial: lo que importa es tomarla todos los días. Qué pasa con el ayuno y cómo evitar molestias."
+description: "Sí, puedes tomar creatina en ayunas si te cae bien. No tiene ventaja especial: importa tomarla a diario. Qué pasa con el ayuno y cómo evitar molestias."
 pubDate: 2026-05-25T08:00:00-05:00
 estado: publicado
 updatedDate: 2026-12-20
@@ -21,26 +21,24 @@ productos:
 wpSlug: "creatina-en-ayunas-mitos-realidad"
 ---
 
-**Sí, puedes tomar creatina en ayunas si te cae bien al estómago, pero no tiene ninguna ventaja especial.** La creatina actúa llenando poco a poco las reservas del músculo: con 3 a 5 g al día se llenan en unas 3 a 4 semanas, y lo que las mantiene llenas es tomarla todos los días ([Kreider et al., 2017](https://doi.org/10.1186/s12970-017-0173-z)). Por eso el mejor momento es el que no se te olvida. Si en ayunas te da molestias, tómala con una comida.
+**Sí, puedes tomar creatina en ayunas si te cae bien al estómago, pero no tiene ninguna ventaja especial.** La creatina actúa llenando poco a poco las reservas del músculo: con 3 a 5 g al día se llenan en unas 3 a 4 semanas, y lo que las mantiene llenas es tomarla todos los días ([Kreider et al., 2017](https://doi.org/10.1186/s12970-017-0173-z)). Por eso, la hora que más conviene es la que no se te olvida. Si en ayunas te da molestias, tómala con una comida.
 
 ![Infografía creatina en ayunas: tomarla en ayunas o con comida, todos los días](/blog/infographics/creatina-ayunas-guia.svg)
 
 ## ¿Es mejor tomar creatina en ayunas o con comida?
 
-Con comida puede tener una pequeña ventaja. La posición de la Sociedad Internacional de Nutrición Deportiva sobre la creatina indica que tomarla junto con carbohidratos, o con carbohidratos y proteína, puede mejorar su retención en el músculo. No hay evidencia de que tomarla en ayunas funcione mejor.
+Con comida podría ayudar un poco. La posición de la Sociedad Internacional de Nutrición Deportiva sobre la creatina indica que tomarla junto con carbohidratos, o con carbohidratos y proteína, puede mejorar su retención en el músculo. No hay evidencia de que tomarla en ayunas funcione mejor.
 
 | Situación | Qué hacer |
 |---|---|
 | Te cae bien en ayunas | Puedes tomarla en ayunas |
 | Te da náuseas o molestias en ayunas | Tómala con el desayuno o con otra comida |
-| Entrenas en la mañana | Con el desayuno, antes o después de entrenar |
-| Entrenas en la tarde o la noche | Con la comida que tengas más cerca del entrenamiento |
 | Días de descanso | Con cualquier comida del día |
 | Haces ayuno intermitente | Con tu primera comida, si no quieres romper la ventana de ayuno |
 
 ## ¿La creatina rompe el ayuno?
 
-Depende de con qué la mezcles. Una creatina monohidratada sin sabor es solo creatina: por ejemplo, en la etiqueta oficial de [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) sin sabor, la tabla lista 5 g de creatina monohidratada micronizada por porción y ningún otro ingrediente ([etiqueta en muscletech.com](https://www.muscletech.com/products/platinum-100-creatine)). Pero si la mezclas con jugo, con un batido de proteína, o compras una creatina con sabor o con carbohidratos, sí estás tomando calorías. Revisa la etiqueta de la tuya.
+Depende de con qué la mezcles. Una creatina monohidratada sin sabor es solo creatina: por ejemplo, en la etiqueta oficial de [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) sin sabor, la tabla lista 5 g de creatina monohidratada micronizada por porción y ningún otro ingrediente ([etiqueta en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/258012.pdf)). Pero si la mezclas con jugo, con un batido de proteína, o compras una creatina con sabor o con carbohidratos, sí estás tomando calorías. Revisa la etiqueta de la tuya.
 
 ## Lo que describe la evidencia
 
@@ -76,4 +74,4 @@ Lee [creatina monohidratada y micronizada: diferencias](/creatina-monohidratada-
 - [Cuánta agua tomar si entrenas](/cuanta-agua-tomar-si-entrenas/)
 - [Qué es la creatina monohidratada](/creatina-monohidrato-pureza/)
 
-*Fuentes: Kreider RB et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18. Consultada el 13-dic-2026. Etiqueta de MuscleTech Platinum 100% Creatine sin sabor (muscletech.com), consultada el 20-dic-2026. Se quitaron de la versión anterior varios estudios sin referencia verificable, una tabla de porcentajes de saturación sin fuente y una línea de producto con afirmaciones sin fuente.*
+*Fuentes: Kreider RB et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18. Consultada el 13-dic-2026. Etiqueta de MuscleTech Platinum 100% Creatine sin sabor, Dietary Supplement Label Database (DSLD), ID 258012, consultada el 20-dic-2026. Se quitaron de la versión anterior varios estudios sin referencia verificable, una tabla de porcentajes de saturación sin fuente y una línea de producto con afirmaciones sin fuente.*

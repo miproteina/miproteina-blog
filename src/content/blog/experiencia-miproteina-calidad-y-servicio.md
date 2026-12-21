@@ -1,16 +1,14 @@
 ---
-title: "Experiencia Miproteina: Calidad y servicio"
+title: "Cómo comprar en Miproteina: tiendas y atención"
 description: "Cómo comprar en Miproteina: tiendas físicas y tienda en línea, atención por WhatsApp y dónde consultar envíos, formas de pago y devoluciones."
 pubDate: 2024-06-04
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2024/05/mauricio-miproteina.jpg"
 category: "Premios exclusivos"
 tags:
-  - "masa muscular"
   - "Proteinas"
   - "Suplementación"
-  - "suplementos para gluteos"
 author: "jhosmery"
 wpSlug: "experiencia-miproteina-calidad-y-servicio"
 wpId: 1480

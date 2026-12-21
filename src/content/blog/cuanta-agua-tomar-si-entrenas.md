@@ -1,9 +1,9 @@
 ---
-title: "Cuánta Agua Tomar si Entrenas: Guía Completa de Hidratación"
+title: "Cuánta agua tomar si entrenas: guía de hidratación"
 description: "Cuánta agua tomar si entrenas: cómo calcular lo que pierdes al sudar, qué beber antes, durante y después, y cuándo considerar electrolitos."
 pubDate: 2026-05-26T00:00:06Z
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "https://images.unsplash.com/photo-1536939459926-301728717817?w=1200&h=630&fit=crop&q=80"
 category: "Salud"
 tags:

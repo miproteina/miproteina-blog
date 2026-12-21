@@ -1,6 +1,6 @@
 ---
-title: "Fase de carga de creatina: ¿sí o no? Cómo se hace y cuándo no hace falta"
-description: "La fase de carga de creatina no es obligatoria: sin ella se llega al mismo punto en 3-4 semanas. Cómo se hace la carga, cuándo tiene sentido y qué dice la evidencia."
+title: "Fase de carga de creatina: ¿sí o no? Cuándo no hace falta"
+description: "La fase de carga de creatina no es obligatoria: sin ella se llega al mismo punto en 3-4 semanas. Cómo se hace y qué dice la evidencia."
 pubDate: 2026-05-26T00:00:03Z
 estado: publicado
 updatedDate: 2026-12-20
@@ -32,7 +32,7 @@ wpSlug: "creatina-carga-si-o-no"
 | Cómo la describe la posición | Alrededor de 20 g al día, en 4 tomas de 5 g, durante 5 a 7 días; después, 3 a 5 g al día | 3 a 5 g al día desde el primer día |
 | Cuándo se llenan las reservas | En unos 5 a 7 días | En unas 3 a 4 semanas |
 | Resultado una vez llenas | El mismo | El mismo |
-| Creatina usada la primera semana | Unos 100 a 140 g | Unos 21 a 35 g |
+| Creatina usada la primera semana | Unos 106 a 140 g | Unos 21 a 35 g |
 
 Las cantidades y los tiempos son los que describe la posición de la Sociedad Internacional de Nutrición Deportiva; no son una indicación personal. La última fila es la cuenta con esas cantidades. El modo de uso de tu producto está en su etiqueta.
 
@@ -53,7 +53,7 @@ Es decir: la carga cambia la velocidad, no el punto de llegada.
 ## ¿Cuándo es mejor empezar sin carga?
 
 - Si buscas lo más simple: una toma al día y listo.
-- Si con dosis altas tienes molestias de estómago; repartir la creatina en tomas pequeñas o no hacer carga ayuda a evitarlas.
+- Si con dosis altas tienes molestias de estómago; repartir la creatina en tomas pequeñas o no hacer carga ayuda a evitarlas, según una revisión de 2021 ([Antonio et al., 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7871530/)).
 - Si no tienes una fecha que te obligue a ir rápido.
 
 ## Cómo tomar la creatina sin complicarte
@@ -84,4 +84,4 @@ Si tienes problemas de riñón o cualquier otra condición de salud, o tomas med
 - [Proteína y creatina: ¿se pueden tomar juntas?](/proteina-y-creatina-el-match-perfecto/)
 - [Cuánta agua tomar si entrenas](/cuanta-agua-tomar-si-entrenas/)
 
-*Fuentes: Kreider RB et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18. Hultman E et al. Muscle creatine loading in men. J Appl Physiol. 1996;81(1):232-237. Consultadas el 13-dic-2026. Se quitaron de la versión anterior varios estudios y cifras sin referencia verificable (porcentajes de molestias, de constancia y de ganancias), la atribución equivocada del estudio de Hultman a otra revista y una escena inventada con un vendedor.*
+*Fuentes: Kreider RB et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18. Hultman E et al. Muscle creatine loading in men. J Appl Physiol. 1996;81(1):232-237. Consultadas el 13-dic-2026. Antonio J et al. Common questions and misconceptions about creatine supplementation: what does the scientific evidence really show? J Int Soc Sports Nutr. 2021;18:13. Consultada el 20-dic-2026. Se quitaron de la versión anterior varios estudios y cifras sin referencia verificable (porcentajes de molestias, de constancia y de ganancias) y la atribución equivocada del estudio de Hultman a otra revista.*

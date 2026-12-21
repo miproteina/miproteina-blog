@@ -1,5 +1,5 @@
 ---
-title: "Creatina monohidratada: qué es, de dónde sale y cómo compararla"
+title: "Creatina monohidratada: qué es, origen y cómo compararla"
 description: "Qué es la creatina monohidratada, de dónde sale la del cuerpo y la del suplemento, qué formas verás en la etiqueta y cómo comparar presentaciones."
 pubDate: 2025-11-20
 estado: publicado
@@ -47,17 +47,13 @@ fuentes:
     url: "https://www.invima.gov.co/consulta-registros-sanitarios"
     editor: "INVIMA"
     consultado: 2026-12-20
-  - titulo: "Platinum 100% Creatine (polvo), Supplement Facts"
-    url: "https://www.muscletech.com/products/platinum-100-creatine"
-    editor: "MuscleTech"
+  - titulo: "Platinum 100% Creatine Unflavored (polvo), Supplement Facts (DSLD ID 258012)"
+    url: "https://api.ods.od.nih.gov/dsld/s3/pdf/258012.pdf"
+    editor: "Dietary Supplement Label Database (DSLD), Institutos Nacionales de Salud de EE. UU."
     consultado: 2026-12-20
-  - titulo: "Platinum 100% Creatine Capsules, Supplement Facts"
-    url: "https://www.muscletech.com/products/platinum-100-creatine-capsules"
-    editor: "MuscleTech"
-    consultado: 2026-12-20
-  - titulo: "Creatine Chews, Supplement Facts"
-    url: "https://www.muscletech.com/products/creatine-chews"
-    editor: "MuscleTech"
+  - titulo: "Creatine Chews Citrus Burst, Supplement Facts (DSLD ID 332310)"
+    url: "https://api.ods.od.nih.gov/dsld/s3/pdf/332310.pdf"
+    editor: "Dietary Supplement Label Database (DSLD), Institutos Nacionales de Salud de EE. UU."
     consultado: 2026-12-20
 ---
 
@@ -115,17 +111,16 @@ Las tres presentaciones pueden llevar la misma forma de creatina. Lo que cambia 
 
 ## Presentaciones de la tienda según su etiqueta
 
-Para cada fila tomamos la etiqueta oficial que publica el fabricante en Estados Unidos, en inglés, consultada el 20 de diciembre de 2026. Si tu envase es de otra versión o de otro lote, manda lo que diga tu envase.
+Para cada fila tomamos la etiqueta del fabricante para Estados Unidos, en inglés, registrada en la base de etiquetas de suplementos (DSLD) de los Institutos Nacionales de Salud de ese país ([Platinum 100% Creatine sin sabor](https://api.ods.od.nih.gov/dsld/s3/pdf/258012.pdf) y [Creatine Chews Citrus Burst](https://api.ods.od.nih.gov/dsld/s3/pdf/332310.pdf)), consultada el 20 de diciembre de 2026. Si tu envase es de otra versión o de otro lote, manda lo que diga tu envase.
 
 | Presentación | Forma declarada | Servicio y creatina monohidratada por servicio | Servicios declarados | Otros datos del servicio |
 |---|---|---|---|---|
-| [Platinum Creatine, MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/), polvo sin sabor | Micronized creatine monohydrate | 1 cucharada de 5 g, con 5 g de creatina monohidratada micronizada | Sin confirmar (ver nota) | — |
-| [Platinum Creatine, MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/), 100 cápsulas | Micronized creatine monohydrate | 2 cápsulas, con 2,5 g de creatina monohidratada micronizada | 50 | Cápsula vegetal y excipientes |
+| [Platinum Creatine, MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/), polvo sin sabor | Creatine monohydrate (micronized) | 1 cucharada de 5 g, con 5 g de creatina monohidratada micronizada | Sin confirmar (ver nota) | — |
 | [Creatine Chews, MuscleTech](https://miproteina.com.co/muscletech/creatine-chews/), 90 tabletas, Citrus | Creatine monohydrate | 3 tabletas, con 3 g de creatina monohidratada | 30 | 20 kcal, 5 g de carbohidratos y 4 g de azúcares |
 
 **Nota sobre Platinum Creatine en polvo:** el número de servicios cambia con el tamaño del envase y no hemos confirmado qué versión llega a la tienda, así que solo publicamos el servicio y la creatina monohidratada por servicio.
 
-La tienda también tiene la [creatina de Basic Supplements](https://miproteina.com.co/basic-supplements/creatine-monohydrate-basic-supplements/); su etiqueta está en la ficha.
+La tienda también tiene la [creatina de Basic Supplements](https://miproteina.com.co/basic-supplements/creatine-monohydrate-basic-supplements/). Sus datos están en la etiqueta del envase; si quieres consultarlos antes de comprar, escribe al [WhatsApp de ventas](https://wa.me/573015111507) (301 511 1507).
 
 Las cantidades de la tabla son las que declara cada etiqueta por servicio, no una recomendación. El modo de uso es el que indica tu envase. Si tienes una condición de salud o tomas medicamentos, consulta con un profesional antes de tomar cualquier suplemento.
 
@@ -144,7 +139,7 @@ En polvo, la creatina monohidratada es muy estable: no muestra señales de degra
 
 ## Sigue leyendo
 
-- [Creatina monohidratada o micronizada: diferencias y cuál elegir](/creatina-monohidratada-y-micronizada-diferencias/)
+- [Creatina monohidratada o micronizada: diferencias](/creatina-monohidratada-y-micronizada-diferencias/)
 - [Cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/)
 
 En la tienda puedes ver [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/), [Creatine Chews de MuscleTech](https://miproteina.com.co/muscletech/creatine-chews/) o la [creatina de Basic Supplements](https://miproteina.com.co/basic-supplements/creatine-monohydrate-basic-supplements/).

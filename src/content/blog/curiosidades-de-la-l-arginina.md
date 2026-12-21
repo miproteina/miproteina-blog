@@ -1,18 +1,15 @@
 ---
 title: "L-arginina: qué es y en qué alimentos está"
-description: "Qué es la L-arginina, por qué se relaciona con el óxido nítrico, en qué alimentos la encuentras y qué revisar en la etiqueta de un suplemento que la contiene."
+description: "Qué es la L-arginina, por qué se relaciona con el óxido nítrico, en qué alimentos está y qué revisar en la etiqueta de un suplemento que la lleva."
 pubDate: 2021-09-04
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2021/09/131.jpg"
 category: "Alto Rendimiento"
 tags:
   - "culturismo"
-  - "definición muscular"
   - "ejercicios de alto rendimiento"
   - "fitness"
-  - "músculos tonificados"
-  - "tonificar el cuerpo"
 author: "jhosmery"
 wpSlug: "curiosidades-de-la-l-arginina"
 wpId: 546
@@ -24,7 +21,7 @@ La L-arginina es un aminoácido, uno de los componentes de las proteínas. En ad
 
 ## ¿Para qué se usa la L-arginina en el gimnasio?
 
-Se usa como ingrediente de pre-entrenos y de productos con «óxido nítrico» en el nombre. Ten en cuenta que la investigación sobre sus resultados en el deporte no es concluyente: la misma revisión de 2020 describe los resultados de los estudios como controvertidos y con diferencias según el tipo de deporte. No esperes de ella un cambio por sí sola: la base sigue siendo el entrenamiento, la comida y el descanso.
+Se usa como ingrediente de pre-entrenos y de productos con «óxido nítrico» en el nombre. Ten en cuenta que los estudios sobre sus efectos en el deporte no coinciden: la misma revisión de 2020 describe sus resultados como controvertidos y analiza por separado los esfuerzos aeróbicos y anaeróbicos. No esperes de ella un cambio por sí sola: la base sigue siendo el entrenamiento, la comida y el descanso.
 
 ## ¿En qué alimentos está la L-arginina?
 
