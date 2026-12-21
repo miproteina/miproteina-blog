@@ -64,7 +64,7 @@ Basta con anotar la fecha, lo que hiciste y cuántos minutos. Al final del mes v
 
 ### 5. Cambia de actividad cuando te aburras
 
-Si el gimnasio ya te cansa, prueba trotar, nadar, montar en bicicleta, bailar o jugar un partido con amigos. Según la OMS, toda actividad física cuenta, incluidas caminar, montar en bicicleta, practicar deportes y las actividades recreativas.
+Si el gimnasio ya te cansa, prueba trotar, nadar, montar en bicicleta, bailar o jugar un partido con amigos. Según la OMS, toda actividad física cuenta, como caminar, montar en bicicleta, practicar deportes o las actividades recreativas.
 
 ### 6. Deja la ropa lista la noche anterior
 

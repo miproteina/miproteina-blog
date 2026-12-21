@@ -3,7 +3,7 @@ title: "¿Qué son los macronutrientes y qué función cumplen?"
 description: "Los macronutrientes son las proteínas, los carbohidratos y las grasas. Qué aporta cada uno, cuántas calorías tiene por gramo y en qué alimentos están."
 pubDate: 2021-04-14
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2021/04/funciones-de-los-macro-nutrientes-1.jpg"
 category: "Alimentos Saludables"
 tags:
@@ -33,7 +33,7 @@ Las calorías por gramo son los factores generales de Atwater que recoge la FAO:
 
 Las proteínas están hechas de aminoácidos. El cuerpo fabrica algunos; otros, los esenciales, solo los obtiene de la comida. Las fuentes animales (huevos, carnes, lácteos) traen todos los aminoácidos esenciales en buena proporción. Las vegetales también aportan proteína, y combinarlas a lo largo del día (por ejemplo, legumbres con cereales) mejora el conjunto.
 
-Si entrenas y quieres saber cuánta proteína necesitas, lee [cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/).
+Si entrenas y quieres saber de qué depende cuánta proteína necesitas, lee [cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/).
 
 ## Carbohidratos
 
@@ -55,7 +55,7 @@ No todas las grasas son iguales:
 - **Saturadas:** mantequilla, grasa de la carne, lácteos enteros, aceite de palma y de coco.
 - **Trans:** algunas margarinas, frituras industriales, galletas y productos de paquete.
 
-La OMS aconseja que las grasas saturadas no pasen del 10 % de la energía del día y las trans no pasen del 1 %, y que se sustituyan por grasas insaturadas.
+La OMS aconseja que las grasas saturadas no pasen del 10 % de la energía del día y las trans no pasen del 1 %, y dice que se pueden sustituir por grasas insaturadas de origen vegetal.
 
 ## ¿En qué proporción comer cada macronutriente?
 
@@ -67,7 +67,7 @@ Como referencia para adultos, la ficha de alimentación sana de la OMS propone:
 | Grasas | Al menos el 15 % y hasta el 30 % |
 | De ellas, grasas saturadas | Como máximo el 10 % |
 | De ellas, grasas trans | Como máximo el 1 % |
-| Proteínas | Del 10 % al 15 % suele bastar en adultos; puede ser más en adolescentes y en personas muy activas |
+| Proteínas | Del 10 % al 15 % suele bastar en adultos; puede ser más en la adolescencia y en deportistas o personas que construyen o mantienen mucha masa muscular |
 | Azúcares libres | Menos del 10 % |
 
 Son rangos para la población general. Si entrenas con un objetivo concreto, la proporción cambia: más proteína y carbohidratos según la carga de entrenamiento. Un profesional puede ajustarla a tu caso.
@@ -77,6 +77,6 @@ Son rangos para la población general. Si entrenas con un objetivo concreto, la 
 - **Para bajar de grasa:** lo que manda es el total de calorías. Lee [cómo hacer un déficit calórico](/deficit-calorico-perfecto-6-consejos-para-conseguirlo/).
 - **Para subir de peso o ganar músculo:** lee [superávit calórico](/superavit-calorico-todo-lo-que-debes-saber/).
 
-En la tienda, cada ficha de proteína muestra su tabla nutricional, con proteína, carbohidratos y grasa por porción.
+La tabla nutricional de cada proteína, con proteína, carbohidratos y grasa por porción, está en la etiqueta del envase; si quieres consultarla antes de comprar, escribe al [WhatsApp de ventas](https://wa.me/573015111507) (301 511 1507).
 
 *Fuentes: FAO. Food energy: methods of analysis and conversion factors, cap. 3 (2003). Organización Mundial de la Salud, nota descriptiva «Healthy diet». Consultadas el 13-dic-2026.*

@@ -3,7 +3,7 @@ title: "Superávit calórico: qué es y cómo hacerlo"
 description: "Qué es un superávit calórico, cuánto subir las calorías según una revisión publicada y cómo hacerlo con comida real, entrenamiento y descanso."
 pubDate: 2023-03-03
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2023/03/Proyecto-nuevo-1.jpg"
 category: "Alto Rendimiento"
 tags:
@@ -18,7 +18,7 @@ wpId: 938
 
 Un superávit calórico es comer más energía (calorías) de la que gastas en el día. Es lo contrario del [déficit calórico](/deficit-calorico-perfecto-6-consejos-para-conseguirlo/) y es la base de la etapa de volumen: si quieres subir de peso y ganar músculo, necesitas ese excedente junto con un entrenamiento de fuerza.
 
-La clave está en el tamaño del excedente. Uno pequeño y constante, con entrenamiento, hace que una parte mayor del peso que subes sea músculo. Uno muy grande suma sobre todo grasa.
+La clave está en el tamaño del excedente. Uno pequeño y constante, con entrenamiento, hace que una parte mayor del peso que subes sea músculo. Uno muy grande suma más grasa.
 
 <img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1007" src="https://cdn.miproteina.com.co/blog/2023/03/Proyecto-nuevo-1.jpg" alt="Dos hombres musculosos frente a frente con gesto de esfuerzo, en blanco y negro" width="1422" height="800" />
 
@@ -28,7 +28,7 @@ Una revisión sobre la alimentación de culturistas naturales en etapa de volume
 
 | Qué | Referencia de la revisión |
 |---|---|
-| Excedente de calorías | Alrededor de un 10 % a 20 % por encima de lo que gastas |
+| Excedente de calorías | Alrededor de un 10 % a 20 % por encima de lo que gastas, en principiantes e intermedios |
 | Ritmo de subida de peso | Alrededor del 0,25 % al 0,5 % del peso corporal por semana en principiantes e intermedios |
 | Personas con años de entrenamiento | Un excedente y un ritmo más conservadores |
 
@@ -40,8 +40,8 @@ Ejemplo de cálculo: si gastas unas 2.500 kcal al día, un 10 % más son unas 2.
 2. **Suma un excedente pequeño** y repártelo en tus comidas del día.
 3. **Pésate en las mismas condiciones** (por ejemplo, en ayunas una vez por semana) y mira la tendencia de varias semanas, no el dato de un día.
 4. **Ajusta.** Si el peso no se mueve en dos o tres semanas, sube un poco las calorías. Si sube mucho más rápido de lo previsto, bájalas.
-5. **Entrena fuerza con progresión.** Ejercicios compuestos (sentadilla, peso muerto, press, dominadas o remo) y más carga o repeticiones con el tiempo. Sin ese estímulo, el excedente se va a grasa.
-6. **Duerme y descansa.** El descanso es parte del plan, no un extra.
+5. **Entrena fuerza con progresión.** Ejercicios compuestos (sentadilla, peso muerto, press, dominadas o remo) y más carga o repeticiones con el tiempo. Sin ese estímulo, buena parte del excedente se acumula como grasa.
+6. **Duerme y descansa.** El descanso también es parte del plan.
 
 <img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1008" src="https://cdn.miproteina.com.co/blog/2023/03/Proyecto-nuevo-2.jpg" alt="Persona descalza de pie sobre una báscula analógica" width="1422" height="800" />
 
@@ -71,4 +71,4 @@ No es obligatorio. Un ganador de peso (gainer) es una mezcla en polvo de carbohi
 - [Qué son los macronutrientes y qué función cumplen](/que-funcion-cumplen-los-macronutrientes/).
 - [Desayuno alto en proteína en 10 minutos](/desayuno-alto-en-proteina-en-10-minutos/).
 
-*Fuente: Iraki J, Fitschen P, Espinar S, Helms E. Nutrition Recommendations for Bodybuilders in the Off-Season: A Narrative Review. Sports. 2019;7(7):154. Consultada el 13-dic-2026. Se quitaron tres estudios citados en la versión anterior que no se pudieron verificar tal como estaban descritos.*
+*Fuente: Iraki J, Fitschen P, Espinar S, Helms E. Nutrition Recommendations for Bodybuilders in the Off-Season: A Narrative Review. Sports. 2019;7(7):154. Consultada el 13-dic-2026.*

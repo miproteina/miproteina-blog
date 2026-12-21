@@ -1,5 +1,5 @@
 ---
-title: "Qué significa «servicios» en un suplemento y cuánto te dura cada presentación"
+title: "Qué son los servicios de un suplemento y cuánto te dura"
 description: "Qué es un servicio o porción, cómo pasar de libras a servicios y cómo calcular cuánto te dura el envase, con ejemplos de etiquetas reales."
 pubDate: 2027-01-18T05:00:00Z
 estado: aprobado
@@ -16,7 +16,7 @@ Con eso puedes saber cuánto te dura un envase y comparar presentaciones de 2, 5
 
 ## Qué es un servicio (porción) y dónde se lee en la etiqueta
 
-«Servicio», «porción» y «serving» son lo mismo. En Colombia, la composición nutricional de un suplemento dietario debe indicar el tamaño de la porción y las porciones por envase ([Decreto 3249 de 2006, art. 21, num. 4](https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm)).
+«Servicio», «porción» y «serving» son lo mismo. En Colombia, la composición nutricional de un suplemento dietario debe indicar el tamaño de la porción y las porciones por envase ([Decreto 3249 de 2006, art. 21, num. 4, modificado por el Decreto 3863 de 2008](https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm)).
 
 - En los productos importados de Estados Unidos está en el recuadro «Supplement Facts» o «Nutrition Facts», en las líneas «Serving Size» y «Servings Per Container».
 - En los productos nacionales está en la tabla de información nutricional.
@@ -74,20 +74,19 @@ Así puedes comparar una presentación de 2 lb con una de 5 lb, o dos marcas con
 
 ## Servicios de algunos productos de la tienda
 
-Estos datos salen de la etiqueta oficial de cada presentación, con el mismo código de barras que la de la tienda: la imagen de la etiqueta que publica el fabricante o su ficha de producto. Los servicios se copian tal como los declara la etiqueta; no los calculamos.
+Estos datos salen de la etiqueta de cada presentación para Estados Unidos, con el mismo código de barras que la de la tienda: la imagen que publica el fabricante o la etiqueta registrada en la base de etiquetas de suplementos (DSLD) de los Institutos Nacionales de Salud de ese país. Los servicios se copian tal como los declara la etiqueta; no los calculamos.
 
 | Producto | Presentación y sabor | Porción | Servicios declarados | Etiqueta oficial consultada |
 |---|---|---|---|---|
 | [Syntha-6, BSN](https://miproteina.com.co/bsn/syntha-6/) | 5 lb, Vanilla Ice Cream | 47 g (1 scoop, aprox.) | 48 | [gobsn.com](https://www.gobsn.com/cdn/shop/files/SYNTHA-6_48sv_VanillaIceCream.jpg), 20-dic-2026 |
-| [Cell-Tech Creactor, MuscleTech](https://miproteina.com.co/muscletech/celltech-creactor/) | 120 servicios, sin sabor | 2 g (1 scoop) | 120, aprox. | [muscletech.com](https://www.muscletech.com/products/cell-tech-creatine-hcl), 20-dic-2026 |
-| [Cell-Tech Creactor, MuscleTech](https://miproteina.com.co/muscletech/celltech-creactor/) | 120 servicios, Fruit Punch | 2,3 g (1 scoop) | 120, aprox. | [muscletech.com](https://www.muscletech.com/products/cell-tech-creatine-hcl), 20-dic-2026 |
-| [Creatine Chews, MuscleTech](https://miproteina.com.co/muscletech/creatine-chews/) | 90 tabletas, Citrus Burst | 3 tabletas masticables | 30 | [muscletech.com](https://www.muscletech.com/products/creatine-chews), 20-dic-2026 |
-| [Platinum Creatine, MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/) | 100 cápsulas | 2 cápsulas | 50 | [muscletech.com](https://www.muscletech.com/products/platinum-100-creatine-capsules), 20-dic-2026 |
+| [Cell-Tech Creactor, MuscleTech](https://miproteina.com.co/muscletech/celltech-creactor/) | 120 servicios, sin sabor | 2 g (1 scoop) | 120, aprox. | [DSLD 268027](https://api.ods.od.nih.gov/dsld/s3/pdf/268027.pdf), 20-dic-2026 |
+| [Cell-Tech Creactor, MuscleTech](https://miproteina.com.co/muscletech/celltech-creactor/) | 120 servicios, Fruit Punch | 2,3 g (1 scoop) | 120, aprox. | [DSLD 321536](https://api.ods.od.nih.gov/dsld/s3/pdf/321536.pdf), 20-dic-2026 |
+| [Creatine Chews, MuscleTech](https://miproteina.com.co/muscletech/creatine-chews/) | 90 tabletas, Citrus Burst | 3 tabletas masticables | 30 | [DSLD 332310](https://api.ods.od.nih.gov/dsld/s3/pdf/332310.pdf), 20-dic-2026 |
 
 Dos cosas que muestra la tabla:
 
 - **El mismo producto y el mismo tamaño pueden traer porciones distintas según el sabor.** Cell-Tech Creactor declara un scoop de 2 g sin sabor y de 2,3 g en Fruit Punch, con unos 120 servicios en los dos casos.
-- **Un servicio no siempre es un scoop.** En Creatine Chews la porción son tres tabletas masticables, y en Platinum Creatine en cápsulas son dos cápsulas.
+- **Un servicio no siempre es un scoop.** En Creatine Chews la porción son tres tabletas masticables.
 
 ## Preguntas frecuentes
 

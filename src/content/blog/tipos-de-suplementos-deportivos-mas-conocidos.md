@@ -57,7 +57,7 @@ Quien empieza en el gimnasio suele preguntar qué suplementos debe tomar, y much
 |---|---|---|---|---|
 | Proteína en polvo | Proteína de suero (whey), caseína, soya, guisante u otras fuentes, en polvo | Quien quiere completar la proteína del día de forma práctica | Proteína por porción, tamaño de la porción, azúcares | [Aislada o concentrada](/aislada-o-concentrada-elige-tu-proteina/) |
 | Creatina | Compuesto que el cuerpo fabrica y que está en la carne y el pescado; la forma más estudiada es la monohidratada | Quien entrena con regularidad | Forma de creatina, gramos por servicio, servicios del envase | [Creatina monohidratada](/creatina-monohidrato-pureza/) |
-| Aminoácidos (BCAA y EAA) | Las piezas que forman las proteínas, sueltas o en mezclas | Quien quiere tomar aminoácidos alrededor del entrenamiento | Cantidad de cada aminoácido o solo el total de la mezcla; cafeína | — |
+| Aminoácidos (BCAA y EAA) | Las piezas que forman las proteínas, sueltas o en mezclas | Quien quiere un suplemento para tomar alrededor del entrenamiento | Cantidad de cada aminoácido o solo el total de la mezcla; cafeína | — |
 | Ganador de masa (gainer) | Mezcla de carbohidratos y proteína con muchas calorías por porción | Quien busca un batido con muchas más calorías por porción que una proteína en polvo | Calorías, carbohidratos y proteína por porción; tamaño de la porción | [Superávit calórico](/superavit-calorico-todo-lo-que-debes-saber/) |
 | Pre-entreno | Mezcla que muchas veces lleva cafeína y otros ingredientes | Quien entrena y quiere tomar algo antes de la sesión | Miligramos de cafeína por porción, advertencias | [Pre-entreno: qué es](/pre-entrenos-mas-rendimiento-mas-fuerza/) |
 | Multivitamínico | Vitaminas y minerales en una sola porción | Quien quiere un complemento; no reemplaza una alimentación variada | Cantidad de cada vitamina y mineral, y su porcentaje del valor diario | — |
@@ -97,7 +97,7 @@ Las vitaminas y los minerales vienen primero de frutas, verduras, granos, lácte
 ## Si estás empezando: ¿qué mirar antes de comprar tu primer suplemento?
 
 1. Primero tu alimentación y tu rutina. Si todavía no tienes una rutina fija, empieza por ahí; una opción es el [plan básico de 4 días para principiantes](/plan-basico-4-dias-para-principiantes/).
-2. Un objetivo concreto. Completar la proteína del día y tomar creatina son objetivos distintos, y cada uno lleva a un tipo de suplemento.
+2. Un objetivo concreto. Completar la proteína del día y sumar calorías con un batido son objetivos distintos, y cada uno lleva a un tipo de suplemento.
 3. Uno a la vez. Si empiezas con uno, sabes cómo te cae y si lo estás usando de verdad.
 4. La etiqueta completa: porción, porciones por envase, ingredientes, alérgenos, modo de uso y advertencias.
 5. Tu salud. Si tienes una condición médica, tomas medicamentos o estás en embarazo o lactancia, consulta con un profesional antes de tomar cualquier suplemento.
