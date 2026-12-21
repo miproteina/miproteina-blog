@@ -4,7 +4,8 @@ description: "En agosto de 2022, el actor Tom Hardy ganó dos medallas de oro en
 pubDate: 2022-08-24
 estado: publicado
 updatedDate: 2026-12-20
-heroImage: "/blog/2022/08/Capa-0.jpg"
+heroImage: "/blog/2021/09/16.jpg"
+heroAlt: "Dos hombres sin camiseta se dan la mano con fuerza entre una nube de polvo de magnesio"
 category: "Alto Rendimiento"
 tags:
   - "Competencia"
@@ -20,10 +21,8 @@ wpId: 897
 <p>En agosto de 2022, el actor de <strong>Venom</strong> Tom Hardy ganó dos medallas de oro en el campeonato abierto de jiu-jitsu de REORG, un evento benéfico en Wolverhampton (Reino Unido). REORG es una organización que apoya a veteranos y a personas con estrés postraumático y depresión.</p>
 <p>Compitió en la categoría con kimono (Gi) y en la categoría sin kimono (No-Gi), y ganó los dos combates por sumisión, según la revista <a href="https://www.hellomagazine.com/celebrities/20220822148930/tom-hardy-wins-double-gold-medals-charity-brazilian-jiu-jitsu-competition/" target="_blank" rel="noopener">Hello!</a>.</p>
 <p>Muchos medios se sorprendieron con su participación, pero esta faceta no es nueva.</p>
-<p><a href="https://cdn.miproteina.com.co/blog/2022/08/lallave-580x700-1.webp"><img loading="lazy" decoding="async" class="size-full wp-image-917 alignleft" src="https://cdn.miproteina.com.co/blog/2022/08/lallave-580x700-1.webp" alt="Practicante con kimono azul en un combate de jiu-jitsu" width="580" height="700" /></a></p>
 <h2>Su relación con las artes marciales</h2>
 <p>Según la misma revista, Hardy aprendió jiu-jitsu brasileño en 2011 para la película <em>Warrior</em>, y artes marciales mixtas para su papel en <em>Venom</em>. También ha apoyado a REORG durante más de una década.</p>
-<p><img loading="lazy" decoding="async" class="aligncenter wp-image-918" src="https://cdn.miproteina.com.co/blog/2022/08/Captura-de-pantalla-2022-08-24-a-las-5.45.41-p.-m..png" alt="Dos hombres con ropa de grappling posan frente a una colchoneta en una academia de artes marciales" width="851" height="870" /></p>
 <h2>¿Cómo prepararte para un campeonato de jiu-jitsu?</h2>
 <p>La preparación depende de la condición física de cada persona y de lo que indique su entrenador. Algunas generalidades:</p>
 <ol>
