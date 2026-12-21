@@ -2,7 +2,7 @@
 title: "HMB: qué es y de dónde sale"
 description: "Qué es el HMB, de dónde sale y qué revisar en la etiqueta de un suplemento que lo contiene."
 pubDate: 2021-05-28
-estado: publicado
+estado: retirado
 updatedDate: 2026-12-20
 heroImage: "/blog/2021/05/34.jpg"
 category: "Aminoácidos"

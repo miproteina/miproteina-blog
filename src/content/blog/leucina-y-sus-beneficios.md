@@ -19,5 +19,6 @@ wpId: 540
 <h2>Qué papel cumple</h2>
 <p>Según la postura de la International Society of Sports Nutrition sobre proteína y ejercicio, varios estudios en personas respaldan que la leucina impulsa la síntesis de proteína muscular (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/">Jäger et al., 2017</a>).</p>
 <p>Está presente en los alimentos ricos en proteína. Ese mismo documento menciona como fuentes la leche, las proteínas de suero y de caseína, los huevos y la carne de res.</p>
+<p>Una parte pequeña de la leucina, alrededor del 5 %, el cuerpo la convierte en HMB (beta-hidroxi-beta-metilbutirato), un compuesto que algunos suplementos incluyen en su fórmula (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3568064/">ISSN, 2013</a>).</p>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-730" src="https://cdn.miproteina.com.co/blog/2021/09/bottle-of-black-and-yellow-p15.jpg" alt="Frasco oscuro volcado con cápsulas negras y amarillas sobre un fondo amarillo" width="1500" height="1000" /></p>
 <p>Si usas un suplemento con leucina o BCAA, sigue el modo de uso de la etiqueta y, si tienes una condición de salud o tomas medicamentos, consulta con un profesional.</p>
