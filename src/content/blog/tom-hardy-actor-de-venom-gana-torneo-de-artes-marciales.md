@@ -4,8 +4,8 @@ description: "En agosto de 2022, el actor Tom Hardy ganó dos medallas de oro en
 pubDate: 2022-08-24
 estado: publicado
 updatedDate: 2026-12-20
-heroImage: "/blog/2021/09/16.jpg"
-heroAlt: "Dos hombres sin camiseta se dan la mano con fuerza entre una nube de polvo de magnesio"
+heroImage: "/blog/2024/03/Proyecto-nuevo.jpg"
+heroAlt: "Hombre sin camiseta levanta una mancuerna con una mano sobre un fondo gris"
 category: "Alto Rendimiento"
 tags:
   - "Competencia"
