@@ -25,7 +25,7 @@ La cafeína es un estimulante natural que está en el café, el té, el cacao y 
 
 - **Pre-entrenos:** casi todos la llevan como ingrediente principal. Más en [pre-entreno: qué es y si se puede tomar todos los días](/pre-entrenos-mas-rendimiento-mas-fuerza/).
 - **Termogénicos:** suelen combinar cafeína con otros ingredientes.
-- **Algunos aminoácidos «con energía»:** por ejemplo, la etiqueta de uno de ellos registrada en la base de etiquetas de suplementos de Estados Unidos declara 100 mg de cafeína por porción ([DSLD 240083](https://api.ods.od.nih.gov/dsld/s3/pdf/240083.pdf)).
+- **Algunos aminoácidos «con energía»:** algunos llevan cafeína; la etiqueta dice cuántos miligramos trae cada porción.
 - **Cápsulas de cafeína** y bebidas energéticas.
 
 ## Cómo identificar la cafeína en la etiqueta
@@ -65,4 +65,4 @@ Consulta con un profesional antes de tomar suplementos con cafeína si estás en
 - Tomar doble porción de un pre-entreno o un termogénico.
 - Tomarla en la tarde o en la noche y luego no poder dormir.
 
-*Fuentes: Autoridad Europea de Seguridad Alimentaria (EFSA), página temática sobre la cafeína y opinión científica sobre la seguridad de la cafeína (EFSA Journal 2015;13(5):4102). Etiqueta de un aminoácido con cafeína de Optimum Nutrition, Dietary Supplement Label Database (DSLD), ID 240083. Consultadas el 13-dic-2026. Se quitaron de la versión anterior la lista de beneficios y la dosis recomendada, que no tenían fuente, y la teobromina, que no es otro nombre de la cafeína.*
+*Fuentes: Autoridad Europea de Seguridad Alimentaria (EFSA), página temática sobre la cafeína y opinión científica sobre la seguridad de la cafeína (EFSA Journal 2015;13(5):4102). Consultadas el 13-dic-2026. Se quitaron de la versión anterior la lista de beneficios y la dosis recomendada, que no tenían fuente, y la teobromina, que no es otro nombre de la cafeína.*

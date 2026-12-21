@@ -54,7 +54,7 @@ Son referencias de seguridad, no recomendaciones de consumo. El modo de uso es e
 
 ## ¿El pre-entreno es malo?
 
-No es malo en sí, pero no es para todo el mundo. Los efectos no deseados más frecuentes tienen que ver con los estimulantes: nerviosismo, temblores, palpitaciones, dolor de cabeza, náuseas y dificultad para dormir. Suelen aparecer cuando se toma más de una porción, se mezcla con café o bebidas energéticas, o se toma tarde. Las etiquetas lo advierten: la de un aminoácido con cafeína registrada en la base de etiquetas de suplementos de Estados Unidos, por ejemplo, pide no tomar cafeína de otras fuentes junto con el producto, porque demasiada cafeína puede causar nerviosismo, irritabilidad, insomnio y, en ocasiones, latidos rápidos ([etiqueta en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/240083.pdf)).
+No es malo en sí, pero no es para todo el mundo. Los efectos no deseados más frecuentes tienen que ver con los estimulantes: nerviosismo, temblores, palpitaciones, dolor de cabeza, náuseas y dificultad para dormir. Suelen aparecer cuando se toma más de una porción, se mezcla con café o bebidas energéticas, o se toma tarde. Las etiquetas lo advierten: la de un pre-entreno registrada en la base de etiquetas de suplementos de Estados Unidos, por ejemplo, pide no tomar otros productos con cafeína u otros estimulantes mientras se usa, y advierte que demasiada cafeína puede causar nerviosismo, irritabilidad, insomnio y, en ocasiones, latidos rápidos ([etiqueta en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/31679.pdf)).
 
 **No lo tomes sin consultar antes con un profesional si:**
 
@@ -79,4 +79,4 @@ Guárdalo cerrado y en un lugar fresco y seco: los pre-entrenos se compactan con
 - Tomarlo en la tarde o la noche y luego no poder dormir.
 - Usarlo para compensar que duermes poco.
 
-*Fuentes: Autoridad Europea de Seguridad Alimentaria (EFSA), página temática sobre la cafeína y su opinión científica de 2015 (EFSA Journal 2015;13(5):4102). Food and Drug Administration, Dietary Supplement Labeling Guide, cap. IV. Etiqueta de un aminoácido con cafeína de Optimum Nutrition, Dietary Supplement Label Database (DSLD), ID 240083. Consultadas el 13-dic-2026.*
+*Fuentes: Autoridad Europea de Seguridad Alimentaria (EFSA), página temática sobre la cafeína y su opinión científica de 2015 (EFSA Journal 2015;13(5):4102). Food and Drug Administration, Dietary Supplement Labeling Guide, cap. IV. Etiqueta de un pre-entreno, Dietary Supplement Label Database (DSLD), ID 31679, consultada el 20-dic-2026. Consultadas el 13-dic-2026.*

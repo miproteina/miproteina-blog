@@ -24,7 +24,7 @@ Un suplemento en polvo se «empasta» (se compacta o se vuelve piedra) sobre tod
 
 ## ¿Qué productos se empastan con más facilidad?
 
-Los que más se compactan suelen ser los pre-entrenos y los aminoácidos en polvo. Los propios fabricantes lo advierten en la etiqueta. Por ejemplo, la etiqueta oficial de un aminoácido en polvo, registrada en la base de etiquetas de suplementos de Estados Unidos, indica guardar el envase bien cerrado en un lugar fresco y seco «para mantener la frescura y reducir que el producto se apelmace» ([etiqueta en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/240083.pdf)).
+Pasa con frecuencia en pre-entrenos y aminoácidos en polvo, y algunos fabricantes lo advierten en la etiqueta. Por ejemplo, la de un aminoácido en polvo registrada en la base de etiquetas de suplementos de Estados Unidos avisa que pueden formarse grumos de leves a moderados ([etiqueta en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/265445.pdf)), y la de Amino Build pide guardarlo en un lugar fresco y seco ([etiqueta DSLD 255936](https://api.ods.od.nih.gov/dsld/s3/pdf/255936.pdf)).
 
 ## ¿Cómo evitar que se compacte?
 
@@ -64,4 +64,4 @@ Las condiciones de cambios y devoluciones están en la [política de devolución
 - [Pre-entreno: qué es, qué contiene y si se puede tomar todos los días](/pre-entrenos-mas-rendimiento-mas-fuerza/).
 - [Cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/).
 
-*Fuente: etiqueta de un aminoácido en polvo de Optimum Nutrition, Dietary Supplement Label Database (DSLD), ID 240083, consultada el 13-dic-2026. Se quitaron de la versión anterior la recomendación de guardar el producto en la nevera y la idea de que un producto compactado tiene «mejores ingredientes», porque no tenían fuente.*
+*Fuentes: etiquetas de dos aminoácidos en polvo en la Dietary Supplement Label Database (DSLD), ID 265445 y 255936 (Amino Build), consultadas el 20-dic-2026. Se quitaron de la versión anterior la recomendación de guardar el producto en la nevera y la idea de que un producto compactado tiene «mejores ingredientes», porque no tenían fuente.*

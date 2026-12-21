@@ -17,14 +17,14 @@ wpSlug: "dymatize-elevando-el-estandar-en-nutricion-deportiva"
 wpId: 1442
 ---
 
-**Dymatize es una marca de suplementos que hoy pertenece a BellRing Brands**, la empresa dueña también de Premier Protein y PowerBar ([BellRing Brands, marcas](https://bellring.com/brands)). En las etiquetas de sus productos para el mercado estadounidense figura como distribuidor Premier Nutrition, con dirección en Emeryville, California ([etiqueta de un producto de la marca en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/302414.pdf)).
+**Dymatize es una marca de suplementos que hoy pertenece a BellRing Brands**, la empresa dueña también de Premier Protein y PowerBar ([BellRing Brands, marcas](https://bellring.com/brands)). En la etiqueta de su creatina micronizada para el mercado estadounidense figura como distribuidor Dymatize Enterprises, LLC, con dirección en Emeryville, California ([etiqueta en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/302361.pdf)).
 
 ## Dymatize en datos
 
 | Dato | Qué dice la fuente |
 |---|---|
 | Empresa a la que pertenece | BellRing Brands |
-| Distribuidor en la etiqueta para Estados Unidos | Premier Nutrition, Emeryville, California |
+| Distribuidor en la etiqueta para Estados Unidos | Dymatize Enterprises, LLC, Emeryville, California (etiqueta de su creatina) |
 | Web oficial | dymatize.com |
 
 Fuentes: web de BellRing Brands y etiqueta oficial registrada en la base de etiquetas de suplementos (DSLD) de los Institutos Nacionales de Salud de Estados Unidos.
@@ -44,4 +44,4 @@ Compruébalo siempre en la etiqueta del envase que compras. Para entender térmi
 
 Revisa el sello del envase, el lote y la fecha de vencimiento impresos, y el registro sanitario del INVIMA en la etiqueta en español. Lo explicamos en [cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/).
 
-*Fuentes: BellRing Brands, página «Brands» (bellring.com). Etiqueta de una proteína de Dymatize, Dietary Supplement Label Database (DSLD), ID 302414. Consultadas el 13-dic-2026. Se quitaron de la versión anterior el año de fundación, los superlativos y la afirmación sobre los años y proveedores de la tienda, porque no tenían fuente verificable.*
+*Fuentes: BellRing Brands, página «Brands» (bellring.com). Etiqueta de Dymatize Creatine Micronized, Dietary Supplement Label Database (DSLD), ID 302361, consultada el 20-dic-2026. Consultadas el 13-dic-2026. Se quitaron de la versión anterior el año de fundación, los superlativos y la afirmación sobre los años y proveedores de la tienda, porque no tenían fuente verificable.*
