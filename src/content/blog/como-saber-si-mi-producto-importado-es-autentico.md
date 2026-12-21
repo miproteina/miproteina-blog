@@ -1,9 +1,9 @@
 ---
-title: "Cómo saber si un suplemento es original en Colombia: 6 comprobaciones"
+title: "Cómo saber si un suplemento es original en Colombia"
 description: "Registro INVIMA, lote, vencimiento, sello y verificación de la marca: qué revisar en el empaque de tu suplemento y dónde consultarlo."
 pubDate: 2021-06-02
 estado: publicado
-updatedDate: 2026-12-12
+updatedDate: 2026-12-20
 heroImage: "/blog/2021/06/27.jpg"
 category: "Productos originales"
 tags:
@@ -80,7 +80,7 @@ Ninguna de estas señales prueba que un producto sea falso, pero cada una es mot
 1. No lo consumas.
 2. Escribe al vendedor con fotos del envase, del lote y de la factura.
 3. Busca el producto en las [alertas sanitarias del INVIMA](https://www.invima.gov.co/alertas-sanitarias). Se puede buscar por producto, lote, registro sanitario o titular.
-4. Si sigues con dudas, repórtalo al INVIMA por su canal de [peticiones, quejas, reclamos y denuncias](https://www.invima.gov.co/atencion-al-ciudadano/peticiones-quejas-reclamos-y-sugerencias).
+4. Si sigues con dudas, repórtalo al INVIMA por su canal de [peticiones, quejas, reclamos y sugerencias](https://www.invima.gov.co/atencion-al-ciudadano/peticiones-quejas-reclamos-y-sugerencias).
 
 ## ¿La agencia de alimentos de Estados Unidos aprueba los suplementos?
 

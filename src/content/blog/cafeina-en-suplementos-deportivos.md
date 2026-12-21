@@ -1,5 +1,5 @@
 ---
-title: "Cafeína en suplementos deportivos: cómo identificarla y cuánta es segura"
+title: "Cafeína en suplementos: cómo identificarla y límites seguros"
 description: "Qué suplementos traen cafeína, con qué nombres aparece en la etiqueta y cuánta cafeína al día considera segura la autoridad europea de alimentos."
 pubDate: 2021-08-21
 estado: publicado
@@ -10,8 +10,6 @@ tags:
   - "cafeína"
   - "ejercicios de alto rendimiento"
   - "fitness"
-  - "quemadores de grasa"
-  - "reduccion de medidas"
 author: "jhosmery"
 wpSlug: "cafeina-en-suplementos-deportivos"
 wpId: 531
@@ -23,7 +21,7 @@ La cafeína es un estimulante natural que está en el café, el té, el cacao y 
 
 ## ¿Qué suplementos contienen cafeína?
 
-- **Pre-entrenos:** casi todos la llevan como ingrediente principal. Más en [pre-entreno: qué es y si se puede tomar todos los días](/pre-entrenos-mas-rendimiento-mas-fuerza/).
+- **Pre-entrenos:** muchos la llevan como uno de sus ingredientes principales. Más en [pre-entreno: qué es y si se puede tomar todos los días](/pre-entrenos-mas-rendimiento-mas-fuerza/).
 - **Termogénicos:** suelen combinar cafeína con otros ingredientes.
 - **Algunos aminoácidos «con energía»:** algunos llevan cafeína; la etiqueta dice cuántos miligramos trae cada porción.
 - **Cápsulas de cafeína** y bebidas energéticas.
@@ -47,7 +45,7 @@ Las conclusiones de la EFSA para la población general son:
 
 | Grupo | Conclusión de la EFSA |
 |---|---|
-| Adultos sanos, una sola toma | Hasta 200 mg, también si se toma menos de dos horas antes de un ejercicio intenso en condiciones normales |
+| Adultos sanos, una sola toma | Hasta 200 mg, también si se toma menos de dos horas antes de un ejercicio intenso en condiciones ambientales normales |
 | Adultos sanos, total del día | Hasta 400 mg repartidos en el día, excepto en el embarazo |
 | Embarazo y lactancia | Hasta 200 mg al día |
 | Niños y adolescentes | Un límite propio, más bajo, que depende del peso. Si se trata de un menor, consulta con el pediatra |

@@ -1,9 +1,9 @@
 ---
-title: "Cardio y Pesas: Cómo Combinarlos sin Perder Músculo — Guía"
-description: "Aprende a organizar cardio y pesas en tu semana sin sacrificar masa muscular. Orden óptimo, volumen ideal, y por qué hacer HIIT todos los días está destruyendo tus ganancias."
+title: "Cardio y pesas: cómo combinarlos sin perder músculo"
+description: "Aprende a organizar cardio y pesas en tu semana sin perder masa muscular: qué va primero, cuánto cardio hacer y por qué no conviene el HIIT a diario."
 pubDate: 2026-05-26T00:00:05Z
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1200&h=630&fit=crop&q=80"
 category: "Actividad Física"
 tags:
@@ -14,110 +14,104 @@ author: "Equipo Miproteina"
 wpSlug: "cardio-y-pesas-como-combinarlos"
 ---
 
-"¿Hago cardio antes o después de pesas?" "¿El cardio me va a quemar el músculo?" "¿Puedo hacer HIIT todos los días?" Si alguna de estas preguntas te suena, estás en el lugar correcto. Y la respuesta corta a las tres es: depende, no tanto, y definitivamente no.
+«¿Hago cardio antes o después de pesas?», «¿El cardio me va a quemar el músculo?», «¿Puedo hacer HIIT todos los días?». La respuesta corta a las tres: depende, no tanto, y no es buena idea si también entrenas pesas.
 
-Cardio y pesas no son enemigos. El problema aparece cuando se combinan mal: terminas cansado todo el tiempo y preguntándote por qué no ves cambios.
+Cardio y pesas no son enemigos. El problema aparece cuando se combinan mal: terminas cansado todo el tiempo y sin saber por qué no avanzas. Lo que importa es el **orden, el volumen y la frecuencia**.
 
-La clave no es elegir entre uno u otro. La clave es el **orden, el volumen y la frecuencia**. Vamos a desglosarlo.
+![Infografía de combinación de cardio y pesas con el orden recomendado en la semana](/blog/infographics/cardio-pesas-combinacion.svg)
 
-![Infografia de combinacion cardio y pesas con orden recomendado semanal para proteger masa muscular](/blog/infographics/cardio-pesas-combinacion.svg)
+## Mito y realidad: el cardio no «quema músculo»
 
-## Mito vs Realidad: cardio no "quema músculo" (pero sí puede arruinarlo)
-
-El mito de que "el cardio destruye el músculo" viene de la llamada "interferencia concurrente": la idea de que mucho cardio junto con pesas pesadas puede restar parte de lo que ganas con la fuerza. Con un volumen razonable de cardio y una semana bien organizada, puedes hacer las dos cosas.
+El mito de que «el cardio destruye el músculo» viene de la llamada «interferencia concurrente»: la idea de que mucho cardio junto con pesas pesadas puede restar parte de lo que ganas con la fuerza. Con un volumen razonable de cardio y una semana bien organizada, puedes hacer las dos cosas.
 
 Para la mayoría de personas, unas pocas sesiones de cardio moderado a la semana se pueden combinar con 3 o 4 de pesas, sobre todo si el cardio no va justo antes de las pesas pesadas.
 
-Dicho de otra forma: el cardio no te va a quemar el músculo. Hacerlo MAL sí te va a impedir crecer.
+Dicho de otra forma: el cardio no te va a quemar el músculo. Organizarlo mal sí puede frenar tu progreso.
 
-## El orden importa más de lo que piensas
+## El orden importa
 
 ¿Cardio antes o después de pesas? Para la mayoría de personas: **pesas primero, cardio después**.
 
 Si tu objetivo principal es la fuerza, hacer cardio intenso primero te deja con menos energía para las pesas.
 
-### Protocolo para una misma sesión
+### Orden para una misma sesión
 
-1. **Calentamiento**: 5 a 10 minutos de cardio suave (no más). Suficiente para elevar la temperatura corporal, no para fatigarte.
-2. **Pesas**: ejercicios principales primero (sentadilla, press, remo). Aquí es donde pones el 80% de tu energía.
-3. **Cardio al final**: 10 a 20 minutos. Si tu meta es perder grasa, este es el momento.
+1. **Calentamiento**: 5 a 10 minutos de cardio suave. Lo suficiente para entrar en calor, no para cansarte.
+2. **Pesas**: ejercicios principales primero (sentadilla, press, remo). Aquí va la mayor parte de tu energía.
+3. **Cardio al final**: 10 a 20 minutos.
 
 ![Hombre hace remo sentado en una máquina de polea en el gimnasio](https://images.pexels.com/photos/4162476/pexels-photo-4162476.jpeg?auto=compress&cs=tinysrgb&w=800)
 
-## Estructura semanal que funciona (no la que ves en Instagram)
+## Cómo organizar la semana
 
-La semana ideal depende de tu objetivo, pero aquí hay tres plantillas probadas:
+La semana depende de tu objetivo. Tres plantillas de ejemplo:
 
 ### Objetivo: ganar masa muscular
-- 4 días de pesas (upper/lower o push/pull/legs)
-- 2 días de cardio moderado (20-30 min, zona 2)
+- 4 días de pesas (torso y pierna, o empuje, tracción y pierna)
+- 2 días de cardio moderado (20 a 30 minutos, zona 2)
 - 1 día de descanso completo
 
-### Objetivo: perder grasa manteniendo músculo
-- 3-4 días de pesas
-- 2-3 bloques de cardio (1 HIIT + 1-2 moderados)
-- 1 día de recuperacion activa
+### Objetivo: perder grasa sin perder músculo
+- 3 o 4 días de pesas
+- 2 o 3 bloques de cardio (1 de HIIT y 1 o 2 moderados)
+- 1 día de recuperación activa
 
 ### Objetivo: salud general y condición física
 - 3 días de pesas
-- 2-3 días de cardio variado
-- 1-2 días de descanso activo
+- 2 o 3 días de cardio variado
+- 1 o 2 días de descanso activo
 
-La regla universal: **nunca más de 2 sesiones de HIIT por semana** si también entrenas pesas. El HIIT es una herramienta potente, no un estilo de vida. Para entender mejor cómo planificar, revisa [errores comunes al empezar en el gimnasio](/errores-comunes-al-empezar-gimnasio/).
+Si también entrenas pesas, una referencia prudente es **no pasar de 2 sesiones de HIIT por semana**. Para entender mejor cómo planificar, revisa [errores comunes al empezar en el gimnasio](/errores-comunes-al-empezar-gimnasio/).
 
 ![Estante con mancuernas hexagonales en un gimnasio](https://images.pexels.com/photos/8611937/pexels-photo-8611937.jpeg?auto=compress&cs=tinysrgb&w=800)
 
-Si estas iniciando, te puede servir esta base: [plan basico de 4 dias para principiantes](/plan-basico-4-dias-para-principiantes/).
+Si estás empezando, te puede servir esta base: [plan básico de 4 días para principiantes](/plan-basico-4-dias-para-principiantes/).
 
-## Qué dice la ciencia sobre el tipo de cardio
+## Tipos de cardio
 
-No todo cardio es igual. El tipo que elijas marca una diferencia enorme:
+No todo el cardio es igual. El tipo que elijas cambia cuánto te cansa:
 
-### Cardio en zona 2 (moderado, sostenido)
-- **Intensidad**: 60-70% de tu frecuencia cardíaca máxima (puedes hablar pero no cantar)
-- **Duración**: 30-45 minutos
-- **Impacto en recuperación**: bajo — incluso puede mejorarla
-- **Mejor para**: sumar gasto calórico sin afectar entrenamiento de pesas
-- **Ejemplos**: caminata rápida, bicicleta ligera, natación moderada
+### Cardio en zona 2 (moderado y sostenido)
+- **Intensidad**: moderada (puedes hablar, pero no cantar)
+- **Duración**: 20 a 45 minutos
+- **Impacto en la recuperación**: bajo
+- **Para qué sirve**: sumar actividad sin afectar mucho el entrenamiento de pesas
+- **Ejemplos**: caminata rápida, bicicleta suave, natación a ritmo moderado
 
 ### HIIT (intervalos de alta intensidad)
-- **Intensidad**: 85-95% de frecuencia cardíaca máxima
-- **Duración**: 15-20 minutos (incluyendo calentamiento)
-- **Impacto en recuperación**: alto — compite directamente con pesas por recursos de recuperación
-- **Mejor para**: mejorar VO2max rápidamente, eficiencia de tiempo
-- **Frecuencia máxima**: 1-2 veces por semana
+- **Intensidad**: alta
+- **Duración**: 15 a 20 minutos, con el calentamiento
+- **Impacto en la recuperación**: alto; compite con las pesas por tu capacidad de recuperarte
+- **Para qué sirve**: mejorar la capacidad aeróbica en poco tiempo
+- **Frecuencia**: 1 o 2 veces por semana
 
 Hacer HIIT todos los días encima de pesas pesadas suma mucha fatiga. Si combinas los dos, deja el HIIT en pocas sesiones por semana y respeta los días de descanso.
 
-### La caminata inclinada: el arma secreta subestimada
-- **Inclinación**: 12-15%
-- **Velocidad**: 5-6 km/h
-- **Duración**: 25-35 minutos
-- **Impacto**: menor que correr, porque siempre tienes un pie en el suelo
+### Caminata en inclinación
 
-Caminar en inclinación es una opción de cardio de bajo impacto que puedes hacer después de las pesas. Complementa con buena hidratación usando [nuestra guía de cuánta agua tomar si entrenas](/cuanta-agua-tomar-si-entrenas/).
+Caminar en una banda con inclinación es una opción de cardio de bajo impacto, porque siempre tienes un pie en el suelo, y la puedes hacer después de las pesas.
 
-## Interferencia concurrente: cómo evitarla
+## Cómo reducir la interferencia
 
-La interferencia concurrente ocurre cuando el cardio y la fuerza compiten por las mismas vías de señalización celular. Para minimizarla:
+Si quieres que el cardio le reste lo menos posible a la fuerza:
 
-- **Separa las sesiones por al menos 6-8 horas** si vas a hacer ambas el mismo día (pesas en la mañana, cardio en la noche)
-- **Haz cardio de bajo impacto** (bicicleta, natación) en lugar de correr si tu prioridad es fuerza en piernas
-- **No hagas cardio largo** (>45 min) el día antes de entrenar piernas pesadas
-- **Come suficiente** — la interferencia es mucho peor en déficit calórico severo. Revisa [el superávit calórico](/superavit-calorico-todo-lo-que-debes-saber/) si tu meta es ganar masa.
+- **Separa las sesiones varias horas** si vas a hacer las dos el mismo día (pesas en la mañana, cardio en la noche).
+- **Haz cardio de bajo impacto** (bicicleta, natación) en lugar de correr si tu prioridad es la fuerza en piernas.
+- **No hagas cardio largo** el día antes de entrenar pierna pesado.
+- **Come suficiente**: comer muy poco también afecta tu recuperación. Revisa [el superávit calórico](/superavit-calorico-todo-lo-que-debes-saber/) si tu meta es ganar masa.
 
-## Errores que te hacen sentir "sobreentrenado"
+## Errores que te dejan agotado
 
-**Hacer HIIT diario encima de pesas pesadas** — Tu sistema nervioso no distingue entre el estrés del HIIT y el estrés de las sentadillas. Para él, es todo estrés. Y tiene un límite.
+**Hacer HIIT a diario encima de pesas pesadas.** El HIIT y las sentadillas pesadas suman fatiga, y tu capacidad de recuperarte tiene un límite.
 
-**Meter cardio largo antes de entrenar piernas** — Si vas a hacer sentadillas el martes, no hagas 45 minutos de carrera el lunes por la noche. Tu prioridad es la fuerza.
+**Meter cardio largo antes de entrenar pierna.** Si vas a hacer sentadillas el martes, no salgas a correr largo el lunes por la noche. Tu prioridad es la fuerza.
 
-**No ajustar sueño e hidratación** — Más cardio = más demanda de recuperación. Si no duermes mínimo 7 horas y no bebes suficiente agua, el cardio extra te está hundiendo, no ayudando.
+**No cuidar el sueño y la hidratación.** Más cardio pide más recuperación. Si duermes poco o no tomas suficiente agua, el cardio extra te puede cansar más de lo que te ayuda.
 
-**Pensar que más cardio = más grasa quemada** — La quema de grasa depende principalmente del déficit calórico, no de las horas en la banda. Puedes perder grasa con 0 minutos de cardio semanal si tu dieta está ajustada. El cardio es una herramienta, no un requisito.
+**Pensar que más cardio siempre es mejor.** Más horas en la banda también suman fatiga. El cardio es una herramienta, no un requisito, y la alimentación sigue siendo la base.
 
-## Conclusión
+## En resumen
 
-Cardio y pesas pueden coexistir perfectamente. La clave es el orden (pesas primero, cardio después), el volumen (más no es mejor) y el tipo de cardio (prioriza zona 2 y caminata inclinada sobre HIIT diario). Organiza tu semana en función de tu objetivo principal, no de lo que vio trending en TikTok.
+Cardio y pesas pueden convivir. Cuida el orden (pesas primero, cardio después), el volumen (más no siempre es mejor) y el tipo de cardio (prioriza la zona 2 y la caminata en inclinación sobre el HIIT diario). Organiza tu semana según tu objetivo principal, no según lo que está de moda en redes.
 
-Para que esta combinacion funcione de verdad, cuida tambien tu hidratacion con esta guia: [cuanta agua tomar si entrenas regularmente](/cuanta-agua-tomar-si-entrenas/). Y si necesitas una rutina estructurada para empezar, el [plan basico de 4 dias para principiantes](/plan-basico-4-dias-para-principiantes/) ya tiene el balance calculado.
+Para que esta combinación funcione, cuida también tu hidratación: [cuánta agua tomar si entrenas](/cuanta-agua-tomar-si-entrenas/).

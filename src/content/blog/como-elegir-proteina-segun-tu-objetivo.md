@@ -1,6 +1,6 @@
 ---
 title: "Cómo elegir proteína según tu objetivo: guía paso a paso"
-description: "Cómo escoger una buena proteína en polvo: define tu objetivo, revisa si toleras la lactosa, compara concentrada, aislada y vegetal, y aprende a leer la etiqueta."
+description: "Cómo escoger una proteína en polvo: define tu objetivo, revisa si toleras la lactosa, compara concentrada, aislada y vegetal, y lee la etiqueta."
 pubDate: 2026-05-26T00:00:07Z
 estado: publicado
 updatedDate: 2026-12-20
@@ -24,7 +24,7 @@ productos:
 wpSlug: "como-elegir-proteina-segun-tu-objetivo"
 ---
 
-**La mejor proteína para ti es la que te ayuda a llegar a tu proteína del día, te cae bien y puedes mantener en el tiempo.** Para elegirla, sigue cuatro pasos: define tu objetivo, revisa si los lácteos te caen bien, compara los tipos de proteína y lee la etiqueta. El tipo de proteína importa menos que la cantidad total que comes en el día.
+**La proteína que más te conviene es la que te ayuda a llegar a tu proteína del día, te cae bien y puedes mantener en el tiempo.** Para elegirla, sigue cuatro pasos: define tu objetivo, revisa si los lácteos te caen bien, compara los tipos de proteína y lee la etiqueta. El tipo de proteína importa menos que la cantidad total que comes en el día.
 
 ![Infografía para elegir proteína según objetivo: whey concentrada, aislada y vegetal](/blog/infographics/elegir-proteina-objetivo.svg)
 
@@ -42,7 +42,7 @@ Para entender las calorías detrás de cada objetivo, lee [superávit calórico]
 
 Si después de tomar proteína de suero tienes gases, hinchazón o malestar, puede ser por la lactosa. Las opciones:
 
-- **Proteína aislada o hidrolizada:** pasan por más procesos de filtración y suelen tener menos lactosa que la concentrada. Revisa la etiqueta de cada producto.
+- **Proteína aislada:** pasa por más filtración y suele tener menos lactosa que la concentrada. La hidrolizada puede partir de concentrado o de aislado, así que revisa la etiqueta de cada producto.
 - **Proteína vegetal:** no lleva leche. Más en [proteína vegana: qué es y para qué sirve](/proteina-vegana-todo-lo-que-no-sabias/).
 
 Si tienes alergia a la proteína de la leche (no es lo mismo que intolerancia a la lactosa), ninguna proteína de suero es para ti; consulta con tu médico.
@@ -53,11 +53,11 @@ Si tienes alergia a la proteína de la leche (no es lo mismo que intolerancia a 
 |---|---|---|
 | Whey concentrada | Proteína de suero con algo más de grasa, carbohidratos y lactosa | Quien tolera bien los lácteos |
 | Whey aislada | Proteína de suero más filtrada, con menos grasa y lactosa | Quien quiere menos lactosa, grasa o carbohidratos por porción |
-| Whey hidrolizada | Proteína de suero partida en fragmentos más pequeños | Quien busca una digestión más rápida o tolera mal la concentrada |
-| Caseína | La otra proteína de la leche, de digestión más lenta | Quien quiere proteína antes de dormir |
+| Whey hidrolizada | Proteína de suero partida en fragmentos más pequeños | Quien busca una proteína que se absorba más rápido; si parte de concentrado, puede llevar lactosa |
+| Caseína | La otra proteína de la leche, de digestión más lenta | Quien prefiere una proteína de digestión lenta |
 | Vegetal | Guisante, arroz, soya, cáñamo o mezclas | Veganos o quien no toma lácteos |
 
-Las diferencias exactas de proteína, lactosa y grasa por porción las explicamos con etiquetas reales en [proteína aislada, concentrada e hidrolizada](/aislada-o-concentrada-elige-tu-proteina/).
+Cómo se fabrica cada una y cómo leerlas en la etiqueta, con un ejemplo real, lo explicamos en [proteína aislada, concentrada e hidrolizada](/aislada-o-concentrada-elige-tu-proteina/).
 
 ![Comparación visual de diferentes tipos de proteína en polvo](https://images.pexels.com/photos/11501481/pexels-photo-11501481.jpeg?auto=compress&cs=tinysrgb&w=800)
 
@@ -86,6 +86,6 @@ La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteín
 - [Proteína de soya vs. proteína de suero](/proteina-de-soya-vs-proteina-de-suero/)
 - [Desayuno alto en proteína en 10 minutos](/desayuno-alto-en-proteina-en-10-minutos/)
 
-En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/), la [Isolate de Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/) y [Syntha-6 de BSN](https://miproteina.com.co/bsn/syntha-6/), con la tabla nutricional de cada producto en su ficha.
+En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/), la [Isolate de Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/) y [Syntha-6 de BSN](https://miproteina.com.co/bsn/syntha-6/). Los datos nutricionales están en la etiqueta del envase; si tienes dudas, escribe al WhatsApp de ventas: [301 511 1507](https://wa.me/573015111507).
 
 *Fuente: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultada el 13-dic-2026. Se quitaron de la versión anterior precios, porcentajes y estudios sin fuente verificable.*

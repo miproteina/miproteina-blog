@@ -1,5 +1,5 @@
 ---
-title: "Cómo leer la tabla nutricional de una proteína o un suplemento"
+title: "Cómo leer la tabla nutricional de tu proteína o suplemento"
 description: "Porción, cantidad por porción, % del valor diario, mezclas patentadas y leyendas obligatorias: cómo leer la etiqueta de un suplemento paso a paso."
 pubDate: 2027-02-08T05:00:00Z
 estado: aprobado
@@ -31,7 +31,7 @@ En los productos importados, esa información en español puede venir en una eti
 
 En los productos de Estados Unidos verás uno de dos recuadros:
 
-- **«Supplement Facts»:** es el de los productos registrados allá como suplemento dietario.
+- **«Supplement Facts»:** es el de los productos que se venden allá como suplemento dietario.
 - **«Nutrition Facts»:** es el de los alimentos. Si una proteína en polvo trae este recuadro, el fabricante la etiqueta en Estados Unidos como alimento.
 
 Las diferencias más útiles para leerlos, según la [guía de etiquetado de la agencia estadounidense de alimentos](https://www.fda.gov/food/dietary-supplements-guidance-documents-regulatory-information/dietary-supplement-labeling-guide-chapter-iv-nutrition-labeling):
@@ -84,9 +84,9 @@ Si quieres saber la cantidad exacta de un ingrediente, una mezcla patentada no t
 
 Por último, comprueba el registro sanitario, el lote y la fecha de vencimiento. Cómo hacerlo, en [cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/).
 
-## Ejemplo con una etiqueta de la tienda
+## Ejemplo con una etiqueta real
 
-Abre la [etiqueta oficial de Syntha-6 Vanilla Ice Cream de 5 lb, de BSN](https://www.gobsn.com/cdn/shop/files/SYNTHA-6_48sv_VanillaIceCream.jpg), la imagen que publica el fabricante, consultada el 20-dic-2026. Es la versión de Estados Unidos, en inglés, con el mismo código de barras que esa presentación en la [ficha de la tienda](https://miproteina.com.co/bsn/syntha-6/). Recorre los pasos sobre ella:
+Abre la [etiqueta oficial de Syntha-6 Vanilla Ice Cream de 5 lb, de BSN](https://www.gobsn.com/cdn/shop/files/SYNTHA-6_48sv_VanillaIceCream.jpg), la imagen que publica el fabricante, consultada el 20-dic-2026. Es la versión de Estados Unidos, en inglés. Syntha-6 también está en la [tienda](https://miproteina.com.co/bsn/syntha-6/), pero la ficha no muestra la etiqueta: los datos están en la etiqueta del envase y, si tienes dudas, puedes escribir al WhatsApp de ventas: [301 511 1507](https://wa.me/573015111507). Recorre los pasos sobre la etiqueta del fabricante:
 
 1. **El recuadro:** es «Nutrition Facts», el de los alimentos en Estados Unidos.
 2. **La porción:** justo debajo del título del recuadro dice «48 servings per container» y, en la línea siguiente, «Serving size 47g (About 1 Scoop)»: 48 servicios de 47 g, más o menos un scoop cada uno.
