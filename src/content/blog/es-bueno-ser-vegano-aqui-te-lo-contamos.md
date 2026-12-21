@@ -1,9 +1,9 @@
 ---
-title: "¿Es Bueno ser vegano? ¡Aquí te lo contamos!"
-description: "Muchos especialistas en nutrición reconocen que una alimentación vegana correcta es beneficioso para nuestro organismo. Solo existen riesgos"
+title: "¿Es bueno ser vegano? Lo que conviene saber"
+description: "Qué es una alimentación vegana, en qué se diferencia de la vegetariana, de dónde viene la palabra y qué tener en cuenta antes de adoptarla."
 pubDate: 2021-08-10
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2021/08/20.jpg"
 category: "Alimentos Saludables"
 tags:
@@ -15,21 +15,16 @@ author: "jhosmery"
 wpSlug: "es-bueno-ser-vegano-aqui-te-lo-contamos"
 wpId: 502
 ---
-<p style="text-align: center;"><em>Los veganos son cada vez mas y mas, ¿ Pero esta postura alimenticio es realmente buena?</em></p>
-<p>Aun se conoce poco sobre las consecuencias a largo plazo del veganismo y si tiene ventajas  sobre una dieta omnívora o vegetariana.</p>
-<p>Todavía no hay pruebas concluyente de que esta conducta alimenticia sea mejor para nuestra salud.</p>
-<h2>¿Quién se considera &#8220;vegano&#8221;?</h2>
-<p>La persona vegana o el ser vegano es aquel individuo que sigue un régimen dietético que se fundamenta o caracteriza por excluir todo alimento de origen animal, incluidos los productos que suponen de un proceso animal (miel, leche o huevos) de la lista que consumen a diario.</p>
+<p>Cada vez más personas siguen una alimentación vegana. ¿Es realmente buena?</p>
+<p>Aún se conoce poco sobre las consecuencias a largo plazo del veganismo y sobre si tiene ventajas frente a una dieta omnívora o vegetariana. Todavía no hay pruebas concluyentes de que esta forma de alimentarse sea mejor para la salud.</p>
+<h2>¿Quién se considera «vegano»?</h2>
+<p>Una persona vegana sigue una alimentación solo a base de plantas: excluye todos los alimentos de origen animal, incluidos sus derivados, como la leche, los huevos y la miel (<a href="https://medlineplus.gov/spanish/ency/article/002465.htm">MedlinePlus</a>).</p>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-742" src="https://cdn.miproteina.com.co/blog/2021/08/201.jpg" alt="Tazón de ensalada con garbanzos, tomates cherry, pepino, rábano y hojas verdes" width="1002" height="666" /></p>
-<h2>¿Vegetariano y Veganismo es lo mismo ?</h2>
-<p>Algunas personas suelen confundir el concepto  del veganismo con el vegetariano; este ultimo radica en el habito alimentario que se basa principalmente en frutas y verduras por preferencia pero acostumbran a no excluir abruptamente de sus comidas los productos o alimentos derivados del animal mientras que la persona vegana debe abstenerse de cual tipo de consumo que vengan de animales.</p>
-<h2>1ero de Noviembre día del Veganismo</h2>
-<p>Se tiene mas o menos claro el origen de esta práctica desyugada del <strong><em>vegetarianismo</em></strong><em>. </em>Nació aproximadamente en el año de 1944 por <strong>Donald Watson</strong>, que quiso enseñar un camino distinto de esta cultura alimentaria haciendo de su convicción un estilo de vida que derivo en la fundación de uno de los movimientos sociales mas importantes del siglo XXI en Gran Bretaña reconociendo el pacto de No violencia y No consumo de carnes de animales, esto fue establecido bajo estatutos y leyes impartidas por la <strong><em>Vegan Society.</em></strong></p>
-<p>Muchos especialistas en nutrición reconocen que llevar una alimentación vegana correcta es beneficioso para nuestro organismo. Solo existen riesgos al adoptar este habito si la dieta es descompensada y no nos preocupamos de mantener el aporte de nutrientes necesarios para que nuestro cuerpo no pueda prescindir por completo del consumo de carne o algunos productos de origen animal.</p>
-<h2>Ventajas de ser vegano</h2>
-<ul>
-<li>Aumento de consumos en cereales, legumbres y frutos secos.</li>
-</ul>
+<h2>¿Vegetarianismo y veganismo son lo mismo?</h2>
+<p>No. Una dieta vegetariana no incluye carne, aves ni mariscos, pero hay vegetarianos que sí comen lácteos y huevos (los lactoovovegetarianos). Una persona vegana, en cambio, excluye también los huevos, la leche y la miel (<a href="https://medlineplus.gov/spanish/ency/article/002465.htm">MedlinePlus</a>).</p>
+<h2>De dónde viene el veganismo</h2>
+<p>La palabra «vegano» la acuñó Donald Watson, que en noviembre de 1944 fundó la Vegan Society junto con otras cinco personas (<a href="https://www.vegansociety.com/about-us/history">The Vegan Society</a>).</p>
+<h2>Qué tener en cuenta</h2>
+<p>Al dejar los alimentos de origen animal, los cereales, las legumbres y los frutos secos ganan espacio en el plato. Aun así, una alimentación vegana necesita planificarse: quienes la siguen pueden tener dificultad para obtener suficiente vitamina B12, por ejemplo (<a href="https://medlineplus.gov/spanish/ency/article/002465.htm">MedlinePlus</a>). Si estás pensando en adoptarla, consulta con un nutricionista o un profesional de la salud.</p>
 <h2>Proteínas veganas</h2>
-<p>Una muy buena opción de complementar este tipo de vida alimenticia es el uso de <strong>suplementos a base de frijoles y cereales </strong>que puedes encontrar en Miproteina.</p>
-<p>Consumir este tipo de suplementos beneficiaria y nutrirá aun mas tu alimentación</p>
+<p>Una opción para complementar este tipo de alimentación son las <strong>proteínas en polvo de origen vegetal</strong>; revisa en la etiqueta que no lleven ingredientes de origen animal.</p>

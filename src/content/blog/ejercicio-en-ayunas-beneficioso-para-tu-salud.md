@@ -1,32 +1,23 @@
 ---
-title: "Ejercicio en ayunas ¡Beneficioso para tu salud!"
-description: "El ejercicio en ayunas: un método  eficaz si queremos adelgazar o qué alimentos es mejor incluir en la dieta para acelerar la quema de grasas."
+title: "Ejercicio en ayunas: qué dice la evidencia"
+description: "¿Entrenar en ayunas hace perder más grasa? Un estudio con dieta y el mismo ejercicio no halló diferencias. Qué tener en cuenta si entrenas sin comer."
 pubDate: 2021-03-22
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2021/03/ebeneficios-de-ejercicio-1.jpg"
 category: "Ayunos"
 tags:
   - "Deportes"
   - "Dietas"
   - "Ejercicio"
-  - "Suplementación"
 author: "jhosmery"
 wpSlug: "ejercicio-en-ayunas-beneficioso-para-tu-salud"
 wpId: 12
 ---
-<h2>Beneficios del ejercicio en ayunas</h2>
-<p>Hay mucha controversia en torno a las dietas y al ejercicio en ayunas.</p>
-<blockquote><p><span style="color: #800000;">Hoy en día sigue siendo un mito realizar actividades físicas en  ayunas, dado que existen personas que les molesta &#8220;pasarse las horas de la comida&#8221;.</span></p></blockquote>
-<h2>Pero, ¿Por qué ejercitarse en ayunas ayuda a perder grasa?</h2>
-<p>Muchas personas temen en entrenar en ayunas ya que lo relacionan con una perdida de energía que los llevara a desmayarse o, peor aun a una falta de alimentación balanceada.</p>
-<p>Sin embargo, varias teorías científicas afirman que no hay fuentes de energía si el estomago esta vacío, así que el organismo se ve en la necesidad de consumir la grasa existente y transformarla en combustible.</p>
-<p>El glucógeno que el cuerpo almacena es el que ayuda a la recuperación del organismo cuando las reservas de energía se han agotado.</p>
-<p>Para todos los atletas y deportista se vuelve un concepto importante al momento de sentirse vitales y enérgicos.</p>
-<p>Así que al momento de perder grasa en ayunas, los entrenamientos que inician con cardio y un manejo de peso adecuado te ayudaran a cumplir el objetivo.</p>
+<p>Hay mucha controversia en torno a las dietas y al ejercicio en ayunas. Muchas personas temen entrenar sin haber comido porque lo relacionan con una pérdida de energía que las podría llevar a desmayarse.</p>
+<h2>¿Entrenar en ayunas hace perder más grasa?</h2>
+<p>Un estudio comparó a 20 mujeres jóvenes que seguían una dieta con déficit calórico. Un grupo hizo una hora de cardio en ayunas y el otro la hizo después de comer, tres veces por semana durante cuatro semanas y con el mismo volumen de ejercicio. Los dos grupos perdieron peso y grasa, sin diferencias significativas entre ellos (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4242477/">Schoenfeld et al., 2014</a>). En ese estudio, entrenar en ayunas no dio ninguna ventaja frente a entrenar después de comer.</p>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-998" src="https://cdn.miproteina.com.co/blog/2021/03/miproteona-batido-3.jpg" alt="Mujer se mide la cintura con una cinta métrica" width="1694" height="1129" /></p>
-<h2><em>Entreno en ayunas pero no me siento bien</em> ¿Qué hacer?</h2>
-<p>Tu cuerpo expresa como se siente, y los retos extremos no son el camino. Entrenar en ayunas sin una previa preparación  física y mental puede perjudicar tu salud enormemente.</p>
-<p>Si el vomito, dolor de cabeza, malestar estomacal y debilidad son los síntomas que estas presentando detente; debes permitirte desarrollar condiciones físicas aptas.</p>
-<p>Ya cuando el cuerpo se acostumbre a tu nueva rutina física podrás asumir nuevos retos.</p>
-<p>Para que sea mas optima tu experiencia puedes consumir <strong><a href="https://miproteina.com.co/bsn/amino-x/">aminoácidos esenciales</a> </strong>que te ayudaran a la recuperación del cuerpo, mejoraran la síntesis de proteína en el cuerpo y evitaran el catabolismo muscular.</p>
+<h2>Entreno en ayunas pero no me siento bien: ¿qué hago?</h2>
+<p>Tu cuerpo expresa cómo se siente, y los retos extremos no son el camino.</p>
+<p>Si en ayunas tienes mareo, náuseas, vómito, dolor de cabeza o debilidad, detente y come antes de entrenar. Si tienes diabetes u otra condición de salud, consulta con un profesional antes de entrenar en ayunas.</p>

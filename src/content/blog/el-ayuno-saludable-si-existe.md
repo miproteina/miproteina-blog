@@ -1,52 +1,42 @@
 ---
-title: "¡El Ayuno saludable si existe!"
-description: "El ayuno es un método muy utilizado desde hace mucho, sin embargo eso no lo convierte en el mas eficaz ¡Hazlo saludable con Miproteina!"
+title: "Ayuno intermitente: tipos y precauciones"
+description: "Qué es el ayuno intermitente, los tipos más comunes y qué precauciones tener. Si tienes una condición de salud, consulta con un profesional."
 pubDate: 2021-11-06
 estado: publicado
-updatedDate: 2022-04-11
+updatedDate: 2026-12-20
 heroImage: "/blog/2021/11/article-ayuno-intermintente-beneficios-peligros-ayuda-mejoras-59f702ac6e107.jpeg"
 category: "Pérdida de grasa"
 tags:
-  - "abdomen"
   - "ayuno"
   - "Cuida tu salud"
   - "Dietas"
   - "fitness"
-  - "masa muscular"
-  - "reduccion de medidas"
 author: "jhosmery"
 wpSlug: "el-ayuno-saludable-si-existe"
 wpId: 549
 ---
-<blockquote>
-<p style="text-align: center;">El ayuno es un método muy utilizado desde hace mucho, sin embargo eso no lo convierte en el mas eficaz</p>
-</blockquote>
 <h2>¿Qué debemos saber?</h2>
-<p>Esta una estrategia dentro del cuidado físico, que ha sido respetado por sus efectos en el organismo, sobre todo si el objetivo es bajar de peso.</p>
-<p>Consiste en evitar o omitir el consumo de alimentos durante un determinado tiempo para acelerar la &#8220;perdida de grasa&#8221;.</p>
-<p>Sin embargo, al no realizar un ayuno de forma sana se afecta directamente la salud y la nutrición.</p>
-<p>Por ende se recomienda informarse con un especialista en el área.</p>
-<p>Además, es importante conocer que existe más de una forma de ayuno.</p>
+<p>El ayuno es una forma de organizar las comidas que mucha gente usa para bajar de peso. Consiste en no comer durante un tiempo determinado.</p>
+<p>Si no se hace de forma sana, puede afectar la salud y la nutrición; por eso conviene asesorarse con un profesional.</p>
+<p>Además, es importante saber que existe más de una forma de ayuno.</p>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-720" src="https://cdn.miproteina.com.co/blog/2021/11/121.jpg" alt="Plato blanco vacío rodeado de verduras crudas" width="1502" height="1044" /></p>
-<h2>Tipos de Ayuno</h2>
-<p>En internet te toparas con diferentes tipos, sin embargo dependiendo de tu condición de salud u objetivos que desees alcanzar, podrá variar la forma de ayuno.</p>
-<p>Existen ayunos intermitentes que constan de la omisión de alimentos durante cierta cantidad de horas, estos pueden permitir ingesta o no de líquidos mas allá de agua.</p>
-<p>Sin embargo te presentaremos los más comúnmente aplicados:</p>
+<h2>Tipos de ayuno</h2>
+<p>En internet te toparás con diferentes tipos; según tu condición de salud y los objetivos que tengas, puede variar la forma de ayuno.</p>
+<p>Los ayunos intermitentes consisten en no comer durante cierta cantidad de horas. Algunos permiten tomar líquidos distintos del agua y otros no.</p>
+<p>Estos son los más comunes:</p>
 <ul>
-<li>12hrs: tu ultimo alimento en la noche y al transcurrir 12 horas desayunar</li>
-<li>16hrs: Solo comerás durante una ventana de 8 horas y el ayuno será durante 16horas</li>
-<li>FMD: En vez de tener periodos sin alimentarte, tendrás 5 días ingiriendo pocos alimentos.</li>
+<li>12 horas: haces tu última comida en la noche y desayunas 12 horas después.</li>
+<li>16 horas: comes solo durante una ventana de 8 horas y ayunas las otras 16.</li>
 </ul>
 <h2>Consecuencias de un mal ayuno</h2>
-<p>Últimamente se ha vuelto una tendencia al acceso de cualquier persona, sin embargo los excesos de horas sin ingesta han revelado una serie de consecuencias en la salud.</p>
-<p>Cada vez son mas las personas que llegan a salas de hospitales con problemas de gastritis, desnutrición o perdida de masa muscular exagerada.</p>
-<p>Por eso <span style="color: #ff0000;"><em><strong><a style="color: #ff0000;" href="https://miproteina.com.co">Miproteina</a></strong></em></span> desea revelarte curiosidades <span style="color: #000000;">que</span> nadie te cuenta:</p>
+<p>El ayuno se ha vuelto una tendencia al alcance de cualquier persona, pero pasar demasiadas horas sin comer puede traer consecuencias para la salud.</p>
+<p>Algunas cosas que conviene saber:</p>
 <ul>
-<li>El ayuno intermitente NO es una dieta</li>
-<li>No sustituye ni predomina por encima de otras estrategias de perdida de peso.</li>
-<li>Si se lleva de forma adecuada, no se debería perder masa muscular en ningún momento.</li>
-<li>Saltarse una hora durante el ayuno no es el fin del mundo</li>
-<li>Entrenar en ayuno es bueno siempre y cuando lo toleres</li>
-<li>Omitir la hidratación es perjudicial para tu salud, continua tomando bebidas sin calorías</li>
+<li>El ayuno intermitente no es una dieta.</li>
+<li>No sustituye ni está por encima de otras estrategias para perder peso.</li>
+<li>Saltarse una hora durante el ayuno no es el fin del mundo.</li>
+<li>Si entrenas en ayunas y te mareas o te sientes débil, come antes de entrenar.</li>
+<li>No dejes de hidratarte: sigue tomando bebidas sin calorías.</li>
 </ul>
+<p>Si tienes diabetes u otra condición de salud, estás en embarazo o lactancia o tomas medicamentos, consulta con un profesional antes de hacer ayuno.</p>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-719" src="https://cdn.miproteina.com.co/blog/2021/11/12.jpg" alt="Mujer sonriente sostiene una botella de jugo verde en una mesa con frutas y plantas" width="1000" height="667" /></p>
