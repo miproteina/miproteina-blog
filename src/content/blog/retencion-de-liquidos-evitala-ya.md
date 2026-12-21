@@ -2,7 +2,7 @@
 title: "Retención de líquidos ¡Evítala ya!"
 description: "No es un secreto que la retención de líquidos afecta a muchas personas, sobre todo en el mundo del fitness , ¿Pero, como podemos evitarla?"
 pubDate: 2022-01-31
-estado: publicado
+estado: retirado
 updatedDate: 2022-04-11
 heroImage: "/blog/2022/01/5f32d18d55428414a0059511.jpg"
 category: "Actividad Física"

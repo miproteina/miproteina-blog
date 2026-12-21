@@ -2,7 +2,7 @@
 title: "Regalos para el Día del Padre: Guía de Suplementos Deportivos que lo Impresionarán"
 description: "Regala salud y bienestar el día del Padre, ¡Con nuestra guía de recomendaciones para regalos saludables, obsequia algo que amará"
 pubDate: 2023-06-15
-estado: publicado
+estado: retirado
 updatedDate: 2023-06-15
 heroImage: "/blog/2023/06/Proyecto-nuevo-22.jpg"
 category: "Salud"
