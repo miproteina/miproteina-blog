@@ -5,7 +5,7 @@ pubDate: 2021-05-28
 estado: publicado
 updatedDate: 2026-12-20
 heroImage: "/blog/2021/05/34.jpg"
-category: "Anticatabolizante"
+category: "Aminoácidos"
 tags:
   - "fitness"
   - "Suplementación"

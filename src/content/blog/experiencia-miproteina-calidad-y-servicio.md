@@ -5,7 +5,7 @@ pubDate: 2024-06-04
 estado: publicado
 updatedDate: 2026-12-20
 heroImage: "/blog/2024/05/mauricio-miproteina.jpg"
-category: "Premios exclusivos"
+category: "Tienda de suplementos"
 tags:
   - "Proteinas"
   - "Suplementación"
