@@ -14,7 +14,7 @@ wpSlug: "el-caso-de-exito-de-optimum-nutrition-on-lider-mundial-en-suplementos-n
 wpId: 1127
 ---
 
-**Optimum Nutrition (ON) es una marca de Estados Unidos:** en la etiqueta de su creatina micronizada para Estados Unidos figura como fabricante Optimum Nutrition, Inc., con dirección en Downers Grove, Illinois ([etiqueta en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/270345.pdf)). Según su web oficial, la fundaron en 1986 los hermanos Tony y Mike Costello, y más tarde la compró la empresa Glanbia, a la que pertenece hoy ([Optimum Nutrition, «About us»](https://www.optimumnutrition.com/en-us/pages/about-us)).
+**Optimum Nutrition (ON) es una marca de Estados Unidos:** en la etiqueta de uno de sus productos para Estados Unidos, un multivitamínico, figura como fabricante Optimum Nutrition, Inc., con dirección en Downers Grove, Illinois ([etiqueta en la base DSLD](https://api.ods.od.nih.gov/dsld/s3/pdf/291595.pdf)). Según su web oficial, la fundaron en 1986 los hermanos Tony y Mike Costello, y más tarde la compró la empresa Glanbia, a la que pertenece hoy ([Optimum Nutrition, «About us»](https://www.optimumnutrition.com/en-us/pages/about-us)).
 
 ## Optimum Nutrition en datos
 
@@ -49,4 +49,4 @@ La marca tiene una página de verificación, [onauthentic.com](https://onauthent
 
 Si quieres comparar tipos de proteína, lee [proteína aislada, concentrada e hidrolizada: diferencias en la etiqueta](/aislada-o-concentrada-elige-tu-proteina/).
 
-*Fuentes: Optimum Nutrition, página «About us» (optimumnutrition.com), consultada el 13-dic-2026 y el 20-dic-2026. Etiqueta de Optimum Nutrition Micronized Creatine Powder, Dietary Supplement Label Database (DSLD), ID 270345, consultada el 20-dic-2026. Se quitaron de la versión anterior los superlativos («líder mundial», «los más altos estándares») porque no tenían fuente.*
+*Fuentes: Optimum Nutrition, página «About us» (optimumnutrition.com), consultada el 13-dic-2026 y el 20-dic-2026. Etiqueta de un multivitamínico de Optimum Nutrition, Dietary Supplement Label Database (DSLD), ID 291595, consultada el 20-dic-2026. Se quitaron de la versión anterior los superlativos («líder mundial», «los más altos estándares») porque no tenían fuente.*
