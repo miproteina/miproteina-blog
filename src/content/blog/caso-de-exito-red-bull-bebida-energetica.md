@@ -4,7 +4,8 @@ description: "Cómo Red Bull se volvió un caso de éxito de marketing deportivo
 pubDate: 2024-02-01
 estado: publicado
 updatedDate: 2026-12-20
-heroImage: "/blog/2023/10/ktm-renueva-motogp-2026-red-bull-abandona-tech-3-202174453-1610609768_1.jpg"
+heroImage: "/blog/2021/08/18-scaled.jpg"
+heroAlt: "Granos de café tostado"
 category: "Productos originales"
 tags:
   - "bebida energetica"
