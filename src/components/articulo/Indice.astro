@@ -14,7 +14,7 @@ const h2 = encabezados.filter((h) => h.depth === 2 && h.slug && h.text.trim());
 {h2.length > 0 && (
   <nav class="indice" aria-label="Índice del artículo">
     <details>
-      <summary>En este artículo <span>({h2.length} secciones)</span></summary>
+      <summary>En este artículo <span>({h2.length} {h2.length === 1 ? 'sección' : 'secciones'})</span></summary>
       <ol>
         {h2.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
       </ol>
