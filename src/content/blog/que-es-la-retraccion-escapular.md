@@ -1,50 +1,28 @@
 ---
-title: "¿Qué es la Retracción Escapular?"
-description: "Una mala postura puede traducirse en una lesión, por eso te contamos todo acerca de retracción escapular. ¡Te lo contamos todo!"
+title: "¿Qué es la retracción escapular?"
+description: "Una mala postura en los ejercicios puede aumentar el riesgo de lesión. Qué es la retracción escapular y en qué ejercicios se usa."
 pubDate: 2022-02-16
 estado: publicado
-updatedDate: 2022-04-11
+updatedDate: 2026-12-20
 heroImage: "/blog/2022/02/maxresdefault.jpg"
 category: "Actividad Física"
 tags:
-  - "accidente deportivo"
-  - "Cuida tu salud"
   - "culturismo"
-  - "Daño muscular"
   - "Deportes"
   - "Ejercicio"
   - "lesiones musculares"
-  - "tonificar el cuerpo"
 author: "jhosmery"
 wpSlug: "que-es-la-retraccion-escapular"
 wpId: 640
 ---
-<blockquote><p>Una mala postura puede traducirse en una lesión, por eso te contamos todo acerca de retracción escapular.</p></blockquote>
-<h2>Mejora tu posición con la Retracción Escapular</h2>
-<p>La retracción escapular es el momento en donde tratamos de juntar las escapulas situándolas lo más cerca posible de la columna, o sea unir las escápulas hacia atrás.</p>
+<p>Una mala postura en los ejercicios puede aumentar el riesgo de lesión. Te contamos qué es la retracción escapular y en qué ejercicios se usa.</p>
+<h2>En qué consiste la retracción escapular</h2>
+<p>La retracción escapular es el movimiento con el que tratamos de juntar las escápulas, situándolas lo más cerca posible de la columna; es decir, llevar las escápulas hacia atrás.</p>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-694" src="https://cdn.miproteina.com.co/blog/2022/02/5.jpg" alt="Espalda de un hombre con las escápulas juntas y los puños apoyados en la zona lumbar" width="1024" height="768" /></p>
-<p>Mejorar esta técnica servirá al momento de ejecutar ciertos ejercicios  que involucren directamente el pecho, espalda, brazos y omoplatos.</p>
-<p>Ideal para aquellos que inician en el mundo fitness y necesitan realizar los movimientos de forma correcta, así evitan desgastes y futuras lesiones.</p>
+<p>Dominar esta técnica sirve al ejecutar ejercicios que involucran directamente el pecho, la espalda, los brazos y los omoplatos.</p>
+<p>Es especialmente útil para quienes empiezan en el mundo fitness y están aprendiendo a hacer los movimientos de forma correcta.</p>
 <h3>Tipos de retracción escapular</h3>
-<p>De la retracción escapular podemos definir varios desplazamientos que según el tipo de ejercicio y el objetivo que necesitamos podemos usar una u otra.</p>
-<p>Los diferentes tipos de movimiento son los siguientes:</p>
-<ul>
-<li><strong>Retracción Alta</strong>:<br />
-La retracción alta se define en que nuestro objetivo es unir las escápulas en la parte alta, esta retracción podemos emplearla en movimientos como contracciones de hombro, press inclinados, etc.</li>
-</ul>
-<p>Produce una<em> activación mayor de las fibras superiores del trapecio</em>, en la musculatura del cuello y romboides menores,  aumentando la curvatura lordótica natural del cuello, produciendo contracturas y descompensaciones musculares que nos llevaran a ciertos tipos de dolores en esa zona.</p>
-<ul>
-<li><strong>Retracción Media</strong>:<br />
-La retracción media suele ser usada en desplazamientos en el plano frontal, tales como: press de banca, aperturas, remos, cruces de poleas, entre otros.</li>
-</ul>
-<p>Nos da una <em>mayor estabilidad en el hombro</em> y nos admite concentrar el movimiento en los músculos agonistas y mantener una mejor tensión. Igualmente esto nos ayuda a mantener una postura más firme.</p>
-<p>Son producidas por el encogimiento del músculo del trapecio con sus fibras horizontales y por los músculos romboides especialmente.</p>
-<ul>
-<li><strong>Retracción Baja</strong>:<br />
-Se utiliza para conservar el pecho elevado y la espalda firme para ayudar a <em>mantener la curvatura natural en la columna vertebral</em>  ayudando a prevenir las lesiones y transferir mucho mejor la fuerza que estemos aplicando.</li>
-</ul>
-<p>Es producida por los músculos del trapecio, las fibras inferiores descendentes y por el romboide.</p>
-<h2>Productos que mejoran la retracción</h2>
-<p>Aunque ya se ha hablado de todas las mejoras de la postura, firmeza y fuerza muscular que se desarrollaran es importante consumir productos que complementen.</p>
-<p>Por ejemplo el Colágeno tipo II es excelente para con las articulaciones y huesos, por tanto beneficiara atletas y culturistas en mantener una calidad ósea sana; apta para tales movimientos.</p>
-<p>También la proteína hipercalórica te colabora en desarrollo de masa muscular, generando progresivamente volumen.</p>
+<p>Según el ejercicio y el objetivo, se usa un tipo u otro de retracción:</p>
+<p><strong>Retracción alta.</strong> El objetivo es juntar las escápulas en la parte alta. Se emplea en movimientos como los encogimientos de hombros o el press inclinado. Produce una <em>mayor activación de las fibras superiores del trapecio</em> y de la musculatura del cuello, lo que puede cargar más el cuello si se hace en exceso.</p>
+<p><strong>Retracción media.</strong> Se usa en ejercicios de empuje y tirón horizontal, como press de banca, aperturas, remos y cruces de polea. Da una <em>mayor estabilidad en el hombro</em> y nos permite concentrar el movimiento en los músculos agonistas y mantener una mejor tensión. También ayuda a mantener una postura más firme. La producen sobre todo las fibras medias (horizontales) del trapecio y los romboides.</p>
+<p><strong>Retracción baja.</strong> Se utiliza para mantener el pecho elevado y la espalda firme, conservar la <em>curvatura natural de la columna vertebral</em> y transferir mejor la fuerza que estemos aplicando. En ella participan las fibras inferiores del trapecio y los romboides.</p>

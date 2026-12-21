@@ -1,5 +1,5 @@
 ---
-title: "Pre-entreno: qué es, qué contiene y si se puede tomar todos los días"
+title: "Pre-entreno: qué es, qué lleva y si se puede tomar a diario"
 description: "Qué es un pre-entreno, qué ingredientes lleva, cuánta cafeína se considera segura según la autoridad europea y quién no debería tomarlo."
 pubDate: 2021-04-10
 estado: publicado
@@ -70,7 +70,7 @@ No es malo en sí, pero no es para todo el mundo. Los efectos no deseados más f
 3. **Tamaño de la porción.** A veces una porción son dos medidas. Revisa cuántas medidas trae y cuántas porciones tiene el envase.
 4. **Advertencias.** Las del propio fabricante (embarazo, menores, combinación con otros estimulantes).
 
-Guárdalo cerrado y en un lugar fresco y seco: los pre-entrenos se compactan con la humedad. Más en [producto empastado: todo lo que deberías saber](/producto-empastado-todo-lo-que-deberias-saber/).
+Guárdalo cerrado y en un lugar fresco y seco: los pre-entrenos se compactan con la humedad. Más en [suplemento empastado: por qué se compacta y qué hacer](/producto-empastado-todo-lo-que-deberias-saber/).
 
 ## Errores comunes
 
@@ -79,4 +79,4 @@ Guárdalo cerrado y en un lugar fresco y seco: los pre-entrenos se compactan con
 - Tomarlo en la tarde o la noche y luego no poder dormir.
 - Usarlo para compensar que duermes poco.
 
-*Fuentes: Autoridad Europea de Seguridad Alimentaria (EFSA), página temática sobre la cafeína y su opinión científica de 2015 (EFSA Journal 2015;13(5):4102). Food and Drug Administration, Dietary Supplement Labeling Guide, cap. IV. Etiqueta de un pre-entreno, Dietary Supplement Label Database (DSLD), ID 31679, consultada el 20-dic-2026. Consultadas el 13-dic-2026.*
+*Fuentes: Autoridad Europea de Seguridad Alimentaria (EFSA), página temática sobre la cafeína y su opinión científica de 2015 (EFSA Journal 2015;13(5):4102). Food and Drug Administration, Dietary Supplement Labeling Guide, cap. IV. Etiqueta de un pre-entreno, Dietary Supplement Label Database (DSLD), ID 31679, consultada el 20-dic-2026. Las demás fuentes, consultadas el 13-dic-2026.*

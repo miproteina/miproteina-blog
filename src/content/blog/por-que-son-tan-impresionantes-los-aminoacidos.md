@@ -1,9 +1,9 @@
 ---
-title: "Aminoácidos ¿Por qué son tan impresionantes?"
-description: "aminoácidos juegan un papel muy importante en nuestro día a día, estos se encuentran en casi todo lo que comemos, ¿por qué serán importantes?"
+title: "Aminoácidos: datos básicos que conviene saber"
+description: "Los aminoácidos forman las proteínas de lo que comes. Qué son los BCAA, en qué presentaciones vienen y si necesitas un suplemento."
 pubDate: 2021-04-14
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2021/04/la-importancia-de-los-aminoacidos-1.jpg"
 category: "Aminoácidos"
 tags:
@@ -16,19 +16,12 @@ author: "jose"
 wpSlug: "por-que-son-tan-impresionantes-los-aminoacidos"
 wpId: 200
 ---
-<hr />
-<p><span style="font-weight: 400;"><strong>Los aminoácidos</strong> juegan un papel muy importante en nuestro día a día, estos se encuentran en casi todo lo que comemos, pero ¿por qué son tan importantes?,  lo que nos lleva a lo siguiente: cuando terminamos de entrenar lo primero que hacemos es comer, ¿es cierto o no? </span><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1148" src="https://cdn.miproteina.com.co/blog/2021/04/aminoacidos-y-la-vida-fit-1.jpg" alt="Banner de Miproteina con un hombre musculoso y alimentos de fondo" width="1203" height="445" /></p>
-<hr />
-<h2>Datos que no sabias de los aminoácidos</h2>
+<p><strong>Los aminoácidos</strong> son las unidades que forman las proteínas, y por eso están en todos los alimentos que aportan proteína. Pero ¿qué conviene saber de ellos?</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1148" src="https://cdn.miproteina.com.co/blog/2021/04/aminoacidos-y-la-vida-fit-1.jpg" alt="Banner de Miproteina con un hombre musculoso y alimentos de fondo" width="1203" height="445" /></p>
+<h2>Datos sobre los aminoácidos</h2>
 <ul>
-<li><span style="font-weight: 400;">Las proteínas que ingerimos están llenas de aminoácidos</span></li>
-<li><span style="font-weight: 400;">Los Bcaa (Aminoácidos de cadena ramificada)  son esos bloques que permiten que el cuerpo las adhiera y la sintetice</span></li>
-<li>Debe ser consumido durante la actividad física</li>
-<li>Puede ser consumido por personas que no necesariamente entrenen</li>
-<li>Aporta beneficios para una nutrición ideal</li>
-<li>Pueden venir en diferentes presentaciones; Capsulas/Polvo</li>
-<li>Su consistencia no es densa, así que su consumo es mucho mas fácil</li>
-<li>Se presentan en diferentes presentaciones; dependiendo del consumo que tengas</li>
+<li>Las proteínas que comemos están formadas por aminoácidos.</li>
+<li>Los BCAA (aminoácidos de cadena ramificada) son tres de los aminoácidos esenciales: leucina, isoleucina y valina (<a href="https://doi.org/10.1186/s12970-017-0177-8">Jäger et al., 2017</a>).</li>
+<li>Los suplementos de aminoácidos vienen en cápsulas o en polvo.</li>
 </ul>
-<p>Es importante mencionar que los aminoácidos siempre deben estar presentes en tu suplementación; mas aun cuando realizas ejercicios de alto rendimiento.</p>
-<p>Este plus te brindara un estado optimo de tu recuperación para que siempre vayas por mas.</p>
+<p>Los aminoácidos ya están en la proteína de los alimentos y en la proteína en polvo; un suplemento de aminoácidos es opcional. Si lo usas, sigue el modo de uso de la etiqueta.</p>

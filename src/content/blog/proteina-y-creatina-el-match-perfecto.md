@@ -32,7 +32,7 @@ wpId: 1517
 
 ## ¿Qué hace la proteína?
 
-La proteína aporta los aminoácidos con los que el cuerpo construye y repara sus tejidos, entre ellos el músculo. Lo más importante es la cantidad total del día; la Sociedad Internacional de Nutrición Deportiva considera que el momento exacto de tomarla es sobre todo cuestión de tolerancia y preferencia de cada persona ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)).
+La proteína aporta los aminoácidos con los que el cuerpo construye y repara sus tejidos, entre ellos el músculo. Lo más importante es la cantidad total del día; la Sociedad Internacional de Nutrición Deportiva considera que el momento exacto de tomarla es probablemente cuestión de tolerancia de cada persona ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)).
 
 <img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1521" src="https://cdn.miproteina.com.co/blog/2024/05/Miproteina-matccreatina-3.jpg" alt="Envase blanco sin etiqueta junto a una mancuerna rosada y un poco de polvo" width="1500" height="1000" />
 
@@ -69,6 +69,6 @@ Si tienes una condición de salud, tomas medicamentos o estás en embarazo, cons
 - [Cuándo tomar la proteína whey](/proteina-whey-cuando-tomarla/)
 - [Cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/)
 
-En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/) y [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/), con la etiqueta en su ficha.
+En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/) y [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/). Los datos de cada producto están en la etiqueta del envase; si quieres conocerlos antes de comprar, escríbenos al [WhatsApp de ventas 301 511 1507](https://wa.me/573015111507).
 
 *Fuentes: Kreider RB et al. ISSN position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18. Jäger R et al. ISSN Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultadas el 13-dic-2026. Se quitaron de la versión anterior afirmaciones sin fuente sobre fatiga y degradación muscular, y enlaces a productos que no correspondían al texto.*

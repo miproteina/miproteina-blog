@@ -1,6 +1,6 @@
 ---
 title: "Proteína whey: cuándo y cómo tomarla"
-description: "Cuándo tomar la proteína whey: antes o después de entrenar, en el desayuno o en la tarde. Lo que más cuenta es la proteína total del día y repartirla cada 3 a 4 horas."
+description: "Cuándo tomar la whey: antes o después de entrenar, en el desayuno o en la tarde. Lo que más cuenta es la proteína del día, repartida cada 3 a 4 horas."
 pubDate: 2026-05-26T00:00:00Z
 estado: publicado
 updatedDate: 2026-12-20
@@ -24,7 +24,7 @@ productos:
 wpSlug: "proteina-whey-cuando-tomarla"
 ---
 
-**Puedes tomar la proteína whey antes o después de entrenar, o en cualquier otro momento del día: lo que más cuenta es la proteína total que comes en el día.** La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio dice que el mejor momento para tomarla es probablemente una cuestión de tolerancia de cada persona, porque se han visto beneficios tanto antes como después de entrenar, y que el efecto del entrenamiento dura al menos 24 horas, aunque va bajando con el paso de las horas ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Para la mayoría, lo práctico es tomarla cerca del entrenamiento o en la comida en la que menos proteína comes.
+**Puedes tomar la proteína whey antes o después de entrenar, o en cualquier otro momento del día: lo que más cuenta es la proteína total que comes en el día.** La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteína y ejercicio dice que el momento de tomarla es probablemente una cuestión de tolerancia de cada persona, porque se han visto beneficios tanto antes como después de entrenar, y que el efecto del entrenamiento dura al menos 24 horas, aunque va bajando con el paso de las horas ([Jäger et al., 2017](https://doi.org/10.1186/s12970-017-0177-8)). Una opción práctica es tomarla cerca del entrenamiento o en la comida en la que menos proteína comes.
 
 ![Infografía whey protein: momentos del día para tomarla](/blog/infographics/whey-cuando-tomarla-guia.svg)
 
@@ -34,11 +34,11 @@ wpSlug: "proteina-whey-cuando-tomarla"
 |---|---|
 | ¿Cada cuánto? | Repartida de forma pareja, cada 3 a 4 horas |
 | ¿Antes o después de entrenar? | Probablemente cuestión de tolerancia; hay beneficios en los dos casos |
-| ¿Y antes de dormir? | 30 a 40 g de caseína unos 30 minutos antes de dormir aumentaron la síntesis de proteína durante la noche en los estudios revisados |
+| ¿Y antes de dormir? | Tomar caseína antes de dormir aumentó la síntesis de proteína durante la noche en los estudios revisados |
 
 La posición también expresa la proteína del día y la de cada toma como rangos que se calculan según el peso corporal. Cuánta te corresponde a ti depende de tu peso, tu entrenamiento y tu salud: defínelo con un nutricionista o un profesional de la salud.
 
-## ¿Cuál es el mejor momento para tomar whey?
+## ¿En qué momento del día tomar whey?
 
 ### Después de entrenar
 
@@ -82,7 +82,7 @@ Si tienes una condición de salud, consulta con un profesional antes de usar pro
 - **Usarla para reemplazar comidas** todos los días. Es un complemento.
 - **Sumar porciones sin contar la proteína de la comida.**
 - **Elegir sin leer la etiqueta.** Compara la proteína por porción, no solo el peso del envase.
-- **Seguir con una whey que te cae mal.** Si te da gases o hinchazón, puede ser la lactosa; lee [proteína aislada, concentrada e hidrolizada](/aislada-o-concentrada-elige-tu-proteina/).
+- **Seguir con una whey que te cae mal.** Si te da gases o hinchazón, puede ser la lactosa; lee [proteína aislada y concentrada: diferencias en la etiqueta](/aislada-o-concentrada-elige-tu-proteina/).
 
 ## Sigue leyendo
 
@@ -90,6 +90,6 @@ Si tienes una condición de salud, consulta con un profesional antes de usar pro
 - [Proteína y creatina: ¿se pueden tomar juntas?](/proteina-y-creatina-el-match-perfecto/)
 - [Qué son los macronutrientes y qué función cumplen](/que-funcion-cumplen-los-macronutrientes/)
 
-En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/), la [Isolate de Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/) y la [Sascha Isolate](https://miproteina.com.co/sascha-fitness/sascha-isolate/), con la tabla nutricional en su ficha.
+En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/), la [Isolate de Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/) y la [Sascha Isolate](https://miproteina.com.co/sascha-fitness/sascha-isolate/). Los datos nutricionales están en la etiqueta del envase; si quieres conocerlos antes de comprar, escríbenos al [WhatsApp de ventas 301 511 1507](https://wa.me/573015111507).
 
 *Fuente: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultada el 13-dic-2026. Se quitaron de la versión anterior cifras sin fuente (porcentajes, tablas de ejemplo con gramos por alimento) y citas a estudios que no se pudieron verificar en el detalle que se les atribuía.*

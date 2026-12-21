@@ -1,9 +1,9 @@
 ---
-title: "Miproteina ¡Conoce nuestra historia!"
-description: "Cómo nació Miproteina: de un proyecto universitario en Armenia a una tienda multimarca de suplementos en línea y con tiendas físicas. Te contamos la historia."
+title: "Miproteina: conoce nuestra historia"
+description: "Cómo nació Miproteina: de un proyecto universitario en Armenia a una tienda multimarca de suplementos en línea y con tiendas físicas."
 pubDate: 2022-12-07
 estado: publicado
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
 heroImage: "/blog/2022/12/Proyecto-nuevo-31.jpg"
 category: "Suplementos"
 tags:
@@ -16,48 +16,43 @@ author: "jhosmery"
 wpSlug: "miproteina-conoce-nuestra-historia"
 wpId: 940
 ---
-<blockquote>
-<p style="text-align: center;">Miproteina es una tienda multimarca de suplementos</p>
-<p style="text-align: center;">pero ¿cómo empezó? Te contamos nuestra historia.</p>
-</blockquote>
+<p>Miproteina es una tienda multimarca de suplementos, pero ¿cómo empezó? Te contamos nuestra historia.</p>
 <h2>El universitario</h2>
-<p>Mauricio Suarez, mejor conocido como <strong><a href="https://www.instagram.com/mauricio_suarez_vega/">Mauro Vega</a></strong> la mente maestra de Miproteina, nos cuenta cómo empezó todo, tras haber vivido un tiempo en España como estudiante universitario, donde la decisión de involucrarse en la vida fitness era una prioridad.</p>
-<p>Desde su estancia en Valencia-España, visitó gimnasios y lugares de comercialización de suplementos, ampliando su mente en el manejo del mercado fitness.</p>
-<p>Una de sus influencias principales Nutritienda, una tienda en línea que conoció en España y que cumplía su funcionalidad a totalidad, lo que impulso el deseo de tener un espacio online para el comercio de productos saludables.</p>
-<p><img loading="lazy" decoding="async" class="size-full wp-image-974 alignleft" src="https://cdn.miproteina.com.co/blog/2022/12/WhatsApp-Image-2022-12-01-at-2.58.50-PM.jpeg" alt="foto2" width="576" height="1024" /></p>
-<p>&nbsp;</p>
+<p>Mauricio Suarez, mejor conocido como <strong><a href="https://www.instagram.com/mauricio_suarez_vega/">Mauro Vega</a></strong>, fundador de Miproteina, nos cuenta cómo empezó todo, tras haber vivido un tiempo en España como estudiante universitario, donde involucrarse en la vida fitness era una prioridad para él.</p>
+<p>Durante su estancia en Valencia (España), visitó gimnasios y lugares de venta de suplementos, y fue conociendo cómo funcionaba el mercado fitness.</p>
+<p>Una de sus influencias principales fue Nutritienda, una tienda en línea que conoció en España y que cumplía bien su función, lo que impulsó el deseo de tener un espacio en línea para vender productos saludables.</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-974 alignleft" src="https://cdn.miproteina.com.co/blog/2022/12/WhatsApp-Image-2022-12-01-at-2.58.50-PM.jpeg" alt="Hombre sentado junto a un escritorio señala un monitor con código de programación" width="576" height="1024" /></p>
 <h2>Regreso a Colombia</h2>
-<p>Posterior a su regreso a Colombia, específicamente a Armenia- Quindío en la Universidad, Mauricio se encuentra con el reto de presentar una idea para la creación de una empresa, por asignación de una materia; el mejor momento para el sueño de su vida.</p>
-<p>Para este momento Mauricio continuaba con su intensión de tener una vida saludable por lo que su búsqueda de suplementos y asesoría era bastante escasa, otra señal que su deseo de una comercializadora de productos fitness era una necesidad y respuesta para muchos.</p>
-<p>Así es como, darle vida al proyecto  debía ser medido cautelosamente, pasando por una serie de propuestas de nombres, funcionalidad, modalidad de venta y mucho mas.</p>
+<p>De regreso en Colombia, ya en la universidad en Armenia (Quindío), Mauricio tuvo el reto de presentar una idea para crear una empresa como trabajo de una materia: la oportunidad para el proyecto que soñaba.</p>
+<p>En ese momento Mauricio seguía con su intención de llevar una vida saludable, y la oferta de suplementos y asesoría que encontraba era escasa: otra señal de que una comercializadora de productos fitness respondía a una necesidad de muchos.</p>
+<p>Por eso, darle vida al proyecto debía pensarse con cuidado, y pasó por una serie de propuestas de nombres, funcionamiento, modalidad de venta y mucho más.</p>
 <h2>Amigos para toda la vida</h2>
-<p>Muchos amigos y conocidos participaron en el proceso creativo de Miproteina, sin embargo uno de los que se involucro inicialmente con la construcción del eCommerce fue <strong><a href="https://www.instagram.com/faustoastaiza/">Fausto</a></strong> quien se dio a la tarea de construir la base de lo que se conocería como <strong><a href="https://miproteina.com.co">Miproteina.com.co</a></strong>, ya que poseía conocimientos en programación; sin embargo el proyecto no avanzo juntos, por lo que Mauricio decidió proponerse con Magento aprender el arte de la programación, que para ese momento en la plataforma estaba en php.</p>
-<p>La amistad de Mauricio y Fausto continua al día de hoy, por lo que los recuerdos del proceso creativo y su participación juntos es una memoria única sobre los inicios de Miproteina. Puedes consultarlo en el <strong><a href="https://www.instagram.com/p/Cj868EAI2xV/">Live a través de Instagram</a></strong> donde se revivieron momentos especiales de enseñanzas para nuevos emprendedores en el nicho fitness en Colombia.</p>
-<p>Muchas más personas participaron en el proceso de la construcción de marca, que más adelante se hicieron su propio camino al mundo fitness, y que hoy en día se han convertido en aliados y proveedores sólidos de Miproteina.</p>
+<p>Muchos amigos y conocidos participaron en el proceso creativo de Miproteina. Uno de los que se involucró al principio en la construcción del e-commerce fue <strong><a href="https://www.instagram.com/faustoastaiza/">Fausto</a></strong>, quien se dio a la tarea de construir la base de lo que se conocería como <strong><a href="https://miproteina.com.co">Miproteina.com.co</a></strong>, ya que tenía conocimientos de programación. Sin embargo, no siguieron juntos en el proyecto, y Mauricio se propuso aprender a programar con Magento, una plataforma escrita en PHP.</p>
+<p>La amistad de Mauricio y Fausto continúa hoy, y los recuerdos de ese proceso creativo son una memoria única de los inicios de Miproteina. Puedes verlos en el <strong><a href="https://www.instagram.com/p/Cj868EAI2xV/">live de Instagram</a></strong> en el que revivieron esos momentos y compartieron enseñanzas para nuevos emprendedores del nicho fitness en Colombia.</p>
+<p>Muchas más personas participaron en la construcción de la marca; más adelante hicieron su propio camino en el mundo fitness, y hoy varias se han convertido en aliados y proveedores de Miproteina.</p>
 <h2>Desarrollador Miproteina</h2>
-<p>Nunca un proyecto universitario se había vuelto tan personal, por este motivo surge la iniciativa propia de programar .</p>
-<p>La meta era crear un  eCommerce único, ya que WordPress y otras plataformas para ese momento no llenaban las expectativas que Mauricio aspiraba.</p>
-<p>Sin embargo, gracias a las bases de magento, se logro mucho de lo se conoce como Miproteina, hasta que Mauricio consiguió programar la tienda en línea que hoy conoces.</p>
-<h2>La era dorada Miproteina</h2>
-<p>Con los inicios del eCommerce, no tardo mucho en llegar la tienda física en la ciudad de armenia, donde no estaba en un punto estratégicamente seleccionado, pero cumplía su función; brindar seguridad y confort a los nuevos  clientes, un espacio mas allá de una pagina web, donde las personas se sintieran acompañadas en su proceso fitness.</p>
-<p>Por primera vez, el acompañamiento era fundamental para sentir que el la meta fitness podía ser lograda con orientación de calidad.</p>
-<p><img loading="lazy" decoding="async" class="aligncenter wp-image-970" src="https://cdn.miproteina.com.co/blog/2022/12/foto1.jpg" alt="tienda-armenia-miproteina" width="1019" height="680" /></p>
-<h3>No te confies..</h3>
-<p>Miproteina crecía y marcaba un nuevo concepto de comercialización de <strong>s<a href="https://miproteina.com.co">uplementacion deportiva en Colombia</a></strong>, pero a veces ser único y especial, hace que te confies demás.</p>
-<p>Y ese fue uno de los errores principales, creer que el barco podian andar, solo por hecho de que hasta ahora todo había salido bien.</p>
-<p>Pero el tiempo demostró que las caídas fueron necesarias para valorar cada paso que se daba, y quienes realmente aportaban al crecimiento de la empresa.</p>
-<p>Parecía que, con cada tropiezo se aprendía algo nuevo del mercado de suplementacion, como del manejo del negocio a nivel interno, que convenia, alianzas a favor, darle valor al posicionamiento de marca y apostar por mejorar cada vez mas.</p>
-<p>Para muchos puede resultar sorprendente pero Miproteina llego a cerrar sus puertas en mas de una ocasión, lo que preparó el terreno para regresar con toda.</p>
-<h3>Personas increíbles, y otras que no tanto&#8230;</h3>
-<p>Todas las personas que han sido parte del <a href="https://www.instagram.com/p/CdENR3NpVRj/"><strong>#TeamMiproteina</strong></a> han dejado una enseñanza, después de haber vivido la experiencia miproteina, todos han aprendido de las situaciones.</p>
-<p>El Equipo que hoy hace parte de la marca, sabe todo el recorrido y lo que significa el sentido de la perseverancia.</p>
-<p>Por eso, Miproteina reconoce el valor de las relaciones con el personal y los clientes, justamente eso ha definido nuestro verdadero éxito.</p>
-<p>Aunque hoy la mayoría de personas que empezaron en este proyecto, ya no formen parte; ocupan un lugar en el desarrollo de la marca que es imborrable. Así mismo, los que están  hoy, es justo lo necesario para el momento que se esta viviendo.</p>
-<h3>En la union esta la fuerza</h3>
-<p>La expansión de Miproteina permitió la apertura de franquicias en sitios estratégicos del país, donde el mayor reto era acoplar todas las nuevas ideas y personalidades que se sumaban a la marca.</p>
-<p>Estas experiencias permitieron la independización de nuevas marcas, como el crecimiento de los que siguen formando parte de <a href="https://miproteina.com.co/tiendas/"><strong>Franquicias Miproteina</strong></a></p>
+<p>El proyecto universitario se volvió algo personal, y de ahí surgió la iniciativa propia de programar.</p>
+<p>La meta era crear un e-commerce propio, ya que WordPress y otras plataformas no llenaban, en ese momento, las expectativas de Mauricio.</p>
+<p>Gracias a las bases de Magento se logró mucho de lo que se conoce como Miproteina, hasta que Mauricio consiguió programar la tienda en línea que hoy conoces.</p>
+<h2>La primera tienda física</h2>
+<p>Poco después del e-commerce llegó la tienda física en la ciudad de Armenia. No estaba en un punto escogido estratégicamente, pero cumplía su función: dar seguridad y confianza a los nuevos clientes, un espacio más allá de una página web, donde las personas se sintieran acompañadas en su proceso fitness.</p>
+<p>Por primera vez, el acompañamiento era fundamental para sentir que la meta fitness se podía lograr con buena orientación.</p>
+<p><img loading="lazy" decoding="async" class="aligncenter wp-image-970" src="https://cdn.miproteina.com.co/blog/2022/12/foto1.jpg" alt="Tienda física de Miproteina en Armenia, con estantes de suplementos" width="1019" height="680" /></p>
+<h3>No te confíes</h3>
+<p>Miproteina crecía y marcaba un nuevo concepto de venta de <strong><a href="https://miproteina.com.co">suplementación deportiva en Colombia</a></strong>, pero a veces sentirse diferente hace que te confíes de más.</p>
+<p>Ese fue uno de los errores principales: creer que el barco podía andar solo por el hecho de que hasta entonces todo había salido bien.</p>
+<p>Con el tiempo, las caídas sirvieron para valorar cada paso que se daba y para ver quiénes aportaban de verdad al crecimiento de la empresa.</p>
+<p>Con cada tropiezo se aprendía algo nuevo, tanto del mercado de la suplementación como del manejo interno del negocio: qué convenía, qué alianzas sumaban, el valor del posicionamiento de marca y la apuesta por mejorar cada vez más.</p>
+<p>A muchos puede sorprenderles, pero Miproteina llegó a cerrar sus puertas en más de una ocasión, y eso preparó el terreno para volver.</p>
+<h3>Las personas detrás de la marca</h3>
+<p>Todas las personas que han sido parte del <a href="https://www.instagram.com/p/CdENR3NpVRj/"><strong>#TeamMiproteina</strong></a> han dejado una enseñanza, y todas han aprendido de las situaciones vividas en Miproteina.</p>
+<p>El equipo que hoy hace parte de la marca conoce todo el recorrido y lo que significa perseverar.</p>
+<p>Por eso, Miproteina reconoce el valor de las relaciones con el personal y con los clientes, que son las que han definido su camino.</p>
+<p>Aunque hoy la mayoría de las personas que empezaron este proyecto ya no forman parte de él, ocupan un lugar imborrable en el desarrollo de la marca. Así mismo, los que están hoy son justo lo necesario para el momento que se está viviendo.</p>
+<h3>En la unión está la fuerza</h3>
+<p>La expansión de Miproteina permitió abrir franquicias en distintos sitios del país, y el mayor reto era acoplar todas las nuevas ideas y personalidades que se sumaban a la marca.</p>
+<p>Estas experiencias permitieron que surgieran nuevas marcas independientes y que crecieran quienes siguen formando parte de las <a href="https://miproteina.com.co/tiendas/"><strong>Franquicias Miproteina</strong></a>.</p>
 <p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1433" src="https://cdn.miproteina.com.co/blog/2022/12/Proyecto-nuevo-9.jpg" alt="Collage de personas en tiendas Miproteina con cajas de regalo" width="1280" height="720" /></p>
 <h2>¿Qué representa hoy Miproteina?</h2>
 <p>Cuando se escribió esta historia, a finales de 2022, Miproteina seguía creciendo como tienda en línea de suplementación deportiva en Colombia. Hoy puedes comprar en la <a href="https://miproteina.com.co/">tienda en línea</a> o en las <a href="https://miproteina.com.co/tiendas/">tiendas físicas</a>.</p>
-<p>Por ese motivo, el mayor consejo dentro del mercado fitness es persistir y resistir, apreciando cada oportunidad que toca la puerta.</p>
-<p>&nbsp;</p>
+<p>Por eso, nuestro consejo para quien emprende en el mercado fitness es persistir y resistir, y aprovechar cada oportunidad que toca la puerta.</p>

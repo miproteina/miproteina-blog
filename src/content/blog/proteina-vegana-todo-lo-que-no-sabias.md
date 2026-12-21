@@ -65,7 +65,7 @@ Fuente: [Gorissen et al., 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6245118
 
 El mismo estudio propone una solución sencilla: combinar una fuente baja en lisina (arroz o cáñamo) con una baja en metionina (arveja o soya), por ejemplo mitad y mitad, da una mezcla con un perfil de aminoácidos más completo. Arveja con arroz es una de esas combinaciones, y aparece en muchas etiquetas de proteína vegana.
 
-Quizá veas la sigla DIAAS en una etiqueta o en un artículo. Es el método que la FAO recomendó en 2013 para evaluar la calidad de una proteína según los aminoácidos esenciales que el cuerpo digiere ([FAO, 2013](https://www.fao.org/ag/humannutrition/35978-02317b979a686a57aa4593304ffc17f06.pdf)).
+Quizá veas la sigla DIAAS en una etiqueta o en un artículo. Es el método que recomendó una consulta de expertos de la FAO en 2013 para evaluar la calidad de una proteína según los aminoácidos esenciales que el cuerpo digiere ([FAO, 2013](https://www.fao.org/ag/humannutrition/35978-02317b979a686a57aa4593304ffc17f06.pdf)).
 
 ## ¿Es igual a la proteína de suero?
 
@@ -76,7 +76,7 @@ En la práctica:
 - Combinar fuentes vegetales a lo largo del día ayuda a cubrir todos los aminoácidos esenciales.
 - Lo que más importa es llegar a la proteína que necesitas en el día, con la comida o con un suplemento.
 
-Si te interesa la comparación con la soya, lee [proteína de soya vs. proteína de suero](/proteina-de-soya-vs-proteina-de-suero/). Para las diferencias entre los tipos de proteína de suero, está [proteína aislada, concentrada o hidrolizada](/aislada-o-concentrada-elige-tu-proteina/).
+Si te interesa la comparación con la soya, lee [proteína de soya vs. whey](/proteina-de-soya-vs-proteina-de-suero/). Para las diferencias entre los tipos de proteína de suero, está [proteína aislada y concentrada: diferencias en la etiqueta](/aislada-o-concentrada-elige-tu-proteina/).
 
 ## Qué mirar en la etiqueta
 
@@ -101,16 +101,16 @@ Para completar la proteína del día con una fuente vegetal, sin leche ni huevo.
 
 Depende de lo que busques. En la etiqueta, fíjate en que combine fuentes (por ejemplo arveja y arroz), que declare la proteína por porción y, si es posible, su aminograma. Si eres alérgico a la soya, descarta las que la lleven.
 
-### ¿Cuál es la proteína vegetal?
+### ¿Qué es la proteína vegetal?
 
 Es la proteína que se extrae de plantas. En polvo, las más comunes son las de soya, arveja, arroz y cáñamo, solas o mezcladas.
 
 ### ¿Proteína de soya o whey?
 
-La de suero (whey) tiene más aminoácidos esenciales por gramo de proteína; la de soya no lleva leche. Si consumes lácteos sin problema, las dos sirven para completar la proteína del día; si no, la de soya o una mezcla vegetal es la opción. Lo explicamos en [proteína de soya vs. proteína de suero](/proteina-de-soya-vs-proteina-de-suero/).
+La de suero (whey) tiene más aminoácidos esenciales por gramo de proteína; la de soya no lleva leche. Si consumes lácteos sin problema, las dos sirven para completar la proteína del día; si no, la de soya o una mezcla vegetal es la opción. Lo explicamos en [proteína de soya vs. whey](/proteina-de-soya-vs-proteina-de-suero/).
 
 ## Sigue leyendo
 
-- [Proteína aislada, concentrada o hidrolizada](/aislada-o-concentrada-elige-tu-proteina/)
+- [Proteína aislada y concentrada: diferencias en la etiqueta](/aislada-o-concentrada-elige-tu-proteina/)
 - [¿Es bueno ser vegano?](/es-bueno-ser-vegano-aqui-te-lo-contamos/)
-- [Proteína de soya vs. proteína de suero](/proteina-de-soya-vs-proteina-de-suero/)
+- [Proteína de soya vs. whey](/proteina-de-soya-vs-proteina-de-suero/)
