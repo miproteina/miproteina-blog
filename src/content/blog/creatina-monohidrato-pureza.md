@@ -26,9 +26,6 @@ productos:
   - nombre: "Creatine Chews, MuscleTech"
     ruta: "/muscletech/creatine-chews/"
     nota: "Monohidratada en tabletas masticables"
-  - nombre: "Creatina, Basic Supplements"
-    ruta: "/basic-supplements/creatine-monohydrate-basic-supplements/"
-    nota: "Creatina monohidratada en polvo, 300 g o 1 kg"
 fuentes:
   - titulo: "International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine (Kreider et al., 2017)"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/"
@@ -66,13 +63,9 @@ fuentes:
     url: "https://miproteina.com.co/muscletech/platinum-sabor/"
     editor: "Miproteina, imagen del envase"
     consultado: 2026-12-27
-  - titulo: "Creatina de Basic Supplements: frente del envase en la ficha"
-    url: "https://miproteina.com.co/basic-supplements/creatine-monohydrate-basic-supplements/"
-    editor: "Miproteina, imagen del envase"
-    consultado: 2026-12-27
 ---
 
-**La creatina monohidratada es creatina unida a una molécula de agua. Para elegir una, compara la creatina por servicio, los servicios del envase y si lleva sabor u otros ingredientes.** Es la forma de creatina más usada en los suplementos, y la Sociedad Internacional de Nutrición Deportiva (ISSN) la describe como la más estudiada ([Kreider et al., 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/)). Más abajo tienes [cuatro presentaciones comparadas](#presentaciones-de-la-tienda-según-su-etiqueta).
+**La creatina monohidratada es creatina unida a una molécula de agua. Para elegir una, compara la creatina por servicio, los servicios del envase y si lleva sabor u otros ingredientes.** Es la forma de creatina más usada en los suplementos, y la Sociedad Internacional de Nutrición Deportiva (ISSN) la describe como la más estudiada ([Kreider et al., 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/)). Más abajo tienes [tres presentaciones comparadas](#presentaciones-de-la-tienda-según-su-etiqueta).
 
 *Miproteina vende algunos de los productos que se mencionan. Los datos de cada producto salen de su etiqueta.*
 
@@ -128,16 +121,15 @@ Las tres presentaciones pueden llevar la misma forma de creatina. Lo que cambia 
 
 | Presentación | Creatina monohidratada por servicio | Servicios del envase | Qué más tiene |
 |---|---|---|---|
-| [Platinum Creatine, 450 g](https://miproteina.com.co/muscletech/platinum-creatine/450-grm/), polvo sin sabor | 5 g, micronizada | 90 | — |
+| [Platinum Creatine, 450 g](https://miproteina.com.co/muscletech/platinum-creatine/450-grm/), polvo sin sabor | 5 g, micronizada | Míralos en tu envase: hay más de una versión | — |
 | [Platinum con sabor, 392 g](https://miproteina.com.co/muscletech/platinum-sabor/), polvo | 5 g, micronizada | 60, aprox. | Saborizantes naturales y artificiales |
-| [Creatina de Basic Supplements, 300 g](https://miproteina.com.co/basic-supplements/creatine-monohydrate-basic-supplements/), polvo sin sabor | 5 g, micronizada | 60 (cuenta nuestra: 300 ÷ 5) | — |
 | [Creatine Chews, 90 tabletas](https://miproteina.com.co/muscletech/creatine-chews/), masticables Citrus | 3 g en 3 tabletas | 30 | 20 kcal, 5 g de carbohidratos y 4 g de azúcares |
 
 Los datos de los polvos salen del frente del envase que muestra cada ficha, consultado el 27 de diciembre de 2026. Los de Creatine Chews, de la [etiqueta para Estados Unidos](https://api.ods.od.nih.gov/dsld/s3/pdf/332310.pdf) registrada en la base DSLD de los Institutos Nacionales de Salud de ese país, consultada el 20 de diciembre de 2026.
 
-**Ojo con las versiones de Platinum.** La base DSLD guarda [otra versión de Platinum sin sabor](https://api.ods.od.nih.gov/dsld/s3/pdf/258012.pdf), de 400 g y 80 servicios. La que muestra nuestra ficha es de 450 g y 90. En las dos, el servicio es de 5 g. Si tu envase dice otra cosa, manda tu envase.
+**Ojo con las versiones de Platinum.** La base DSLD guarda [otra versión de Platinum sin sabor](https://api.ods.od.nih.gov/dsld/s3/pdf/258012.pdf), de 400 g y 80 servicios. La foto de nuestra ficha es de una de 450 g y 90 servicios. En las dos, el servicio es de 5 g. Manda lo que diga tu envase.
 
-La tienda también tiene Platinum en cápsulas y la creatina de Basic Supplements de 1 kg. Si quieres ver una etiqueta antes de comprar, escribe al [WhatsApp de ventas](https://wa.me/573015111507) (301 511 1507).
+La tienda también tiene Platinum en cápsulas. Si quieres ver una etiqueta antes de comprar, escribe al [WhatsApp de ventas](https://wa.me/573015111507) (301 511 1507).
 
 Las cantidades de la tabla son las que declara cada etiqueta por servicio, no una recomendación. El modo de uso es el que indica tu envase. Si tienes una condición de salud o tomas medicamentos, consulta con un profesional antes de tomar cualquier suplemento.
 
@@ -151,7 +143,7 @@ Para comparar precios haz lo mismo: divide el precio entre los servicios. Así p
 
 No hay una sola. Entre las monohidratadas cambian la presentación, los otros ingredientes y los servicios del envase. Para elegir:
 
-- **Si la vas a mezclar con un batido o un jugo,** una en polvo sin sabor no le suma otro sabor: [Platinum de 450 g](https://miproteina.com.co/muscletech/platinum-creatine/450-grm/) o [Basic Supplements de 300 g](https://miproteina.com.co/basic-supplements/creatine-monohydrate-basic-supplements/).
+- **Si la vas a mezclar con un batido o un jugo,** una en polvo sin sabor no le suma otro sabor, como [Platinum de 450 g](https://miproteina.com.co/muscletech/platinum-creatine/450-grm/).
 - **Si la vas a tomar solo con agua,** quizá prefieras una con sabor: [Platinum con sabor](https://miproteina.com.co/muscletech/platinum-sabor/).
 - **Si no quieres medir polvo,** las [cápsulas](https://miproteina.com.co/muscletech/platinum-creatine/100-capsulas/) o las [masticables](https://miproteina.com.co/muscletech/creatine-chews/) ya vienen en unidades. Cuenta cuántas forman un servicio.
 - **Si comparas precio,** divide el precio entre los servicios del envase. El precio actualizado está en cada ficha.

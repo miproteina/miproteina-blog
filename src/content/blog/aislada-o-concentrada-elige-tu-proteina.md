@@ -90,7 +90,7 @@ Estos son los datos que declara cada envase. Los porcentajes cambian con el sabo
 
 Los datos de Basic Supplements y Sascha salen de las imágenes del envase que muestra cada ficha, consultadas el 27 de diciembre de 2026; las de Isolate y Sascha son del sabor vainilla. Los de Syntha-6 salen de la etiqueta oficial de Estados Unidos, que explicamos más abajo.
 
-Mira la diferencia entre las dos columnas de proteína: tres de las cuatro dan 25 o 26 g por porción, pero la cantidad de polvo que necesitas para llegar ahí no es la misma. Por eso conviene comparar por cada 100 g y no solo por porción.
+Mira la diferencia entre las dos columnas de proteína: Syntha-6 da 22 g por porción, no muy lejos de los 26 g de Isolate, pero necesita 47 g de polvo y no 31. Por eso conviene comparar por cada 100 g y no solo por porción.
 
 ## Diferencias entre proteína aislada y concentrada
 

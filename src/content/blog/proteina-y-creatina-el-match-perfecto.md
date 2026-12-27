@@ -22,15 +22,9 @@ productos:
   - nombre: "Isolate, Basic Supplements"
     ruta: "/basic-supplements/isolatebasic/"
     nota: "Proteína aislada de suero, 2 o 5 lb"
-  - nombre: "Creatina, Basic Supplements"
-    ruta: "/basic-supplements/creatine-monohydrate-basic-supplements/"
-    nota: "Monohidratada en polvo sin sabor, 300 g o 1 kg"
   - nombre: "Platinum Creatine, MuscleTech"
     ruta: "/muscletech/platinum-creatine/"
     nota: "Monohidratada en polvo sin sabor o en cápsulas"
-  - nombre: "Combo para empezar"
-    ruta: "/miproteina/combo-para-empezar/"
-    nota: "Whey Basic de 2 lb y Creatina Basic de 300 g"
 fuentes:
   - titulo: "ISSN position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine (Kreider et al., 2017)"
     url: "https://doi.org/10.1186/s12970-017-0173-z"
@@ -43,10 +37,6 @@ fuentes:
   - titulo: "Isolate de Basic Supplements: frente del envase y tabla nutricional en la galería de la ficha (sabor Vanilla, 5 lb)"
     url: "https://miproteina.com.co/basic-supplements/isolatebasic/5-lb/"
     editor: "Miproteina, imágenes del envase"
-    consultado: 2026-12-27
-  - titulo: "Creatina de Basic Supplements: frente del envase en la ficha"
-    url: "https://miproteina.com.co/basic-supplements/creatine-monohydrate-basic-supplements/"
-    editor: "Miproteina, imagen del envase"
     consultado: 2026-12-27
   - titulo: "Platinum Creatine de MuscleTech, 450 g: frente del envase en la ficha"
     url: "https://miproteina.com.co/muscletech/platinum-creatine/450-grm/"
@@ -76,7 +66,7 @@ La proteína aporta los aminoácidos con los que el cuerpo construye y repara su
 
 ## ¿Qué hace la creatina?
 
-En el músculo, la creatina se guarda en forma de fosfocreatina, que el cuerpo usa para regenerar rápidamente energía (ATP) en esfuerzos cortos e intensos, como una serie de pesas o un sprint. Según la posición de la Sociedad Internacional de Nutrición Deportiva sobre la creatina, con 3 a 5 g al día las reservas se llenan en unas 3 a 4 semanas, y con una fase de carga, en unos 5 a 7 días ([Kreider et al., 2017](https://doi.org/10.1186/s12970-017-0173-z)). Lo explicamos en [fase de carga de creatina: ¿sí o no?](/creatina-carga-si-o-no/).
+En el músculo, unas dos terceras partes de la creatina se guardan como fosfocreatina, que el cuerpo usa para regenerar rápidamente energía (ATP) en esfuerzos cortos e intensos, como una serie de pesas o un sprint. Según la posición de la Sociedad Internacional de Nutrición Deportiva sobre la creatina, con 3 a 5 g al día las reservas se llenan en unas 3 a 4 semanas, y con una fase de carga, en unos 5 a 7 días ([Kreider et al., 2017](https://doi.org/10.1186/s12970-017-0173-z)). Lo explicamos en [fase de carga de creatina: ¿sí o no?](/creatina-carga-si-o-no/).
 
 <img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1520" src="https://cdn.miproteina.com.co/blog/2024/05/Miproteina-matccreatina-2.jpg" alt="Ilustración de un envase de creatina rodeado de polvo blanco" width="1500" height="847" />
 
@@ -95,18 +85,15 @@ Si prefieres no mezclarlas, también está bien: lo que importa es tomar la crea
 2. **Una creatina monohidratada sin sabor,** para que no cambie el sabor del batido. Aquí comparamos [polvo, cápsulas y masticables](/creatina-monohidrato-pureza/).
 3. **Los servicios de cada envase.** Pueden acabarse en fechas distintas.
 
-Un ejemplo con cuatro envases de la tienda. La última columna supone un servicio al día; cuántos tomar lo dice cada etiqueta.
+Un ejemplo con tres envases de la tienda. La última columna supone un servicio al día; cuántos tomar lo dice cada etiqueta.
 
 | Envase | Servicio | Servicios | A uno al día dura |
 |---|---|---|---|
 | [Isolate Basic, 2 lb](https://miproteina.com.co/basic-supplements/isolatebasic/2-lb/) | 31 g | Unos 29 (908 ÷ 31) | Cerca de un mes |
 | [Isolate Basic, 5 lb](https://miproteina.com.co/basic-supplements/isolatebasic/5-lb/) | 31 g | Unos 73 (2.268 ÷ 31) | Unos dos meses y medio |
-| [Creatina Basic, 300 g](https://miproteina.com.co/basic-supplements/creatine-monohydrate-basic-supplements/300-grms/) | 5 g | 60 (300 ÷ 5) | Dos meses |
-| [Platinum Creatine, 450 g](https://miproteina.com.co/muscletech/platinum-creatine/450-grm/) | 5 g | 90, según el envase | Tres meses |
+| [Platinum Creatine, 450 g](https://miproteina.com.co/muscletech/platinum-creatine/450-grm/) | 5 g | Míralos en tu envase | Tantos días como servicios traiga |
 
-El tamaño del servicio y los 90 servicios de Platinum salen de las etiquetas que muestran las fichas, consultadas el 27 de diciembre de 2026. El de Isolate es el del sabor vainilla y puede variar en otros. Las divisiones son cuenta nuestra.
-
-Si prefieres llevar las dos de una vez, el [Combo para empezar](https://miproteina.com.co/miproteina/combo-para-empezar/) reúne una Whey Basic de 2 lb y una Creatina Basic de 300 g. Compara su precio con el de los dos productos por separado antes de decidir.
+El tamaño del servicio sale de las etiquetas que muestran las fichas, consultadas el 27 de diciembre de 2026. El de Isolate es el del sabor vainilla y puede variar en otros. Las divisiones son cuenta nuestra.
 
 ## ¿Hay productos que ya traen las dos?
 
