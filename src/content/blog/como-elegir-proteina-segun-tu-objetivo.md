@@ -1,9 +1,9 @@
 ---
 title: "Cómo elegir proteína según tu objetivo: guía paso a paso"
-description: "Cómo escoger una proteína en polvo: define tu objetivo, revisa si toleras la lactosa, compara concentrada, aislada y vegetal, y lee la etiqueta."
+description: "Cómo elegir una proteína en polvo en cuatro pasos: tu objetivo, si toleras la lactosa, el tipo de proteína y la etiqueta. Con ejemplos comparados."
 pubDate: 2026-05-26T00:00:07Z
 estado: publicado
-updatedDate: 2026-12-20
+updatedDate: 2026-12-27
 heroImage: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1200&h=630&fit=crop&q=80"
 category: "Suplementos"
 tags:
@@ -22,6 +22,28 @@ productos:
     ruta: "/bsn/syntha-6/"
     nota: "Mezcla de proteínas de suero y de leche, según su etiqueta"
 wpSlug: "como-elegir-proteina-segun-tu-objetivo"
+enCorto:
+  - "Si toleras bien los lácteos, una whey concentrada o una mezcla te sirve: compara el precio por porción."
+  - "Si quieres menos lactosa, grasa o carbohidratos, mira primero una aislada."
+  - "Si no tomas lácteos, busca una proteína vegetal."
+  - "El tipo importa menos que la proteína total que comes en el día."
+fuentes:
+  - titulo: "International Society of Sports Nutrition Position Stand: protein and exercise (Jäger et al., 2017)"
+    url: "https://doi.org/10.1186/s12970-017-0177-8"
+    editor: "Journal of the International Society of Sports Nutrition 14:20"
+    consultado: 2026-12-13
+  - titulo: "Isolate de Basic Supplements: frente del envase y tabla nutricional en la galería de la ficha (sabor Vanilla, 5 lb)"
+    url: "https://miproteina.com.co/basic-supplements/isolatebasic/5-lb/"
+    editor: "Miproteina, imágenes del envase"
+    consultado: 2026-12-27
+  - titulo: "Whey de Basic Supplements: frente del envase en la ficha"
+    url: "https://miproteina.com.co/basic-supplements/wheybasic/"
+    editor: "Miproteina, imagen del envase"
+    consultado: 2026-12-27
+  - titulo: "Syntha-6 Protein Powder, etiqueta Vanilla Ice Cream de 48 servicios"
+    url: "https://www.gobsn.com/products/syntha-6-protein"
+    editor: "BSN"
+    consultado: 2026-12-20
 ---
 
 **La proteína que más te conviene es la que te ayuda a llegar a tu proteína del día, te cae bien y puedes mantener en el tiempo.** Para elegirla, sigue cuatro pasos: define tu objetivo, revisa si los lácteos te caen bien, compara los tipos de proteína y lee la etiqueta. El tipo de proteína importa menos que la cantidad total que comes en el día.
@@ -32,7 +54,7 @@ wpSlug: "como-elegir-proteina-segun-tu-objetivo"
 
 | Objetivo | Qué importa más | Qué proteína suele encajar |
 |---|---|---|
-| Ganar volumen | Comer un poco más de lo que gastas y llegar a tu proteína diaria | Cualquiera; si te cuesta comer más, mira también los ganadores de peso |
+| Ganar volumen | Comer un poco más de lo que gastas y llegar a tu proteína diaria | Cualquiera que te ayude a completarla |
 | Definir o bajar de grasa | Déficit calórico y suficiente proteína | Cualquiera; la aislada suele traer menos carbohidratos y grasa por porción, compáralo en la etiqueta |
 | Mantenerte | Llegar a tu proteína del día | La que más te guste y toleres |
 
@@ -73,6 +95,21 @@ La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteín
 4. **Alérgenos:** leche, soya, gluten.
 5. **Registro sanitario, lote y fecha de vencimiento.** Más en [cómo saber si un suplemento es original](/como-saber-si-mi-producto-importado-es-autentico/).
 
+### Un ejemplo con tres etiquetas
+
+| | [Isolate Basic](https://miproteina.com.co/basic-supplements/isolatebasic/) | [Whey Basic](https://miproteina.com.co/basic-supplements/wheybasic/) | [Syntha-6](https://miproteina.com.co/bsn/syntha-6/) |
+|---|---|---|---|
+| Tipo | Aislada | Mezcla de suero | Mezcla de suero y otras proteínas de leche |
+| Proteína por porción | 26 g | 25 g | 22 g |
+| Proteína en el polvo | 84 % | 75 % | 47 % (cuenta nuestra) |
+| Encaja si… | Quieres más proteína por cucharada | Toleras los lácteos y comparas precio | Buscas una mezcla y te gustan sus sabores |
+
+Son los datos que declara cada envase; en otro sabor o lote pueden cambiar. Un porcentaje más bajo no quiere decir que la proteína sea mala: quiere decir que el resto del polvo son carbohidratos, grasa u otros ingredientes, y necesitas más cantidad para llegar a los mismos gramos. Tienes más productos comparados en [aislada o concentrada: cuál te conviene](/aislada-o-concentrada-elige-tu-proteina/).
+
+### Cómo comparar el precio
+
+Divide el precio entre las porciones del envase. Si las porciones traen distinta proteína, divide el precio entre los gramos de proteína de todo el envase (proteína por porción × porciones). Dos envases de 5 lb con el mismo precio pueden darte cantidades distintas de proteína.
+
 ## Errores comunes
 
 - **Elegir por el frente del envase** sin mirar la tabla nutricional.
@@ -83,9 +120,8 @@ La posición de la Sociedad Internacional de Nutrición Deportiva sobre proteín
 ## Sigue leyendo
 
 - [Proteína whey: cuándo tomarla](/proteina-whey-cuando-tomarla/)
+- [Proteína y creatina: ¿se pueden tomar juntas?](/proteina-y-creatina-el-match-perfecto/)
 - [Proteína de soya vs. proteína de suero](/proteina-de-soya-vs-proteina-de-suero/)
 - [Desayuno alto en proteína en 10 minutos](/desayuno-alto-en-proteina-en-10-minutos/)
 
-En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/), la [Isolate de Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/) y [Syntha-6 de BSN](https://miproteina.com.co/bsn/syntha-6/). Los datos nutricionales están en la etiqueta del envase; si tienes dudas, escribe al WhatsApp de ventas: [301 511 1507](https://wa.me/573015111507).
-
-*Fuente: Jäger R et al. International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultada el 13-dic-2026. Se quitaron de la versión anterior precios, porcentajes y estudios sin fuente verificable.*
+El precio y los sabores disponibles hoy están en cada ficha. Si tienes dudas entre dos, escribe al [WhatsApp de ventas 301 511 1507](https://wa.me/573015111507).

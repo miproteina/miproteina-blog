@@ -1,9 +1,9 @@
 ---
 title: "Proteína aislada y concentrada: diferencias en la etiqueta"
-description: "Diferencias entre la proteína de suero aislada (isolate), la concentrada y la hidrolizada: cómo se fabrican y cómo leerlas en la etiqueta."
+description: "Proteína aislada o concentrada: qué cambia, cuál te conviene según lo que buscas y cuatro proteínas comparadas con los datos de su etiqueta."
 pubDate: 2024-08-09
 estado: publicado
-updatedDate: 2026-12-20
+updatedDate: 2026-12-27
 heroImage: "/blog/2024/08/plantillabanner3.jpg"
 category: "Proteínas Limpias"
 tags: []
@@ -11,15 +11,21 @@ author: "Equipo Miproteina"
 wpSlug: "aislada-o-concentrada-elige-tu-proteina"
 wpId: 1563
 enCorto:
-  - "La aislada y la concentrada salen del suero de la leche. La diferencia es cuánto se filtran."
+  - "Mira primero la aislada si quieres más proteína por cucharada y menos lactosa y grasa; la concentrada o una mezcla, si eso no te importa y te sale mejor el precio por porción."
+  - "Las dos salen del suero de la leche. La diferencia es cuánto se filtran."
   - "Un concentrado tiene del 29 % al 80 % de proteína en peso seco; un aislado, más del 90 %, según la ISSN."
   - "Esos porcentajes son de la materia prima. Lo que recibes en cada porción lo dice la tabla nutricional del envase."
   - "Muchas proteínas son mezclas: la lista de ingredientes dice qué fuentes lleva y en qué orden."
 productos:
   - nombre: "Isolate, Basic Supplements"
     ruta: "/basic-supplements/isolatebasic/"
+    nota: "Aislado de suero, 2 o 5 lb"
+  - nombre: "Whey, Basic Supplements"
+    ruta: "/basic-supplements/wheybasic/"
+    nota: "Mezcla de proteínas de suero, 2 o 5 lb"
   - nombre: "Sascha Isolate, Sascha Fitness"
     ruta: "/sascha-fitness/sascha-isolate/"
+    nota: "Aislado de suero hidrolizado, 2 lb"
   - nombre: "Syntha-6, BSN"
     ruta: "/bsn/syntha-6/"
     nota: "Mezcla de concentrado, aislado, hidrolizado y caseína, según su etiqueta"
@@ -40,13 +46,51 @@ fuentes:
     url: "https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm"
     editor: "INVIMA, normograma"
     consultado: 2026-12-20
+  - titulo: "Isolate de Basic Supplements: frente del envase y tabla nutricional en la galería de la ficha (sabor Vanilla, 5 lb)"
+    url: "https://miproteina.com.co/basic-supplements/isolatebasic/5-lb/"
+    editor: "Miproteina, imágenes del envase"
+    consultado: 2026-12-27
+  - titulo: "Whey de Basic Supplements: frente del envase en la ficha"
+    url: "https://miproteina.com.co/basic-supplements/wheybasic/"
+    editor: "Miproteina, imagen del envase"
+    consultado: 2026-12-27
+  - titulo: "Sascha Isolate de Sascha Fitness: frente del envase en la ficha (sabor Vanilla, 2 lb)"
+    url: "https://miproteina.com.co/sascha-fitness/sascha-isolate/"
+    editor: "Miproteina, imagen del envase"
+    consultado: 2026-12-27
 ---
 
-La proteína de suero concentrada y la aislada salen de la misma materia prima, el suero de la leche. La diferencia es cuánto se filtran. La aislada pasa por más pasos de filtrado, que separan más lactosa y grasa, y por eso su materia prima tiene una proporción de proteína más alta. La hidrolizada es una proteína, concentrada o aislada, que se trató con enzimas para partirla en fragmentos más pequeños.
+**Si quieres más proteína por cucharada y menos lactosa y grasa, mira primero una aislada. Si eso no te importa, una concentrada o una mezcla también te sirve, y decides por el precio por porción.** Las dos salen de la misma materia prima, el suero de la leche. La diferencia es cuánto se filtran. La aislada pasa por más pasos de filtrado, que separan más lactosa y grasa, y por eso su materia prima tiene una proporción de proteína más alta. La hidrolizada es una proteína, concentrada o aislada, que se trató con enzimas para partirla en fragmentos más pequeños.
 
 En la etiqueta lo verás como «whey protein concentrate», «whey protein isolate» y «hydrolyzed whey protein».
 
 *Miproteina vende algunos de los productos que se mencionan. Los datos de cada producto salen de la etiqueta oficial del fabricante.*
+
+## ¿Cuál te conviene: aislada o concentrada?
+
+| Si lo que buscas es… | Mira primero | Compruébalo en la etiqueta |
+|---|---|---|
+| Más proteína en cada cucharada | Una aislada | Proteína por cada 100 g de polvo |
+| Menos lactosa, carbohidratos o grasa | Una aislada | Carbohidratos, azúcares y grasa por porción |
+| El menor precio por porción | Compara las dos | Precio dividido entre las porciones del envase |
+| Una mezcla de varias proteínas de leche | Una mezcla | La lista de ingredientes, en orden |
+
+Si tienes alergia a la proteína de la leche, ninguna de las dos es para ti. Si tienes una condición de salud, consulta con un profesional antes de tomar cualquier suplemento.
+
+## Cuatro proteínas comparadas por su etiqueta
+
+Estos son los datos que declara cada envase. Los porcentajes cambian con el sabor y el lote, así que confírmalos en el tuyo.
+
+| Producto | Proteína por cada 100 g | Proteína por porción | Qué dice que es |
+|---|---|---|---|
+| [Isolate, Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/) | 84 g | 26 g en 31 g de polvo | Aislado de suero |
+| [Whey, Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/) | 75 g | 25 g | Mezcla de proteínas de suero |
+| [Sascha Isolate, Sascha Fitness](https://miproteina.com.co/sascha-fitness/sascha-isolate/) | El frente no lo dice | 25 g | Aislado de suero hidrolizado |
+| [Syntha-6, BSN](https://miproteina.com.co/bsn/syntha-6/) | Unos 47 g (cuenta nuestra) | 22 g en 47 g de polvo | Mezcla de proteínas de suero y de leche |
+
+Los datos de Basic Supplements y Sascha salen de las imágenes del envase que muestra cada ficha, consultadas el 27 de diciembre de 2026; las de Isolate y Sascha son del sabor vainilla. Los de Syntha-6 salen de la etiqueta oficial de Estados Unidos, que explicamos más abajo.
+
+Mira la diferencia entre las dos columnas de proteína: Syntha-6 da 22 g por porción, no muy lejos de los 26 g de Isolate, pero necesita 47 g de polvo y no 31. Por eso conviene comparar por cada 100 g y no solo por porción.
 
 ## Diferencias entre proteína aislada y concentrada
 
@@ -101,19 +145,10 @@ Syntha-6 lleva aislado en su lista, pero es una mezcla de seis fuentes de prote�
 4. **Revisa los alérgenos.** Las tres vienen de la leche, y algunas mezclas llevan soya.
 5. **Busca el sticker en español.** En Colombia, la etiqueta de un suplemento dietario debe declarar, entre otras cosas, la composición nutricional con el tamaño de la porción y las porciones por envase, la lista de ingredientes y el registro sanitario ([Decreto 3249 de 2006, art. 21](https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm)).
 
-## ¿Cuál elegir: aislada o concentrada?
-
-No hay una que sirva para todo el mundo. Estos criterios sí se pueden comprobar en la etiqueta:
-
-- **Proteína por cada 100 g de polvo,** con la cuenta del punto 2.
-- **Carbohidratos, azúcar y grasa por porción,** si te importan.
-- **Fuentes de proteína** en la lista de ingredientes: solo aislado, solo concentrado o una mezcla.
-- **Precio por porción:** divide el precio entre las porciones del envase. El precio actualizado está en cada ficha de la tienda.
-
-El modo de uso es el que indica la etiqueta de cada producto. Si tienes una condición de salud, consulta con un profesional antes de tomar cualquier suplemento.
-
 ## Sigue leyendo
 
+- [Cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/)
+- [Cuándo tomar la proteína whey](/proteina-whey-cuando-tomarla/)
 - [Cómo saber si un suplemento es original en Colombia](/como-saber-si-mi-producto-importado-es-autentico/)
 
-En la tienda puedes ver la [Isolate de Basic Supplements](https://miproteina.com.co/basic-supplements/isolatebasic/), la [Sascha Isolate](https://miproteina.com.co/sascha-fitness/sascha-isolate/) o [Syntha-6 de BSN](https://miproteina.com.co/bsn/syntha-6/), que según su etiqueta mezcla proteínas de suero y de leche.
+El precio y los sabores disponibles hoy están en cada ficha. Si quieres ver la tabla nutricional de un sabor antes de comprar, pídela por el [WhatsApp de ventas 301 511 1507](https://wa.me/573015111507). El modo de uso es el que indica la etiqueta de cada producto.

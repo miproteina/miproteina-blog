@@ -1,9 +1,9 @@
 ---
 title: "Proteína y creatina: ¿se pueden tomar juntas?"
-description: "Sí, la proteína y la creatina se pueden tomar juntas, incluso en el mismo batido. Qué hace cada una, cómo combinarlas y qué dice la evidencia."
+description: "Sí, la proteína y la creatina se pueden tomar juntas, incluso en el mismo batido. Cómo combinarlas, cómo calcular cuánto dura cada envase y qué mirar al comprar."
 pubDate: 2025-01-14
 estado: publicado
-updatedDate: 2026-12-20
+updatedDate: 2026-12-27
 heroImage: "/blog/2025/01/101167-1.jpg"
 category: "Creatina"
 tags:
@@ -14,6 +14,34 @@ tags:
 author: "jhosmery"
 wpSlug: "proteina-y-creatina-el-match-perfecto"
 wpId: 1517
+enCorto:
+  - "Sí se pueden tomar juntas, incluso en el mismo batido. Una no reemplaza a la otra."
+  - "La creatina sin sabor es la más fácil de mezclar con una proteína que ya tiene sabor."
+  - "Pueden acabarse en fechas distintas: revisa los servicios de cada envase antes de comprar."
+productos:
+  - nombre: "Isolate, Basic Supplements"
+    ruta: "/basic-supplements/isolatebasic/"
+    nota: "Proteína aislada de suero, 2 o 5 lb"
+  - nombre: "Platinum Creatine, MuscleTech"
+    ruta: "/muscletech/platinum-creatine/"
+    nota: "Monohidratada en polvo sin sabor o en cápsulas"
+fuentes:
+  - titulo: "ISSN position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine (Kreider et al., 2017)"
+    url: "https://doi.org/10.1186/s12970-017-0173-z"
+    editor: "Journal of the International Society of Sports Nutrition 14:18"
+    consultado: 2026-12-13
+  - titulo: "International Society of Sports Nutrition Position Stand: protein and exercise (Jäger et al., 2017)"
+    url: "https://doi.org/10.1186/s12970-017-0177-8"
+    editor: "Journal of the International Society of Sports Nutrition 14:20"
+    consultado: 2026-12-13
+  - titulo: "Isolate de Basic Supplements: frente del envase y tabla nutricional en la galería de la ficha (sabor Vanilla, 5 lb)"
+    url: "https://miproteina.com.co/basic-supplements/isolatebasic/5-lb/"
+    editor: "Miproteina, imágenes del envase"
+    consultado: 2026-12-27
+  - titulo: "Platinum Creatine de MuscleTech, 450 g: frente del envase en la ficha"
+    url: "https://miproteina.com.co/muscletech/platinum-creatine/450-grm/"
+    editor: "Miproteina, imagen del envase"
+    consultado: 2026-12-27
 ---
 
 **Sí, la proteína y la creatina se pueden tomar juntas, incluso en el mismo batido.** Son suplementos distintos que no se reemplazan entre sí: la proteína en polvo te ayuda a completar la proteína del día y la creatina llena las reservas de creatina del músculo. La posición de la Sociedad Internacional de Nutrición Deportiva sobre la creatina indica, además, que tomarla con carbohidratos, o con carbohidratos y proteína, puede mejorar su retención en el músculo ([Kreider et al., 2017](https://doi.org/10.1186/s12970-017-0173-z)).
@@ -38,7 +66,7 @@ La proteína aporta los aminoácidos con los que el cuerpo construye y repara su
 
 ## ¿Qué hace la creatina?
 
-En el músculo, la creatina se guarda en forma de fosfocreatina, que el cuerpo usa para regenerar rápidamente energía (ATP) en esfuerzos cortos e intensos, como una serie de pesas o un sprint. Según la posición de la Sociedad Internacional de Nutrición Deportiva sobre la creatina, con 3 a 5 g al día las reservas se llenan en unas 3 a 4 semanas, y con una fase de carga, en unos 5 a 7 días ([Kreider et al., 2017](https://doi.org/10.1186/s12970-017-0173-z)). Lo explicamos en [fase de carga de creatina: ¿sí o no?](/creatina-carga-si-o-no/).
+En el músculo, unas dos terceras partes de la creatina se guardan como fosfocreatina, que el cuerpo usa para regenerar rápidamente energía (ATP) en esfuerzos cortos e intensos, como una serie de pesas o un sprint. Según la posición de la Sociedad Internacional de Nutrición Deportiva sobre la creatina, con 3 a 5 g al día las reservas se llenan en unas 3 a 4 semanas, y con una fase de carga, en unos 5 a 7 días ([Kreider et al., 2017](https://doi.org/10.1186/s12970-017-0173-z)). Lo explicamos en [fase de carga de creatina: ¿sí o no?](/creatina-carga-si-o-no/).
 
 <img loading="lazy" decoding="async" class="aligncenter size-full wp-image-1520" src="https://cdn.miproteina.com.co/blog/2024/05/Miproteina-matccreatina-2.jpg" alt="Ilustración de un envase de creatina rodeado de polvo blanco" width="1500" height="847" />
 
@@ -50,6 +78,22 @@ En el músculo, la creatina se guarda en forma de fosfocreatina, que el cuerpo u
 4. **Los días que no tomes batido**, toma la creatina igual con agua o con una comida.
 
 Si prefieres no mezclarlas, también está bien: lo que importa es tomar la creatina todos los días y llegar a tu proteína del día.
+
+## Qué comprar si vas a empezar con las dos
+
+1. **Una proteína del sabor que te guste.** Va a ser la base del batido. Si dudas entre tipos, mira [aislada o concentrada: cuál te conviene](/aislada-o-concentrada-elige-tu-proteina/).
+2. **Una creatina monohidratada sin sabor,** para que no cambie el sabor del batido. Aquí comparamos [polvo, cápsulas y masticables](/creatina-monohidrato-pureza/).
+3. **Los servicios de cada envase.** Pueden acabarse en fechas distintas.
+
+Un ejemplo con tres envases de la tienda. La última columna supone un servicio al día; cuántos tomar lo dice cada etiqueta.
+
+| Envase | Servicio | Servicios | A uno al día dura |
+|---|---|---|---|
+| [Isolate Basic, 2 lb](https://miproteina.com.co/basic-supplements/isolatebasic/2-lb/) | 31 g | Unos 29 (908 ÷ 31) | Cerca de un mes |
+| [Isolate Basic, 5 lb](https://miproteina.com.co/basic-supplements/isolatebasic/5-lb/) | 31 g | Unos 73 (2.268 ÷ 31) | Unos dos meses y medio |
+| [Platinum Creatine, 450 g](https://miproteina.com.co/muscletech/platinum-creatine/450-grm/) | 5 g | Míralos en tu envase | Tantos días como servicios traiga |
+
+El tamaño del servicio sale de las etiquetas que muestran las fichas, consultadas el 27 de diciembre de 2026. El de Isolate es el del sabor vainilla y puede variar en otros. Las divisiones son cuenta nuestra.
 
 ## ¿Hay productos que ya traen las dos?
 
@@ -69,6 +113,4 @@ Si tienes una condición de salud, tomas medicamentos o estás en embarazo, cons
 - [Cuándo tomar la proteína whey](/proteina-whey-cuando-tomarla/)
 - [Cómo elegir proteína según tu objetivo](/como-elegir-proteina-segun-tu-objetivo/)
 
-En la tienda puedes ver, por ejemplo, la [Whey de Basic Supplements](https://miproteina.com.co/basic-supplements/wheybasic/) y [Platinum Creatine de MuscleTech](https://miproteina.com.co/muscletech/platinum-creatine/). Los datos de cada producto están en la etiqueta del envase; si quieres conocerlos antes de comprar, escríbenos al [WhatsApp de ventas 301 511 1507](https://wa.me/573015111507).
-
-*Fuentes: Kreider RB et al. ISSN position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18. Jäger R et al. ISSN Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. Consultadas el 13-dic-2026. Se quitaron de la versión anterior afirmaciones sin fuente sobre fatiga y degradación muscular, y enlaces a productos que no correspondían al texto.*
+El precio y los sabores disponibles hoy están en cada ficha. Si quieres ver una etiqueta antes de comprar, pídela por el [WhatsApp de ventas 301 511 1507](https://wa.me/573015111507).
