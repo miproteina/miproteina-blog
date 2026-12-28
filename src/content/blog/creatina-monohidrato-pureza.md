@@ -1,6 +1,6 @@
 ---
 title: "Creatina monohidratada: qué es y cómo elegir la tuya"
-description: "Qué es la creatina monohidratada, qué cambia entre polvo, cápsulas y masticables, y cuántos servicios trae cada envase según su etiqueta."
+description: "Qué es la creatina monohidratada, qué cambia entre polvo, cápsulas y masticables, y cómo comparar los servicios de cada envase en su etiqueta."
 pubDate: 2025-11-20
 estado: publicado
 updatedDate: 2026-12-27

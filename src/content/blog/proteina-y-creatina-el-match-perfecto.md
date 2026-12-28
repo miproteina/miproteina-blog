@@ -1,6 +1,6 @@
 ---
 title: "Proteína y creatina: ¿se pueden tomar juntas?"
-description: "Sí, la proteína y la creatina se pueden tomar juntas, incluso en el mismo batido. Cómo combinarlas, cuánto dura cada envase y qué mirar al comprar."
+description: "Sí, la proteína y la creatina se pueden tomar juntas, incluso en el mismo batido. Cómo combinarlas, cómo calcular cuánto dura cada envase y qué mirar al comprar."
 pubDate: 2025-01-14
 estado: publicado
 updatedDate: 2026-12-27
